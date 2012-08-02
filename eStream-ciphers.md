@@ -48,4 +48,4 @@ ronds? = can the cipher be run in reduced number of rounds? (standard round-coun
 (D) works in Linux, not in Windows(Qt), should be working!  
 (E) not implemented in EncryptorDecryptor.cpp, not used  
 (F) does not work, sould be working!  
-(G) ?
+(G) seems to work in Ubuntu, TBD: win
