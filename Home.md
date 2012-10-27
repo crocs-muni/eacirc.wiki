@@ -1,8 +1,10 @@
 Welcome to the EACirc wiki!
 
-### EACirc
+### using EACirc
 
-* [description of run settings (config.xml)](wiki/Run-settings)
+* running instructions
+* [settings in configuration file](wiki/Run-settings)
+* recommencing computation (loading saved state)
 
 ### eStream
 
