@@ -1,3 +1,45 @@
+Description of program run settings stored in file _config.xml_.
+
+* **INFO**
+  * **DATE**  
+    date of computation (descriptive only)
+  * **VERSION**  
+    EACirc version used for computation (descriptive only)
+* **MAIN**
+  * **LOAD_STATE**  
+    1: program recommences computation from saved state (=> load state.xml)  
+    0: program starts from clean initial state 
+  * **NUM_GENERATIONS**  
+    number of generation to compute in evolution
+  * **SAVE_STATE_FREQ**  
+    how often to save state of the computaion (immediately after saving the state, GAlib is reseeded to retain determinism and repeatability)
+  * **TEST_VECTOR_GENERATION_METHOD**  
+    666: use eStream ciphers to generate test vectors (for detailed settings see section ESTREAM)
+  * **QRNG_PATH**  
+    path to files with random data, relative from the executed binary or absolute ( _note: path must end with a directory separator_ )  
+    only first 10000000 B of each file are used (or less if file is smaller)  
+    file names follow pattern _num.bin_ where 0 <= _num_ <= 9
+* **RANDOM**
+  * **USE_FIXED_SEED**  
+    1: fixed seed loaded from these settings should be used  
+    0: initial system should be system-generated at the beginning of the computation
+  * **SEED**  
+    numerical value of seed to use equal or less then ULONG_MAX (~4 294 967 295)  
+    seed value is ignored if 0 (even if USE_FIXED_SEED = 1)
+  * **PRIMARY_RANDOM_TYPE**  
+    which pseudo-random number generator should handle all calls to "rand()" in program?  
+    1: Quantum RNG (has MD5-based RNG as fall-back if quantum data is not available)  
+    2: Bias RNG (bias factor is set bellow)  
+    3: MD5-based RNG
+  * **BIAS_RNDGEN_FACTOR**  
+    probability of generating 1 over 0 in bias RNG (number 0%-100%)
+* **GA**
+* **CIRCUIT**
+* **TEST_VECTORS**
+* **EASTREAM**
+
+***
+
 Short description of directives in config.xml
 (so far only copy of email from Matej Pristak)
 
