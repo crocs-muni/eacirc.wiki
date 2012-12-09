@@ -1,3 +1,8 @@
+To run EACirc, place the configuration file _config.xml_ in the same directory as the linked binary and run the binary.
+
+Results are generated into separate files into this directory.
+
+### Command-line arguments
 Below are supported command line parameters for EACirc. They may not all be available in all code branches yet.
 * **-log**  
 Enables logging during computation; logging output is send to terminal (clog).
