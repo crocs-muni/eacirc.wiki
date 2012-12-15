@@ -58,8 +58,9 @@ Description of program run settings stored in file _config.xml_.
   * **PREDICTION_METHOD**  
     ?? (see EACconstants)
   * **GENOME_SIZE**  
-    maximal size if genome (TBD: determine genome size from maximal circuit dimensions)
-  * **ALLOW_PRUNNING**
+    maximal size if genome  
+    (TBD: determine genome size from maximal circuit dimensions)
+  * **ALLOW_PRUNNING**  
     1: when saving circuits, save also prunned version of each (version without useless functions and connectors)  
     0: only save full circuits, do not prune
   * **ALLOWED_FUNCTIONS**  
