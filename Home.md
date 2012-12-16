@@ -5,7 +5,7 @@ Welcome to the EACirc wiki!
 * [running instructions](wiki/Run-parameters)
 * [settings in configuration file](wiki/Program-settings)
 * recommencing computation (loading saved state)
-* building notes
+* [building notes](wiki/building-notes)
 * [LaBAK@BOINC notes](wiki/BOINC-notes)
 
 ### eStream
