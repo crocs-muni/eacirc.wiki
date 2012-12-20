@@ -120,6 +120,9 @@ Description of program run settings stored in file _config.xml_.
     1: test vectors are balanced (50% random, 50% eStream)  
     0: test vectors may not be balanced (determined randomly)  
     TBD: move to ESTREAM
+  * **EVALUATE_BEFORE_TEST_VECTOR_CHANGE**  
+    1: fitness data is written to file just before test vector change  
+    0: fitness data is written to file after changing test vectors
   * **EVALUATE_EVERY_STEP**  
     evaluate population after every evolution step  
     _note: by default, population is evaluated only when test vectors are regenerated_
