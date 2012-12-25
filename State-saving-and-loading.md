@@ -27,7 +27,7 @@ To fully recommence saved computation, the following files are needed:
 
 ### Saving state
 
-When saving coputation state, only **state file** and **population file** is created automatically. **Configuration file** and other files if needed (**quantum random data files** and **score files**) should be archived as well. For details see section _Loading state_. 
+When saving coputation state, only **state file** and **population file** is created automatically. **Configuration file** and other files if needed ( **quantum random data files** and **score files**) should be archived as well. For details see section _Loading state_. 
 
 ## State files structure
 
@@ -39,7 +39,7 @@ When saving coputation state, only **state file** and **population file** is cre
   number of generation already evolved (0 for initial pre-evolution state)
 * **main_seed**  
   seed used for main random generator (which is used to seed the entire program)  
-  this is the **ONLY** source of randomness in the entire program
+  this is the _ONLY_ source of randomness in the entire program
 * **current_galib_seed**  
   current seed used for GAlib (usually generated and set just before saving the state so that correct loading is possible)
 * **random_generators**  
@@ -68,7 +68,7 @@ The list of generator-specific elements follow:
 * **qrng**  
   attributes related to quantum random data
   * **true_qrng** (attribute)  
-    1: using pre-generated quantum random number data
+    1: using pre-generated quantum random number data  
     0: not using pre-generated data (=> is pseudorandom MD5-based)
   * **data_path**  
     path to pre-generated quantum random number data file, if they are used
