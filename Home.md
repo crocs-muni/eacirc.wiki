@@ -4,7 +4,7 @@ Welcome to the EACirc wiki!
 
 * [running instructions](wiki/Run-parameters)
 * [settings in configuration file](wiki/Program-settings)
-* recommencing computation (loading saved state)
+* [recommencing computation](wiki/State-saving-and-loading) (loading saved state)
 * [building notes](wiki/building-notes)
 * [LaBAK@BOINC notes](wiki/BOINC-notes)
 
