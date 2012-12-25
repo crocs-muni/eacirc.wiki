@@ -27,7 +27,7 @@ To fully recommence saved computation, the following files are needed:
 
 ### Saving state
 
-When saving coputation state, only **state file** and **population file** is created automatically. **Configuration file** and other files if needed ( **quantum random data files** and **score files**) should be archived as well. For details see section _Loading state_. 
+When saving coputation state, only **state file** and **population file** is created automatically. **Configuration file** and other files if needed (namely **quantum random data files** and **score files**) should be archived as well. For details see section _Loading state_. 
 
 ## State files structure
 
