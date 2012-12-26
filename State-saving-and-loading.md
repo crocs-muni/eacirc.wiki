@@ -8,14 +8,14 @@ The entire run can be repeated bit-to-bit, providing theese criteria are met:
 * **quantum random data**  
   If pre-generated quantum random number data is used, the same data is provided now as was provided in the previous run.
 
-An alternative to bit-to-bit computatuion repetition is recommencing the initial state of previous computation (that is, loading state and initial population and providing same configuration file and random number data files).
+An alternative bit-to-bit computatuion is recommencing the initial state of previous computation (that is, loading state and initial population and providing same configuration file and random number data files).
 
-## Loading and gaving computation state
+## Loading and saving computation state
 
 To load saved state, use directive in configuration file.
 To fully recommence saved computation, the following files are needed:
 * **configuration file** (config.xml)  
-  Most of the configuration settings must be same as in original computation (e.g. circuit settings), some may be changed intentionally (e.g. mutation probability). Best practise is to provide the original config file with settings in <MAIN> changed appopriately.
+  Most of the configuration settings must be same as in original computation (e.g. circuit settings), some may be changed intentionally (e.g. mutation probability). Best practise is to provide the original config file with settings in \<MAIN\> changed appopriately.
 * **state file** (state.xml)  
   This file stores basic run attributes, seeds and state of all random generators. Current generation number is saved for cases when computation is interrupted (so that user knows what fraction of computation succeeded and can continue).
 * **population file** (population.bin)  
@@ -30,6 +30,10 @@ To fully recommence saved computation, the following files are needed:
 When saving coputation state, only **state file** and **population file** is created automatically. **Configuration file** and other files if needed (namely **quantum random data files** and **score files**) should be archived as well. For details see section _Loading state_. 
 
 ## State files structure
+
+### Population file (population.bin)
+
+The population file begins with population size on the first line and genome size on second line. These attributes are followed by individual genomes, one per line.
 
 ### State file (state.xml)
 
