@@ -5,8 +5,10 @@ More geneal info will be here. Paste this general part into main README as well.
 
 ## EACirc framework documentation
 
-* [**Building instructions**](wiki/Building-EACirc)
-* [**Running instructions**](wiki/Running-EACirc)
+* [**Building instructions**](wiki/Building-EACirc)  
+  Step-by-step instructions for building EACirc in MS Visual Studio, Qt Creator or GNU Make.
+* [**Running instructions**](wiki/Running-EACirc)  
+  Basic run requirements, command line arguments.
 * [**Recommencing computation**](wiki/Recommencing-computation)  
   It is possible to continue the computation wron the save state without the loss of determinism and reproducibility.
 * [**LaBAK@BOINC**](wiki/BOINC-notes)  
