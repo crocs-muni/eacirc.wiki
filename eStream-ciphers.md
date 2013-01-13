@@ -1,5 +1,3 @@
-# eStream ciphers
-
 Table containing a few useful characteristics about the eStream ciphers
 
 ***
