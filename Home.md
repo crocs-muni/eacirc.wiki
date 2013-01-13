@@ -15,7 +15,7 @@ More geneal info will be here. Paste this general part into main README as well.
   Notes for running the project on LaBAK's BOINC server.
 
 ### Framework development documentation
-* [**Framework components](wiki/Framework-components)  
+* [**Framework components**](wiki/Framework-components)  
   Components and classes of EACirc, their interconnections and dependency.
 * [**Main computation loop**](wiki/Main-computation-loop)  
   Description of main program loop, order of actions.
