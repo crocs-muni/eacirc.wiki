@@ -15,9 +15,14 @@ More geneal info will be here. Paste this general part into main README as well.
   Notes for running the project on LaBAK's BOINC server.
 
 ### Framework development documentation
-* [**Main computation loop**](wiki/Main-computation-loop)
-* [**Projects Management**](wiki/Projects-management)
-* [**Testing EACirc**](wiki/Testing-EACirc)
+* [**Framework components](wiki/Framework-components)  
+  Components and classes of EACirc, their interconnections and dependency.
+* [**Main computation loop**](wiki/Main-computation-loop)  
+  Description of main program loop, order of actions.
+* [**Projects**](wiki/Projects)  
+  Interface and requirements for project modules.
+* [**Testing EACirc**](wiki/Testing-EACirc)  
+  Build-in self-tests using Catch testing framework.
   
 ### Program files structure
 * [**Configuration file**](wiki/Configuration-file)  
