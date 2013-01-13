@@ -6,7 +6,7 @@ Exact file name can be found in EACirc constants for files. (currently _state.xm
 
 _note: If not said differently, for bool variables is any non-zero value considered as '1'_
 
-### XML strucutre
+## XML strucutre
 
 root element: eacirc_state
 
