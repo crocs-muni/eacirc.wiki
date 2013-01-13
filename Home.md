@@ -41,8 +41,8 @@ Some comments about eStream to be added.
 Project yet to be added.
 
 ## Authors
-* Martin �erm�k 2012-now (CUDA support)
-* Mat�j Pri���k 2011-2012 (object model and refactoring, batch mode for BOINC via XML, eStream candidates testing)
-* Tobi� Smolka 2011-now (BOINC related support)
-* Petr �venda 2008-now (project lead, initial implementation)
+* Martin Čermák 2012-now (CUDA support)
+* Matěj Prišťák 2011-2012 (object model and refactoring, batch mode for BOINC via XML, eStream candidates testing)
+* Tobiáš Smolka 2011-now (BOINC related support)
+* Petr Švenda 2008-now (project lead, initial implementation)
 * Martin Ukrop 2012-now (TBD)
