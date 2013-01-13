@@ -1,16 +1,22 @@
 EACirc is a framework for autmatic search for problem solving circuit via Evolutionary algorithms.
 
 More geneal info will be here. Paste this general part into main README as well.
+(add link to wikipedia genetics algorithms)
 
 ## EACirc framework documentation
 
-* [Building instructions](wiki/Building-EACirc)
-* [Running instructions](wiki/Running-EACirc)
-* [Recommencing computation](wiki/Recommencing-computation)  
+* [**Building instructions**](wiki/Building-EACirc)
+* [**Running instructions**](wiki/Running-EACirc)
+* [**Recommencing computation**](wiki/Recommencing-computation)  
   It is possible to continue the computation wron the save state without the loss of determinism and reproducibility.
-* [LaBAK@BOINC](wiki/BOINC-notes)  
+* [**LaBAK@BOINC**](wiki/BOINC-notes)  
   Notes for running the project on LaBAK's BOINC server.
 
+### Framework development documentation
+* [**Main computation loop**](wiki/Main-computation-loop)
+* [**Projects Management**](wiki/Projects-management)
+* [**Testing EACirc**](wiki/Testing-EACirc)
+  
 ### Program files structure
 * [**Configuration file**](wiki/Configuration-file)  
   Holds all configuration directives needed to run EACirc. For project specific parts, see project documentation.
@@ -19,16 +25,24 @@ More geneal info will be here. Paste this general part into main README as well.
 * [**Population file**](wiki/Population-file)  
   Holds basic population info and full genomes (no statistics!).
 * [**Score files**](wiki/Score-files)  
-  asfsefs
+  Result files with average and best scores, galib log file.
 * [**Circuit files**](wiki/Circuit-files)  
-  sefs
+  Generated circuits, ideal for static testing or other use.
+* [**Other files**](wiki/Other-files)  
+  Fraction file, log file, test vector files.
   
 ## Project specific docementation
 
 ### Security of eStream ciphers
-Some comments about eStream
+Some comments about eStream to be added.
 * [table of ciphers](wiki/eStream-ciphers)
 
 ### Security of SHA-3 hash candidates
-Some comments about SHA-3.
 Project yet to be added.
+
+## Authors
+* Martin »erm·k 2012-now (CUDA support)
+* MatÏj Priöù·k 2011-2012 (object model and refactoring, batch mode for BOINC via XML, eStream candidates testing)
+* Tobi·ö Smolka 2011-now (BOINC related support)
+* Petr ävenda 2008-now (project lead, initial implementation)
+* Martin Ukrop 2012-now (TBD)
