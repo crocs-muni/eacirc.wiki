@@ -40,12 +40,10 @@ More geneal info will be here. Paste this general part into main README as well.
   
 ## Project specific docementation
 
-### Security of eStream ciphers
-Some comments about eStream to be added.
-* [table of ciphers](wiki/eStream-ciphers)
-
-### Security of SHA-3 hash candidates
-Project yet to be added.
+* [**Project eStream**](wiki/Project-eStream)  
+  Security of eStream ciphers.
+* **Project SHA-3**  
+  Security of SHA-3 hash candidates. Project yet to be added.
 
 ## Authors
 * **Martin Čermák**  
