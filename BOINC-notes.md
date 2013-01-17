@@ -2,7 +2,7 @@ notes:
 
 0: (\<PROB_MUTATION>)(\S+)(<\/PROB_MUTATION>) -> \1 <? $id*0.05 ?> \3
 
-0: (<ROUNDS_ALG_1>)(\d+)(<\/ROUNDS_ALG_1>) -> \1 <? 1 + $id % 30 ?> \3
+0: (\<ROUNDS_ALG_1>)(\d+)(<\/ROUNDS_ALG_1>) -> \1 <? 1 + $id % 30 ?> \3
 
 -log2file
 
