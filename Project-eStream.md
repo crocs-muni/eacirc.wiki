@@ -1,6 +1,6 @@
 This project analyses security of candidate eStream ciphers.
 
-[table of eStream ciphers](wiki/eStream-ciphers)
+[table of eStream ciphers](eStream-ciphers)
 
 ### Configuration file settings
 * **EASTREAM**
