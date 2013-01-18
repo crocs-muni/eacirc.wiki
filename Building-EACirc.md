@@ -18,7 +18,7 @@ For running comfortably from within the Qt Creator, separate run folder can be u
 * post-build-debug.bat (post-build-release.bat analogically):  
   copy .\EACirc\config.xml .\run\config.xml  
   copy .\build\debug\EACirc.exe .\run\EACirc.exe
-* post-clean.bat: cd ..\run && del *.txt *.dot *.bin *.c *.log *.xml  
+* post-clean.bat: cd .\run && del *.txt *.dot *.bin *.c *.log *.xml *.2 
 * add cutom build step: post-build.bat (command) in %{sourceDir} (working dir)   
 * custom clean step: post-clean.bat (command) in %{sourceDir} (working dir)
 
