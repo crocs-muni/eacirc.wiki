@@ -10,15 +10,19 @@ G++-4.7 or higher required (or equivalent, e.g. MinGW-4.7 or higher). Load the Q
 _Note: The "run in terminal" option must be disabled in som configurations (especially when debugging)._
 
 For running comfortably from within the Qt Creator, separate run folder can be used and custom build and clean steps set to handle config.xml, see below for examples.
-## Windows:  
+
+### Windows:  
 * set project build directory to ./build (both debug and release, ignore warning)  
 * in project run settings edit the working directory (e.g. to "%{buildDir}/../run")  
-* create 2 batch files in build directory (e.g. post-build.bat and post-clean.bat) with this contents  
-* post-build.bat: copy ..\EACirc\config.xml ..\run\config.xml  
+* create 3 batch files in build directory (e.g. post-build-debug.bat, post-build-release.bat and post-clean.bat) with this contents  
+* post-build-debug.bat (post-build-release.bat analogically):  
+  copy .\EACirc\config.xml .\run\config.xml  
+  copy .\build\debug\EACirc.exe .\run\EACirc.exe
 * post-clean.bat: cd ..\run && del *.txt *.dot *.bin *.c *.log *.xml  
-* add cutom build step: post-build.bat (command) in %{buildDir} (working dir)   
-* custom clean step: post-clean.bat (command) in %{buildDir} (working dir)
-## Linux:  
+* add cutom build step: post-build.bat (command) in %{sourceDir} (working dir)   
+* custom clean step: post-clean.bat (command) in %{sourceDir} (working dir)
+
+### Linux:  
 * set project build directory to ./build (both debug and release, ignore warning)
 * in project run settings edit the working directory (e.g. to "%{buildDir}/../run")  
 * add cutom build step: cp (command) ../EACirc/config.xml config.xml (arguments) in %{buildDir}/../run (working dir)  
