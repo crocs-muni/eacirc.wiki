@@ -4,7 +4,7 @@ File is formatted as XML document, odrer of the directives is irrelevant, if par
 
 Exact file name can be found in EACirc constants for files. (currently _config.xml_)
 
-_note: If not said differently, for bool variables is any non-zero value considered as '1'_
+_note: If not said differently, for bool variables is any non-zero value considered as '1'._
 
 ## XML strucutre
 
@@ -17,7 +17,15 @@ Project-specific settings are added separate subtrees linked to the root element
     date of computation (descriptive only)
   * **VERSION**  
     EACirc version used for computation (descriptive only)
+  * **NOTES**  
+    developer notes (descriptive only)
 * **MAIN**
+  * **PROJECT** 
+    determines which project will be used to generate test vectors  
+    _note: Particular project constatns can be found in project documentation._
+  * **EVALUATOR**  
+    determines the algorithm to use when evaluating circuits  
+    _note: Evaluator constants and description can be found in (evaluator description)[wiki/Evaluator-description]_
   * **RECOMMENCE_COMPUTATION**  
     1: program recommences computation from saved state (=> implies load_initial_population)  
     0: program starts from clean initial state
@@ -28,13 +36,6 @@ Project-specific settings are added separate subtrees linked to the root element
     number of generation to compute in evolution
   * **SAVE_STATE_FREQ**  
     how often to save state of the computaion (immediately after saving the state, GAlib is reseeded to retain determinism and repeatability)
-  * **TEST_VECTOR_GENERATION_METHOD**  
-    determines the method of generating test vectors (see EACconstants)  
-    666: use eStream ciphers to generate test vectors (for detailed settings see section ESTREAM)
-  * **QRNG_PATH**  
-    path to files with random data, relative from the executed binary or absolute ( _note: path must end with a directory separator_ )  
-    only first 10000000 B of each file are used (or less if file is smaller)  
-    file names follow pattern _num.bin_ where 0 <= _num_ <= 9
 * **RANDOM**
   * **USE_FIXED_SEED**  
     1: fixed seed loaded from these settings should be used  
@@ -42,13 +43,12 @@ Project-specific settings are added separate subtrees linked to the root element
   * **SEED**  
     numerical value of seed to use equal or less then ULONG_MAX (~4 294 967 295)  
     seed value is ignored if 0 (even if USE_FIXED_SEED = 1)
-  * **PRIMARY_RANDOM_TYPE**  
-    determines which pseudo-random number generator should handle all calls to "rand()" in program (see EACconstants)  
-    1: Quantum RNG (has MD5-based RNG as fall-back if quantum data is not available)  
-    2: Bias RNG (bias factor is set bellow)  
-    3: MD5-based RNG
   * **BIAS_RNDGEN_FACTOR**  
     probability of generating 1 over 0 in bias RNG (number 0%-100%)
+  * **QRNG_PATH**  
+    path to files with random data, relative from the executed binary or absolute ( _note: path must end with a directory separator_ )  
+    only first 10000000 B of each file are used (or less if file is smaller)  
+    file names follow pattern _qrng-num.bin_ where 0 <= _num_ <= 9
 * **GA**
   * **EVOLUTION_OFF**  
     1: evolution is off, test vector generation and evolution is done every generation (=> implies load_initial_population)  
@@ -60,10 +60,13 @@ Project-specific settings are added separate subtrees linked to the root element
   * **POPULATION_SIZE**  
     number of genomes in a population
 * **CIRCUIT**
+  * **GENOME_SIZE**  
+    size of individual genome  
+    (TBD: determine genome size from maximal circuit dimensions)
   * **NUM_LAYERS**  
     total number of layers in a circuit (including input and output layers)
   * **NUM_SELECT_LAYERS**  
-    ??
+    number of layers with input instructions (? TBD)
   * **SIZE_LAYER**  
     number of functions allowed in one circuit layer  
     _note: current maximum is 32, due to representing objects by unsigned longs (32 bits)_
@@ -72,12 +75,7 @@ Project-specific settings are added separate subtrees linked to the root element
   * **SIZE_OUTPUT_LAYER**  
     number of outputs in the final layer
   * **NUM_CONNECTORS**  
-    ??
-  * **PREDICTION_METHOD**  
-    ?? (see EACconstants)
-  * **GENOME_SIZE**  
-    size of individual genome  
-    (TBD: determine genome size from maximal circuit dimensions)
+    determines number of connectors between two layers (? TBD)
   * **ALLOW_PRUNNING**  
     1: when saving circuits, save also prunned version of each (version without useless functions and connectors)  
     0: only save full circuits, do not prune
@@ -121,26 +119,20 @@ Project-specific settings are added separate subtrees linked to the root element
 * **TEST_VECTORS**
   * **TEST_VECTOR_LENGTH**  
     length of the test vectors in bytes  
-    _note: make sure your length is supported (e.g. eStream requires length divisible by 8)_
   * **NUM_TEST_VECTORS**  
     number of test vectors in a test set  
-    TBD: _note: test vectors in a set are generated independently of one another_
   * **TEST_VECTOR_CHANGE_FREQ**  
     number of generations to wait to regenerate test vectors
   * **TEST_VECTOR_CHANGE_PROGRESSIVE**  
     1: change test vectors progressively, more often in the beginning and less often in the end  
     0: change test vectors periodically as set by TEST_VECTOR_CHANGE_FREQ  
-    _note: progressive test vector changing does not support state saving_
+    _note: Progressive test vector changing does not support state saving._
   * **SAVE_TEST_VECTORS**  
     1: save all the generated test vectors to file  
     0: do not save test vectors to file
-  * **BALANCED_TEST_VECTORS**  
-    1: test vectors are balanced (50% random, 50% eStream)  
-    0: test vectors may not be balanced (determined randomly)  
-    TBD: move to ESTREAM
   * **EVALUATE_BEFORE_TEST_VECTOR_CHANGE**  
     1: fitness data is written to file just before test vector change  
     0: fitness data is written to file after changing test vectors
   * **EVALUATE_EVERY_STEP**  
     evaluate population after every evolution step  
-    _note: by default, population is evaluated only when test vectors are regenerated_
+    _note: By default, population is evaluated only when test vectors are regenerated._
