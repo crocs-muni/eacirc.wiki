@@ -10,10 +10,10 @@ Configuration settings for eStream project in EACirc:
     668: TESTVECT_ESTREAM_PREDICT_KEY  
     669: TESTVECT_ESTREAM_BITS_TO_CHANGE
   * **ALGORITHM_1**  
-    algorithm to use (see (table of ciphers)[eStream-ciphers])  
+    algorithm to use (see [table of ciphers](eStream-ciphers))  
     99: random input
   * **ALGORITHM_2**  
-    2nd algorithm to use (if 2 are needed; see (table of ciphers)[eStream-ciphers])  
+    2nd algorithm to use (if 2 are needed; see [table of ciphers](eStream-ciphers))  
     99: random input
   * **BALANCED_TEST_VECTORS**  
     1: test vectors are balanced (50% random, 50% eStream)  

@@ -27,6 +27,12 @@ root element: eacirc_state
     state of generator handling common requests for random
   * **biasrndgen**  
     state of biased random generator
+* **project**  
+  current project state, mostly project-specific, but following 2 attributes are recommended/compulsory (?, TBD)
+  * **type**  
+    project constant
+  * **description**
+    short, human-readabke project description
 
 ### Structure of generators
 
