@@ -16,13 +16,15 @@ More geneal info will be here. Paste this general part into main README as well.
 
 ### Framework development documentation
 * [**Framework components**](wiki/Framework-components)  
-  Components and classes of EACirc, their interconnections and dependency.
+  Components of EACirc, globally accessible resources.
 * [**Main computation loop**](wiki/Main-computation-loop)  
   Description of main program loop, order of actions.
 * [**Projects**](wiki/Projects)  
   Interface and requirements for project modules.
 * [**Testing EACirc**](wiki/Testing-EACirc)  
   Build-in self-tests using Catch testing framework.
+* [**Third party libraries**](wiki/Third-party-libraries)
+  Description, licence and credits of used third-party libraries.
   
 ### Program files structure
 * [**Configuration file**](wiki/Configuration-file)  
@@ -40,7 +42,7 @@ More geneal info will be here. Paste this general part into main README as well.
   
 ## Project specific docementation
 
-* [**Project eStream**](wiki/Project-eStream)  
+* [**Project eStream**](wiki/projects/Project-eStream)  
   Security of eStream ciphers.
 * **Project SHA-3**  
   Security of SHA-3 hash candidates. Project yet to be added.
