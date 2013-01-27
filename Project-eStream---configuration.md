@@ -1,4 +1,4 @@
-Project constatnt: **101**
+### Project constatnt: **101**
 
 Make sure you use supported test vector length (eStream requires length divisible by 8).
 
