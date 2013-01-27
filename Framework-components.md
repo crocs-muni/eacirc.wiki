@@ -1,1 +1,51 @@
-To be added.
+This page gives a brief description of EACirc's internal structure.
+
+After running EACirc the _Main_ source parses the command line arguments and runs alternative flows if necessary (self-testing, standalone circuit testers). Then _Main_ creates one instance of _EACirc_ object, makes it load configration and initialize and then run. The 'run-loop' in _EACirc_ object interleaves evolution, test vector generation, population evaluation and state saving as needed (detailed accounts [in here](wiki/Main-computatuion-loop)).
+
+Evolution and basic population statistics are handled by [GAlib](wiki/Third-party-libraries).
+
+Test vector generation is managed by the system of _Projects_. Each project represents a research topic. All projects implement the base _IProject_ interface, but they can have many source files and separate confifuration subtrees in configuration file. For project-specific information, see the Projects section in {wiki Home](wiki/Home).
+
+When circuits are to be evaluated, they are interpreted from their numeric form (in _CircuitGenome_) and then their fitness is measured using an evaluator specified in configuration file. All evaluators inherit from _ICircuitEvaluator_. Note: evaluators are independent from projects.
+
+## Gloably accessible resources
+
+To ease the programming, certain data (settings, logger, random generators, ...) and common library functions are widely available. State of these resources is managed (saved/loaded) by the framework.
+
+### Logger, settings and generators
+
+After including _EACglobals.h_, you have access to following resources:
+* **constants**  
+  assortment of general constants (filenames, projects, evaluators, functions, ...) included from _EACconstants.h_
+* **status words**  
+  constants for error status with function _ErrorToString(int)_
+* **random generators**  
+  * **mainGenerator**  
+    Unbiased generator intended primarily for seeding other generators and objects. Should not be used for basic random. Initialized at state initialization of EACirc according to external seed or system time. Internally impleneted as MD5-based generator.
+  * **rndGen**  
+    All-purpose UNBIASED random generator. Initialized at state initialization of EACirc.
+  * **biasRndGen**  
+    All-purpose BIASED random generator. Initialized at state initialization of EACirc.
+* **mainLogger**  
+  Main EACirc logging service. Logging stream can be accessed via _mainLogger.out()_ (use aoutput operator _<<_). Flushing the stream causes written data to be prefixed by current time and then flushed. Three main types of logs are distinguished:  
+  * _info_ (operation successful)
+  * _warning_ (operation successful, but unintended error may be the cause)
+  * _error_ (operation unsuccessful, computation cannot continue)
+* **pGlobals**  
+  Pointer to global memory with settings, test vectors and statistics.
+  * **settings**  
+    Data structure with EACirc and project settings (arrangement corresponding to [configuration file](wiki/Configuration-file)).
+  * **stats**  
+    Statistics of current generation. For more details, see documentation in code.
+  * **testVectors**  
+    2D array of unsigned chars containing current test vector set.
+  * **precompPow**  
+    Precomputed powers of two to make computations faster.
+
+### Common functions
+
+Common functions used in the project are implemented in _CommonFnc_. For detailed description, see documentation in code.
+
+### XML manipulation functions
+
+If you only need XML datatypes (TiXMLElement, etc.) include _tinyxml.h_. If you need functions to load/save XML structures or function manipulation with them, include utility source _XMLProcessor.h_ (detailed documentation of these function is in the header itself).
