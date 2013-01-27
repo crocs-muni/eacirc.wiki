@@ -4,9 +4,9 @@ After running EACirc the _Main_ source parses the command line arguments and run
 
 Evolution and basic population statistics are handled by [GAlib](Third-party-libraries).
 
-Test vector generation is managed by the system of _Projects_. Each project represents a research topic. All projects implement the base _IProject_ interface, but they can have many source files and separate confifuration subtrees in configuration file. For project-specific information, see the Projects section in {wiki Home](wiki/Home).
+Test vector generation is managed by the system of _Projects_. Each project represents a research topic. All projects implement the base _IProject_ interface, but they can have many source files and separate confifuration subtrees in configuration file. For project-specific information, see the Projects section in [wiki Home](Home).
 
-When circuits are to be evaluated, they are interpreted from their numeric form (in _CircuitGenome_) and then their fitness is measured using an evaluator specified in configuration file. All evaluators inherit from _ICircuitEvaluator_. Note: evaluators are independent from projects.
+When circuits are to be evaluated, they are interpreted from their numeric form (in _CircuitGenome_) and then their fitness is measured using an evaluator specified in configuration file. All evaluators inherit from _ICircuitEvaluator_. Description of evaluator units can be [found here](Evaluator-description). Note: evaluators are independent from projects.
 
 ## Gloably accessible resources
 
@@ -16,18 +16,18 @@ To ease the programming, certain data (settings, logger, random generators, ...)
 
 After including _EACglobals.h_, you have access to following resources:
 * **constants**  
-  assortment of general constants (filenames, projects, evaluators, functions, ...) included from _EACconstants.h_
+  Assortment of general constants (filenames, projects, evaluators, functions, ...) included from _EACconstants.h_.
 * **status words**  
-  constants for error status with function _ErrorToString(int)_
+  Constants for error status with function _ErrorToString(int)_ included from _Status.h_.
 * **random generators**  
   * **mainGenerator**  
-    Unbiased generator intended primarily for seeding other generators and objects. Should not be used for basic random. Initialized at state initialization of EACirc according to external seed or system time. Internally impleneted as MD5-based generator.
+    Unbiased generator intended primarily for seeding other generators and objects. Should not be used for basic random operations. Initialized at state initialization of EACirc according to external seed or system time. Internally impleneted as MD5-based generator.
   * **rndGen**  
     All-purpose UNBIASED random generator. Initialized at state initialization of EACirc.
   * **biasRndGen**  
     All-purpose BIASED random generator. Initialized at state initialization of EACirc.
 * **mainLogger**  
-  Main EACirc logging service. Logging stream can be accessed via _mainLogger.out()_ (use aoutput operator _<<_). Flushing the stream causes written data to be prefixed by current time and then flushed. Three main types of logs are distinguished:  
+  Main EACirc logging service. Logging stream can be accessed via _mainLogger.out()_ (use output operator _<<_). Flushing the stream causes written data to be prefixed by current time and then flushed. In EACirc, three main types of logs are distinguished by prefix:  
   * _info_ (operation successful)
   * _warning_ (operation successful, but unintended error may be the cause)
   * _error_ (operation unsuccessful, computation cannot continue)
@@ -48,4 +48,4 @@ Common functions used in the project are implemented in _CommonFnc_. For detaile
 
 ### XML manipulation functions
 
-If you only need XML datatypes (TiXMLElement, etc.) include _tinyxml.h_. If you need functions to load/save XML structures or function manipulation with them, include utility source _XMLProcessor.h_ (detailed documentation of these function is in the header itself).
+If you only need XML datatypes (TiXMLElement, etc.) include _tinyxml.h_. If you need functions to load/save XML structures or functions manipulating XML structures, include utility source _XMLProcessor.h_ (detailed documentation of these function is in the header itself).
