@@ -1,4 +1,4 @@
-Projects are modules for managing test vector, their generation, saving and loading.
+Projects are modules for managing test vectors, their generation, saving and loading.
 
 Projects are identified by their "project constant" (to be found in _EACconstants_) which is used in EACirc configuration file. Every project has to be inheritted from abstract IProject interface and provide implementation at least to methods _generateTestVectors()_ and _shortDescription()_. Projects may access and use all global resources, such as global settings and various random generators (full account of globally accessible resources and their limitations can be found in [framework components description](Framework-components)).
 
