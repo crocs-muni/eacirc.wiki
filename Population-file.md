@@ -18,4 +18,4 @@ root element: eacirc_population
   wrapper element for individual genomes
   * **genome**  
     full genome value in binary format (genome_size x unsigned char)  
-    for details about the genome binary format see [Circuit files description](wiki/Circuit-files)
+    for details about the genome binary format see [Circuit files description](Circuit-files)

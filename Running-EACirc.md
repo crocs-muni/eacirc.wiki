@@ -1,6 +1,6 @@
 To run EACirc, place the configuration file in the same directory as the linked binary and run the binary. Name of the configuration file is specifies in the EACirc constants for files (currently _config.xml_). For available command line arguments, see below. 
 
-Results are generated into separate files into this directory. For details see [score files description](wiki/Score-files) and [circuit files description](wiki/Circuit-files).
+Results are generated into separate files into this directory. For details see [score files description](Score-files) and [circuit files description](Circuit-files).
 
 ### Command-line arguments
 Supported command line parameters for EACirc. They may not all be available in all code branches yet.

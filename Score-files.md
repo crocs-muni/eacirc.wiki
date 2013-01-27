@@ -18,11 +18,11 @@ Each line corresponds to a single generation. Numbers in the line characterize g
   TBD
 
 ## Fitness progress file
-Statistics of the best individual and generation averages, saved according to directives in [configuration file](wiki/Configuration-file). Exact file name can be found in EACirc constants for files (currently _fitnessProgress.txt_).
+Statistics of the best individual and generation averages, saved according to directives in [configuration file](Configuration-file). Exact file name can be found in EACirc constants for files (currently _fitnessProgress.txt_).
 
 Contents details to be added.
 
 ## Graph files
-Statistics of the population best and average fitness, saved according to directives in [configuration file](wiki/Configuration-file). Exact file names can be found in EACirc constants for files (currently _bestfitgraph.txt_ and _avgfitgraph.txt_).
+Statistics of the population best and average fitness, saved according to directives in [configuration file](Configuration-file). Exact file names can be found in EACirc constants for files (currently _bestfitgraph.txt_ and _avgfitgraph.txt_).
 
 Contents details to be added.

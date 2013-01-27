@@ -6,4 +6,4 @@ notes:
 
 -log2file
 
-eacirc.log, scores.log, population-initial.xml, population.xml, state-initial.xml, state.xml, avgfitgraph.txt, bestfitgraph.txt, fitnessProgress.txt, EAC_circuit.bin, EAC_circuit.dot, EAC_circuit.c, EAC_circuit.txt
+config.xml, eacirc.log, scores.log, population-initial.xml, population.xml, state-initial.xml, state.xml, avgfitgraph.txt, bestfitgraph.txt, fitnessProgress.txt, EAC_circuit.bin, EAC_circuit.dot, EAC_circuit.c, EAC_circuit.txt

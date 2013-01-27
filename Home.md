@@ -42,7 +42,7 @@ More geneal info will be here. Paste this general part into main README as well.
   
 ## Project specific docementation
 
-* [**Project eStream**](wiki/projects/Project-eStream)  
+* [**Project eStream**](wiki/Project-eStream)  
   Security of eStream ciphers.
 * **Project SHA-3**  
   Security of SHA-3 hash candidates. Project yet to be added.

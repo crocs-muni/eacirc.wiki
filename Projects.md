@@ -1,10 +1,10 @@
 Projects are modules for managing test vector, their generation, saving and loading.
 
-Projects are identified by their "project constant" (to be found in _EACconstants_) which is used in EACirc configuration file. Every project has to be inheritted from abstract IProject interface and provide implementation at least to methods _generateTestVectors()_ and _shortDescription()_. Projects may access and use all global resources, such as global settings and various random generators (full account of globally accessible resources and their limitations can be found in [framework components description](wiki/Framework-components)).
+Projects are identified by their "project constant" (to be found in _EACconstants_) which is used in EACirc configuration file. Every project has to be inheritted from abstract IProject interface and provide implementation at least to methods _generateTestVectors()_ and _shortDescription()_. Projects may access and use all global resources, such as global settings and various random generators (full account of globally accessible resources and their limitations can be found in [framework components description](Framework-components)).
 
 ### Description of virtual IProject methods
 * **generateTestVectors()**  
-  The most important method for project. When called, new set of test vectors according the configuration in [global settings](wiki/Configuration-file) shall be generated and saved in globally accessible resources (see [framwork components](wiki/Framework-components)). This method must be implemented in project.
+  The most important method for project. When called, new set of test vectors according the configuration in [global settings](Configuration-file) shall be generated and saved in globally accessible resources (see [framwork components](Framework-components)). This method must be implemented in project.
 * **shortDescription()**  
   Short human-readable description of project purpose. This method must be implemented in project.
 * **loadProjectConfiguration()**  

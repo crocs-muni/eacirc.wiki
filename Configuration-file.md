@@ -25,7 +25,7 @@ Project-specific settings are added separate subtrees linked to the root element
     _note: Particular project constatns can be found in project documentation._
   * **EVALUATOR**  
     determines the algorithm to use when evaluating circuits  
-    _note: Evaluator constants and description can be found in [evaluator description](wiki/Evaluator-description)_
+    _note: Evaluator constants and description can be found in [evaluator description](Evaluator-description)_
   * **RECOMMENCE_COMPUTATION**  
     1: program recommences computation from saved state (=> implies load_initial_population)  
     0: program starts from clean initial state
