@@ -11,5 +11,5 @@ The project functionality is separated into several files:
     Provides unified access to all eStream ciphers
   * **ciphers folder**  
     Contains files with general macros used in unified cipher interface and subfolders for cipher source codes.
-    
-Some notes of the ciphers can be found in [the table of eStream ciphers](eStream-ciphers).
+
+Complete configuration of the project can be [found here](Project-eStream-(configuration)). Some notes of the ciphers can be found in [the table of eStream ciphers](eStream-ciphers).
