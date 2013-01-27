@@ -1,7 +1,5 @@
 ### Project constatnt: **101**
 
-Make sure you use supported test vector length (eStream requires length divisible by 8).
-
 Configuration settings for eStream project in EACirc:
 * **EASTREAM**
   * **ESTREAM_USAGE_TYPE**  
@@ -35,3 +33,5 @@ Configuration settings for eStream project in EACirc:
     key content for ciphers (see plaintext types)
   * **IV_TYPE**  
     initialization vector content for ciphers (see plaintext types)
+
+_note: Make sure you use supported test vector length (eStream requires length divisible by 8)._
