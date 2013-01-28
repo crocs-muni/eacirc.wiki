@@ -23,7 +23,7 @@ More geneal info will be here. Paste this general part into main README as well.
   Interface and requirements for project modules.
 * [**Testing EACirc**](wiki/Testing-EACirc)  
   Build-in self-tests using Catch testing framework.
-* [**Third party libraries**](wiki/Third-party-libraries)
+* [**Third party libraries**](wiki/Third-party-libraries)  
   Description, licence and credits of used third-party libraries.
   
 ### Program files structure
