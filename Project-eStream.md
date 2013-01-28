@@ -4,7 +4,7 @@ The project functionality is separated into several files:
   * **EstreamProject**  
     Main project file, implenets public IProject interface.
   * **EastreamConstants**  
-    This file contains all the eStream specific constants and declares public pointer to eStream-specific settings (pEstreamSettings). Should be included by all project files.
+    This file contains all the eStream specific constants and declares public pointer to eStream-specific settings ( _pEstreamSettings_). Should be included by all project files.
   * **EncryptorDecryptor**  
     Provides encryption and decryption routines for eStream ciphers.
   * **EstreamInterface**  
