@@ -8,7 +8,7 @@ Test vector generation is managed by the system of _Projects_. Each project repr
 
 When circuits are to be evaluated, they are interpreted from their numeric form (in _CircuitGenome_) and then their fitness is measured using an evaluator specified in configuration file. All evaluators inherit from _ICircuitEvaluator_. Description of evaluator units can be [found here](Evaluator-description). 
 
-Note: evaluators are independent from projects.
+Note: Evaluators are independent from projects.
 
 ## Gloably accessible resources
 
