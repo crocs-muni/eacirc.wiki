@@ -12,7 +12,7 @@ Projects are identified by their "project constant" (to be found in _EACconstant
 * **initializeProject()**  
   Initialize project structures (allocate memory, etc.). Headers for human-readable test vector file shall be created here. You should **not** use any random or other global resources changing the state in this method.
 * **initializeProjectState()**  
-  This initialization is run just once, after loading project configuration and before generating the first set of test vectors. The state created in this method should be able to be saved/load via saveProjectState()/loadProjectState().
+  This initialization is run just once, after loading project configuration and before generating the first set of test vectors. The state created in this method should be able to be saved/load via saveProjectState()/loadProjectState().  
     _note: When recommencing computation and loading project state, this method is not called at all!_
 * **saveProjectState()**  
   If project maintains internal state, it shall be completely savable and recoverable (to enable computation recommencing). Saved state is a dynamically allocated XML structure with root node _project_ and attributes _type_ (containing project constant) and _description_ (containing short human-readable description).  
