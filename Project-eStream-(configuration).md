@@ -7,6 +7,11 @@ Configuration settings for eStream project in EACirc:
     667: TESTVECT_ESTREAM_DISTINCT  
     668: TESTVECT_ESTREAM_PREDICT_KEY  
     669: TESTVECT_ESTREAM_BITS_TO_CHANGE
+  * **CIPHER_INIT_FREQ**  
+    0: ciphers are initialized with IV and key just once, at the beginning of computation  
+    1: ciphers are reinitialized with new IV and key for every test set  
+    2: ciphers are reinitialized with new IV and key for every test vector  
+    _note: state saving and loading not supported when CIPHER_INIT_FREQ = 0_
   * **ALGORITHM_1**  
     algorithm to use (see [table of ciphers](eStream-ciphers))  
     99: random input
