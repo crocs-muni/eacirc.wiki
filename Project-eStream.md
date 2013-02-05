@@ -6,7 +6,7 @@ The project functionality is separated into several files:
   * **EastreamConstants**  
     This file contains all the eStream specific constants and declares public pointer to eStream-specific settings ( _pEstreamSettings_). Should be included by all project files.
   * **EncryptorDecryptor**  
-    Provides encryption and decryption routines for eStream ciphers.
+    Provides encryption and decryption routines for eStream ciphers. See documentation in code for exact provided functionality.
   * **EstreamInterface**  
     Provides unified access to all eStream ciphers
   * **ciphers folder**  
