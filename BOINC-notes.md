@@ -7,5 +7,5 @@ A handful of notes for running EACirc in the lab (LaBAK@BOINC).
 ### CLI options to use
 -log2file
 
-### files to retrieve
+### Files to retrieve
 config.xml, eacirc.log, scores.log, population_initial.xml, population.xml, state_initial.xml, state.xml, avgfit_graph.txt, bestfit_graph.txt, fitness_progress.txt, EAC_circuit.bin, EAC_circuit.dot, EAC_circuit.c, EAC_circuit.txt
