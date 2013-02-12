@@ -53,7 +53,7 @@ To target the application on XP machines, download VS2012 update1 and set comati
 (quotation from [this MSDN blog post](http://blogs.msdn.com/b/vcblog/archive/2012/06/15/10320645.aspx))
 
 #### MinGW
-Unfortunately, MinGW does not support static linking, as it depends on MSVCRT.dll (Microsoft Visual C Runtime Library). To run MinGW build on other machines, provide library libgcc_s_dw2-1.dll with the binary executable.
+Unfortunately, MinGW does not support static linking, as it depends on MSVCRT.dll (Microsoft Visual C Runtime Library). To run MinGW build on other machines, provide library _libgcc_s_dw2-1.dll_ with the binary executable.
 
 #### GCC
 For static linking, just use flag _-static_ (or flags _-static -static-libgcc -static-libstdc++_). If using QtCreator, add _LFLAGS += -static -static-libgcc -static-libstdc++_ do project file.
