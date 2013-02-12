@@ -27,7 +27,7 @@ For running comfortably from within the Qt Creator, separate run folder can be u
 * in project run settings edit the working directory (e.g. to "%{buildDir}/../run")  
 * add cutom build step: cp (command) ../EACirc/config.xml config.xml (arguments) in %{buildDir}/../run (working dir)  
 * if planning to run from cli, add cutom build step: cp (command) EACirc %{buildDir}/run (arguments) in %{buildDir} (working dir)  
-* custom clean step: rm (command) -f *.txt *.dot *.bin *.c *.log *.xml (arguments) in %{buildDir}/../run (working dir)
+* custom clean step: rm (command) -f *.txt *.dot *.bin *.c *.log *.xml *.2 (arguments) in %{buildDir}/../run (working dir)
     
 ## GNU Make
 
