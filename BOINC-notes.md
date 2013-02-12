@@ -4,7 +4,7 @@ A handful of notes for running EACirc in the lab (LaBAK@BOINC).
 QRNG_PATH: C:\\!RNG\  
 QRNG_MAX_INDEXR: 192
 
-Also present C:\boincdata\!RNG\Random\0.bin ... 99.bin (files) - but should not be used due to uncertain origin and wrong names
+Also present C:\boincdata\\!RNG\Random\0.bin ... 99.bin (files) - but should not be used due to uncertain origin and wrong names
 
 ### Config transformation (example)
 0: (\<PROB_MUTATION>)(\S+)(<\/PROB_MUTATION>) -> \1 <? $id*0.05 ?> \3  
