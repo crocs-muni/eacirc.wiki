@@ -49,11 +49,11 @@ There are several targets for make:
 For static linking, set _/MT_ (multi-threaded) linking in _Project Properties > Configuration Properties > C/C++ > Code Generation > Runtime Library_. For dynamic linking, set _/MD_ (multi-threaded DLL).
 
 To target the application on XP machines, download VS2012 update1 and set comatible platform toolset in _Project Properties > Configuration Properties > General > Platform Toolset_. Info about XP deployment:
-> The C++ runtime and libraries that accompany Visual Studio 2012 contain dependencies on several Windows API functions that exist only on Windows Vista and higher versions of the OS.  This means that applications built with Visual Studio 2012�s C++ compiler will fail to load and execute on Windows XP.
+> The C++ runtime and libraries that accompany Visual Studio 2012 contain dependencies on several Windows API functions that exist only on Windows Vista and higher versions of the OS.  This means that applications built with Visual Studio 2012's C++ compiler will fail to load and execute on Windows XP.
 (quotation from [this MSDN blog post](http://blogs.msdn.com/b/vcblog/archive/2012/06/15/10320645.aspx))
 
 #### MinGW
-Unfortunately, MinGW does not support static linking, as it depends on MSVCRT.dll (Microsoft Visual C Runtime Library).
+Unfortunately, MinGW does not support static linking, as it depends on MSVCRT.dll (Microsoft Visual C Runtime Library). To run MinGW build on other machines, provide library libgcc_s_dw2-1.dll with the binary executable.
 
 #### GCC
 For static linking, just use flag _-static_ (or flags _-static -static-libgcc -static-libstdc++_). If using QtCreator, add _LFLAGS += -static -static-libgcc -static-libstdc++_ do project file.
