@@ -38,5 +38,8 @@ Configuration settings for eStream project in EACirc:
     key content for ciphers (see plaintext types)
   * **IV_TYPE**  
     initialization vector content for ciphers (see plaintext types)
+  * **GENERATE_STREAM**  
+    datastream generation mode - generate infinite stream of ciphertexts according to settings (used for statistical testig, e.g. Dieharder)  
+    _note: This mode prevents evolution from starting and must be ended by killing the program externally._
 
 _note: Make sure you use supported test vector length (eStream requires length divisible by 8)._
