@@ -1,5 +1,11 @@
 A handful of notes for running EACirc in the lab (LaBAK@BOINC).
 
+### Pregenerated random files
+QRNG_PATH: C:\!RNG\  
+QRNG_MAX_INDEXR: 192
+
+Also present C:\boincdata\!RNG\Random\0.bin ... 99.bin (files) - but should not be used due to uncertain origin and wrong names
+
 ### Config transformation (example)
 0: (\<PROB_MUTATION>)(\S+)(<\/PROB_MUTATION>) -> \1 <? $id*0.05 ?> \3  
 0: (\<ROUNDS_ALG_1>)(\d+)(<\/ROUNDS_ALG_1>) -> \1 <? 1 + $id % 30 ?> \3
