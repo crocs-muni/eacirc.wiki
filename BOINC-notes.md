@@ -1,7 +1,7 @@
 A handful of notes for running EACirc in the lab (LaBAK@BOINC).
 
 ### Pregenerated random files
-QRNG_PATH: C:\\!RNG\  
+QRNG_PATH: C:\RNG\  
 QRNG_MAX_INDEXR: 192
 
 Also present C:\boincdata\\!RNG\Random\0.bin ... 99.bin (files) - but should not be used due to uncertain origin and wrong names
