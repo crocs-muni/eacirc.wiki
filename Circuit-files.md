@@ -1,6 +1,6 @@
 Generated circuits, ideal for static testing or other use.
 
-## Binary format (.bin)
+## Generation format (.xml)
 
 Contents details to be added.
 
