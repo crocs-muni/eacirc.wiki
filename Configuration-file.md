@@ -103,6 +103,8 @@ Project-specific settings are added separate subtrees linked to the root element
      * **FNC_ROTR**  
        rotation right - right bit rotation of the input  
        TBD: how many inputs are allowed?
+     * **BITSELECTOR**  
+       TBD: description
      * **FNC_SUM**  
        sum - addition of all the inputs
      * **FNC_SUBS**  
@@ -117,7 +119,6 @@ Project-specific settings are added separate subtrees linked to the root element
      * **FNC_READX**  
        input read - return the input on index equal to input (the only way to access input bytes with bigger indexes than selector layer size)  
        TBD: how many inputs?
-     * **TBD: what happened to BITSELECTOR?**
 * **TEST_VECTORS**
   * **TEST_VECTOR_LENGTH**  
     length of the test vectors in bytes  
