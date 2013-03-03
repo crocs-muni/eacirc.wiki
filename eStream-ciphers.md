@@ -21,7 +21,7 @@ ronds? = can the cipher be run in reduced number of rounds? (standard round-coun
     10  Grain       yes     1-13 (13)  
     11  HC          yes     1-2 (2)
     12  Hermes      yes     1-13 (10)  
-    13  LEX         ! (D)   1-10 (10) (up to 14 when altering internal constant)
+    13  LEX         yes     1-10 (10) (up to 14 when altering internal constant)
     14  MAG         yes     no
     15  MICKEY      yes     no
     16  Mir-1       yes     no
@@ -43,7 +43,6 @@ ronds? = can the cipher be run in reduced number of rounds? (standard round-coun
 (A) passing same streams for output every time, not used  
 (B) unable to get it working, not used  
 (C) cannot use 128b IV (only 80b)  
-(D) works in Linux, not in Windows(Qt), should be working!  
 (E) not implemented in EncryptorDecryptor.cpp, not used  
 (F) does not work, sould be working!  
 (G) seems to work in Ubuntu, TBD: win
