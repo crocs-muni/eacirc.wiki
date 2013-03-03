@@ -21,7 +21,7 @@ ronds? = can the cipher be run in reduced number of rounds? (standard round-coun
     10  Grain       yes     1-13 (13)  
     11  HC          yes     1-2 (2)
     12  Hermes      yes     1-13 (10)  
-    13  LEX         ! (D)   1-9,11,13 (13)
+    13  LEX         ! (D)   1-10 (10) (up to 14 when altering internal constant)
     14  MAG         yes     no
     15  MICKEY      yes     no
     16  Mir-1       yes     no
