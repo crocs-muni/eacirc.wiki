@@ -48,9 +48,15 @@ Project-specific settings are added separate subtrees linked to the root element
   * **QRNG_PATH**  
     path to files with random data, relative from the executed binary or absolute ( _note: path must end with a directory separator_ )  
     only first 10 MB of each file are used (or less if file is smaller)  
-    file names follow pattern _Random<num>.bin_ where 0 <= _<num>_ <= maxIndex and <num> has left zeroes up to width of maxIndex
+    file names follow pattern _Random<num>.bin_ where 0 <= _<num>_ <= maxIndex and <num> has left zeroes up to width of maxIndex  
+    more than one path can be entered, separated by semicolon (in this case, they are considered as alternatives)
   * **QRNG_MAX_INDEX**  
     maximal index of random data file (not total number of files!)
+* **CUDA**  
+  * **ENABLED**  
+    1: CUDA support enabled  
+    0: CUDA support disabled
+  * **TBD**
 * **GA**
   * **EVOLUTION_OFF**  
     1: evolution is off, test vector generation and evolution is done every generation (=> implies load_initial_population)  
@@ -120,13 +126,16 @@ Project-specific settings are added separate subtrees linked to the root element
        input read - return the input on index equal to input (the only way to access input bytes with bigger indexes than selector layer size)  
        TBD: how many inputs?
 * **TEST_VECTORS**
-  * **TEST_VECTOR_LENGTH**  
+  * **INPUT_LENGTH**  
     length of the test vectors in bytes  
-  * **NUM_TEST_VECTORS**  
+  * **OUTPUT_LENGTH**  
+    length of the expected outputs in bytes  
+    _note: This may be different than circuit output size._  
+  * **SET_SIZE**  
     number of test vectors in a test set  
-  * **TEST_VECTOR_CHANGE_FREQ**  
+  * **SET_CHANGE_FREQ**  
     number of generations to wait to regenerate test vectors
-  * **TEST_VECTOR_CHANGE_PROGRESSIVE**  
+  * **SET_CHANGE_PROGRESSIVE**  
     1: change test vectors progressively, more often in the beginning and less often in the end  
     0: change test vectors periodically as set by TEST_VECTOR_CHANGE_FREQ  
     _note: Progressive test vector changing does not support state saving._
