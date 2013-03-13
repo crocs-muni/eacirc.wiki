@@ -59,12 +59,14 @@ The EACirc framework consists of main application and several supporting tools a
 * **Project TED**  
   Security of the Tiny Encription Algorithm.
 
-## Supporting tools and scripts
+## Supporting tools, scripts, related works
 
 * **Checker**  
   Static checker for the generated circuits in C syntax.
 * **Scripts**  
   Supporting script: downloading and processing results.
+* **Related work**  
+  Related work to be added.
 
 ## Authors
 The framework is developed at the [Laboratory of Security and Applied Cryptography](http://www.fi.muni.cz/research/laboratories/labak/), [Masaryk University](http://www.muni.cz/), Brno, Czech Republic.
@@ -78,4 +80,4 @@ The framework is developed at the [Laboratory of Security and Applied Cryptograp
 * **Petr Švenda**  
   2008-now (project lead, initial implementation)
 * **Martin Ukrop**  
-  2012-now (TBD)
+  2012-now (framework model, refactoring, SHA-3 candidates testing, supporting tools)
