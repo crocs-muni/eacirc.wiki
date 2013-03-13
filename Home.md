@@ -9,7 +9,7 @@ The learning stage incorporates genetic programming principles:
 * individuals with high 'fitness' are altered ('sexiual crossover' and a small chance of 'mutation');
 * the process starts over with this new 'generation' of circuits.
 
-# EACirc Framework
+## EACirc Framework
 
 The EACirc framework consists of main application and several supporting tools and scripts. The modular design allows for easy addition of new problem modules ('projects'). 
 
