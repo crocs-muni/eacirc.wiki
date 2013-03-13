@@ -48,7 +48,7 @@ More geneal info will be here. Paste this general part into main README as well.
   Security of SHA-3 hash candidates. Project yet to be added.
 
 ## Authors
-* **Martin Čermák**  
+* **Milan Čermák**  
   2012-now (CUDA support)
 * **Matěj Prišťák**  
   2011-2012 (object model and refactoring, batch mode for BOINC via XML, eStream candidates testing)
