@@ -1,6 +1,6 @@
 This page gives a brief description of EACirc's internal structure.
 
-After running EACirc the _Main_ source parses the command line arguments and runs alternative flows if necessary (self-testing, standalone circuit testers). Then _Main_ creates one instance of _EACirc_ object, makes it load configration and initialize and then run. The 'run-loop' in _EACirc_ object interleaves evolution, test vector generation, population evaluation and state saving as needed ([detailed accounts here](Main-computatuion-loop)).
+After running EACirc the _Main_ source parses the command line arguments and runs alternative flows if necessary (self-testing). Then _Main_ creates one instance of _EACirc_ object, makes it load configration and initialize and then run. The 'run-loop' in _EACirc_ object interleaves evolution, test vector generation, population evaluation and state saving as needed ([detailed accounts here](Main-computatuion-loop)).
 
 Evolution and basic population statistics are handled by [GAlib](Third-party-libraries).
 
