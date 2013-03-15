@@ -1,10 +1,8 @@
-This file holds complete state of all random generators, seeds and basic run info.
+This file holds complete state of all random generators, seeds and basic run info. 
 
-File is formatted as XML document, odrer of the directives is irrelevant, if parent-child relations are kept. The file is validated as XML when loaded -- if not valid, program will refuse to load it.
+It is formatted as XML document, order of the directives is irrelevant, if parent-child relations are kept. The file is validated as XML when loaded -- if not valid, program will refuse to load it. Exact file name can be found in EACirc constants for files. (currently _state.xml_)
 
-Exact file name can be found in EACirc constants for files. (currently _state.xml_)
-
-_note: If not said differently, for bool variables is any non-zero value considered as '1'_
+_Note: If not said differently, for bool variables is any non-zero value considered as '1'_
 
 ## XML strucutre
 
@@ -23,16 +21,20 @@ root element: eacirc_state
   wrapper element for random generators
   * **main_generator**  
     state of generator used for seeding generators (primary source of entropy)
+  * **galib_generator**  
+    state of generator used for evolutionary stuff (GAlib reseeding, circuit initialization, mutation and crossover)
   * **rndgen**  
     state of generator handling common requests for random
   * **biasrndgen**  
     state of biased random generator
 * **project**  
-  current project state, mostly project-specific, but following 2 attributes are recommended/compulsory (?, TBD)
+  current project state, mostly project-specific, following 3 attributes are generated automatically by the framework  
   * **type**  
     project constant
   * **description**
-    short, human-readabke project description
+    short, human-readable project description
+  * **loadable**  
+    is the project state loadable/recoverable?
 
 ### Structure of generators
 
