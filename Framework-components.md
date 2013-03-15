@@ -23,24 +23,28 @@ After including _EACglobals.h_, you have access to following resources:
   Constants for error status with function _ErrorToString(int)_ included from _Status.h_.
 * **random generators**  
   * **mainGenerator**  
-    Unbiased generator intended primarily for seeding other generators and objects. Should not be used for basic random operations. Initialized at state initialization of EACirc according to external seed or system time. Internally impleneted as MD5-based generator.
+    Unbiased generator intended primarily for seeding other generators and objects. It should NOT be used for basic random operations. Initialized at state initialization of EACirc according to external seed or system time. Internally impleneted as MD5-based generator.
+  * **galibGenerator**  
+    Unbiased generator intended for evolutionary purposes only (GAlib reseeding, circuit initialization, mutation, crossover). Using this generator for other purposes will break the ability of repeating the computation from the file with pregenerated test vectors!
   * **rndGen**  
     All-purpose UNBIASED random generator. Initialized at state initialization of EACirc.
   * **biasRndGen**  
     All-purpose BIASED random generator. Initialized at state initialization of EACirc.
 * **mainLogger**  
-  Main EACirc logging service. Logging stream can be accessed via _mainLogger.out()_ (use output operator _<<_). Flushing the stream causes written data to be prefixed by current time and then flushed. In EACirc, three main types of logs are distinguished by prefix:  
-  * _info_ (operation successful)
-  * _warning_ (operation successful, but unintended error may be the cause)
-  * _error_ (operation unsuccessful, computation cannot continue)
+  Main EACirc logging service. Logging stream can be accessed via _mainLogger.out()_ (use output operator _<<_). Flushing the stream causes written data to be prefixed by current time and then flushed. In EACirc, four main types of logs are distinguished by parameter for the _out()_ method:  
+  * _LOGGER_INFO_ (operation successfull, just informing the user)
+  * _LOGGER_WARNING_ (operation error, recoverable - possibly something, that may just imply some error somewhere)
+  * _LOGGER_ERROR_ (execution error, unrecoverable - program should end without finishing computation)  
+  * _other_ (no prefix in logger output, accessed by using the _out()_ method without any parameters)
 * **pGlobals**  
   Pointer to global memory with settings, test vectors and statistics.
   * **settings**  
-    Data structure with EACirc and project settings (arrangement corresponding to [configuration file](Configuration-file)).
+    Data structure with EACirc and project settings (arrangement corresponding to [configuration file](Configuration-file)) with some additional extra information (see code header for further details).  
+    _Important: The consistency of extra information is maintained manually by the programmer._
   * **stats**  
     Statistics of current generation. For more details, see documentation in code.
   * **testVectors**  
-    2D array of unsigned chars containing current test vector set.
+    Arrays of unsigned chars containing current test vector set - inputs, expected outputs, circuit outputs and a boolean indicating nwe set has been generated.
   * **precompPow**  
     Precomputed powers of two to make computations faster.
 
