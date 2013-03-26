@@ -1,6 +1,6 @@
-To be added.
-
 ## GAlib
+
+To be added.
 
 ## TinyXML
 
@@ -12,4 +12,4 @@ It was created by Lee Thomason and distributed under the zlib/libpng License (fu
 
 CATCH is a C++ Automated Test Cases in Headers and is a multi-paradigm automated test framework for C, C++ and Objective-C. It is implemented entirely in a set of headers, but is packaged up as a single header for extra convenience.
 
-It is distributed under Boost Software License (full licence included in the project). For further details, documentation and examples see [project's GitHub page](http://github.com/philsquared/Catch).
+It was created by Phil Nash and distributed under Boost Software License (full licence included in the project). For further details, documentation and examples see [project's GitHub page](http://github.com/philsquared/Catch).
