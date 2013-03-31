@@ -68,22 +68,18 @@ Project-specific settings are added separate subtrees linked to the root element
   * **POPULATION_SIZE**  
     number of genomes in a population
 * **CIRCUIT**
-  * **GENOME_SIZE**  
-    size of individual genome  
-    (TBD: determine genome size from maximal circuit dimensions)
   * **NUM_LAYERS**  
-    total number of layers in a circuit (including input and output layers)
-  * **NUM_SELECT_LAYERS**  
-    number of layers with input instructions (? TBD)
+    total number of layers in a circuit (excludong input and output layers)
   * **SIZE_LAYER**  
     number of functions allowed in one circuit layer  
     _note: current maximum is 32, due to representing objects by unsigned longs (32 bits)_
   * **SIZE_INPUT_LAYER**  
     number if inputs in the selector layer (these are automatically attached to first bytes of test vectors)
   * **SIZE_OUTPUT_LAYER**  
-    number of outputs in the final layer
+    number of outputs in the final layer, must not be greater than common layer size
   * **NUM_CONNECTORS**  
-    determines number of connectors between two layers (? TBD)
+    determines maximal number of connectors to a node  
+    _note: current maximum is 32, due to representing connectors as bits in unsigned longs_
   * **ALLOW_PRUNNING**  
     1: when saving circuits, save also prunned version of each (version without useless functions and connectors)  
     0: only save full circuits, do not prune
