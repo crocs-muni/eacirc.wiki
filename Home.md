@@ -11,7 +11,10 @@ The learning stage incorporates genetic programming principles:
 
 ## EACirc Framework
 
-The EACirc framework consists of main application and several supporting tools and scripts. The modular design allows for easy addition of new problem modules ('projects'). 
+The EACirc framework consists of main application and several supporting tools and scripts. The modular design allows for easy addition of new problem modules ('projects') and output interpretation modules ('evaluators'). Currently, the project has following main parts:
+* **EACirc** - the main application, constructs circuits using evolutionary principles.
+* **Checker** - small tool used for static checking of evolved circuits on pregenerated test vectors.
+* **utils** - set of scripts and small programs used for results processing.
 
 ## EACirc framework documentation
 
