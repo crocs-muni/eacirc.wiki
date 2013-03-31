@@ -31,6 +31,7 @@ The EACirc framework consists of main application and several supporting tools a
   Description of main program loop, order of actions.
 * [**Projects**](wiki/Projects)  
   Interface and requirements for project modules.
+* [**Evaluators**](wiki/Evaluators)
 * [**CUDA support**](wiki/CUDA-support)  
   Details of CUDA support for evaluating circuits.
 * [**Testing EACirc**](wiki/Testing-EACirc)  
