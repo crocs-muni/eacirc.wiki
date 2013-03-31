@@ -2,14 +2,32 @@ Projects are modules for managing test vectors, their generation, saving and loa
 
 Projects are identified by their "project constant" (to be found in _EACconstants_) which is used in EACirc configuration file. Every project has to be inheritted from abstract _IProject_ interface and provide implementation at least to methods _generateTestVectors()_ and _shortDescription()_. Projects may access and use all global resources, such as global settings and various random generators (full account of globally accessible resources and their limitations can be found in [framework components description](Framework-components)).
 
-### Description of virtual IProject methods
-##### Pure virtual methods (required by every project)
+## Functionality implemented on the project layer
+
+General functionality implemented _solely_ on project layer includes following:
+* Project **constant** is automatically set in general project constructor and can be accessed anytime using constant method _getProjectType()_.
+* If **project-specific evaluator** was allocated (this would be done in _initializeProject()_), it is deallocated automatically at project destruction. During its existance, it can be accessed via project's _getProjectEvaluator()_ method.
+* Header for **test vector file** with general circuit settings is automatically created in general project constructor (if test vector saving is enabled).
+
+Some important methods of projects are private in IProject, because they should be called via general project interface that provides functionality useful for all projects. These are mostly distinguished by the suffix _-Main_ in their public variant. The functionality on the project layer is as follows:
+* **initializeProjectMain()**  
+  Calls _initializeProject()_. Then adds separator (empty line) in test vectors file (this could not have been done earlier, since project-specific settings are written to the header only during the project initialization).
+* **saveProjectStateMain()**  
+  Creates project state tree with project constant, description and loadability attribute.  
+  _Note: Beware, all projects are unloadable by default!_
+* **loadProjectStateMain()**  
+  Checks, if the project constant is correct and whether the project state is loadable. Then calls _loadProjectState()_.
+* **generateAndSaveTestVectors()**  
+  Calls _generateTestVectors()_, then saves the vectors (both inputs and outputs) to the test vector file (if test vector saving is enabled).
+
+## Description of virtual IProject methods
+### Pure virtual methods (required by every project)
 * **shortDescription()**  
   Short human-readable description of project purpose. This method must be implemented in project.
 * **generateTestVectors()**  
   The most important method for project. When called, new set of test vectors according the configuration in [global settings](Configuration-file) shall be generated and saved in globally accessible resources (see [framwork components](Framework-components)). This method must be implemented in project.
 
-##### Virtual methods (optional in projects)
+### Virtual methods (optional in projects)
 * **loadProjectConfiguration()**  
   Load project-specific settings from main configuration file. Root of the configuration file is handed in argument (it should neither be modified not deallocated). Project configuration should be kept in single structure and its address shall be provided in globally accessible resources as _(void*)_ type. You should **not** use any random or other global resources changing the state in this method.
 * **initializeProject()**  
