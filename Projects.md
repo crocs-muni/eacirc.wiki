@@ -8,6 +8,7 @@ Projects are identified by their "project constant" (to be found in _EACconstant
   Short human-readable description of project purpose. This method must be implemented in project.
 * **generateTestVectors()**  
   The most important method for project. When called, new set of test vectors according the configuration in [global settings](Configuration-file) shall be generated and saved in globally accessible resources (see [framwork components](Framework-components)). This method must be implemented in project.
+
 ##### Virtual methods (optional in projects)
 * **loadProjectConfiguration()**  
   Load project-specific settings from main configuration file. Root of the configuration file is handed in argument (it should neither be modified not deallocated). Project configuration should be kept in single structure and its address shall be provided in globally accessible resources as _(void*)_ type. You should **not** use any random or other global resources changing the state in this method.
