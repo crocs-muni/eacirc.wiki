@@ -5,7 +5,7 @@ EACirc produces number of output files containing circuits, statistics and saved
 These files are formatted as XML documents, order of the directives is irrelevant, if parent-child relations are kept (with one exception, see below). The files is validated as XML when loaded -- if not valid, program will refuse to load them. If it is not said differently, for bool variables is any non-zero value considered as '1'.
 
 ### Configuration file
-Holds all configuration directives needed to run EACirc. For project specific parts, see project documentation. For its structure and semantics, see [detailed XML structure](Configuration-file-(XML)).
+Holds all configuration directives needed to run EACirc. For project specific parts, see project documentation. For its structure and semantics, see [detailed XML structure](Configuration-file-(XML\)).
 ### [State file](State-file)
 Holds complete state of all random generators, seeds and basic run info.
 ### [Population file](Population-file)
