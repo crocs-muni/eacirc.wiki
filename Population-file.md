@@ -16,7 +16,7 @@ root element: eacirc_population
   * **size_layer**  
     number of functions allowed in one circuit layer
   * **size_input_layer**  
-    number if inputs in the selector layer (these serve as inputs to the first function layer)
+    number of inputs in the selector layer (these serve as inputs to the first function layer)
   * **size_output_layer**  
     number of outputs in the final layer, must not be greater than common layer size
 * **population**  
