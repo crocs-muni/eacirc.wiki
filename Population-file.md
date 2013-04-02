@@ -10,10 +10,18 @@ root element: eacirc_population
 
 * **population_size**  
   number of genomes in a population
-* **genome_size**  
-  size of individual genome
+* **circuit dimensions**  
+  * **num_layers**  
+    gggg
+  * **size_layer**  
+    bbb
+  * **size_input_layer**  
+    ggg
+  * **size_output_layer**  
+    ggg
 * **population**  
   wrapper element for individual genomes
   * **genome**  
     full genome value in binary format (genome_size x unsigned char)  
-    for details about the genome binary format see [Circuit files description](Circuit-files)
+    individual genes are represented in numerical form, separated by space  
+    circuit layers are separated by 3 consecutive spaces (alternating connector layers and function layers)
