@@ -16,8 +16,7 @@ The EACirc framework consists of main application and several supporting tools a
 * **Checker** - small tool used for static checking of evolved circuits on pregenerated test vectors.
 * **utils** - set of scripts and small programs used for results processing.
 
-## EACirc framework documentation
-
+## EACirc framework user documentation
 * [**Building instructions**](wiki/Building-EACirc)  
   Step-by-step instructions for building EACirc in MS Visual Studio, Qt Creator or GNU Make.
 * [**Running instructions**](wiki/Running-EACirc)  
@@ -27,7 +26,7 @@ The EACirc framework consists of main application and several supporting tools a
 * [**LaBAK@BOINC**](wiki/BOINC-notes)  
   Notes for running the project on LaBAK's BOINC server.
 
-### Framework development documentation
+## Framework development documentation
 * [**Framework components**](wiki/Framework-components)  
   Components of EACirc, globally accessible resources.
 * [**Main computation loop**](wiki/Main-computation-loop)  
@@ -42,23 +41,10 @@ The EACirc framework consists of main application and several supporting tools a
   Build-in self-tests using Catch testing framework.
 * [**Third party libraries**](wiki/Third-party-libraries)  
   Description, licence and credits of used third-party libraries.
-  
-### Program files structure
-* [**Configuration file**](wiki/Configuration-file)  
-  Holds all configuration directives needed to run EACirc. For project specific parts, see project documentation.
-* [**State file**](wiki/State-file)  
-  Holds complete state of all random generators, seeds and basic run info.
-* [**Population file**](wiki/Population-file)  
-  Holds basic population info and full genomes (no statistics!).
-* [**Score files**](wiki/Score-files)  
-  Result files with average and best scores, galib log file.
-* [**Circuit files**](wiki/Circuit-files)  
-  Generated circuits, ideal for static testing or other use.
-* [**Other files**](wiki/Other-files)  
-  Fraction file, log file, test vector files.
+* [**Program files structure**](Program-files-structure)  
+  EACirc produces number of output files containing circuits, statistics and saved state.
   
 ## Project specific docementation
-
 * [**Project eStream**](wiki/Project-eStream)  
   Security of eStream ciphers.
 * **Project SHA-3**  
@@ -67,7 +53,6 @@ The EACirc framework consists of main application and several supporting tools a
   Security of the Tiny Encription Algorithm.
 
 ## Supporting tools, scripts, related works
-
 * **Checker**  
   Static checker for the generated circuits in C syntax.
 * **Scripts**  
