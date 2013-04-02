@@ -1,13 +1,3 @@
-This file holds all configuration directives needed to run EACirc. For project specific parts, see project documentation.
-
-File is formatted as XML document, odrer of the directives is irrelevant, if parent-child relations are kept. The file is validated as XML when loaded -- if not valid, program will refuse to load it.
-
-Exact file name can be found in EACirc constants for files. (currently _config.xml_)
-
-_note: If not said differently, for bool variables is any non-zero value considered as '1'._
-
-## XML strucutre
-
 root element: EACIRC
 
 Project-specific settings are added separate subtrees linked to the root element. Their structure is described in project documentation.
