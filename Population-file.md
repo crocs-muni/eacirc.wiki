@@ -12,13 +12,13 @@ root element: eacirc_population
   number of genomes in a population
 * **circuit dimensions**  
   * **num_layers**  
-    gggg
+    total number of layers in a circuit (excluding input and output layers)
   * **size_layer**  
-    bbb
+    number of functions allowed in one circuit layer
   * **size_input_layer**  
-    ggg
+    number if inputs in the selector layer (these serve as inputs to the first function layer)
   * **size_output_layer**  
-    ggg
+    number of outputs in the final layer, must not be greater than common layer size
 * **population**  
   wrapper element for individual genomes
   * **genome**  
