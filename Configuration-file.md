@@ -69,12 +69,12 @@ Project-specific settings are added separate subtrees linked to the root element
     number of genomes in a population
 * **CIRCUIT**
   * **NUM_LAYERS**  
-    total number of layers in a circuit (excludong input and output layers)
+    total number of layers in a circuit (excluding input and output layers)
   * **SIZE_LAYER**  
     number of functions allowed in one circuit layer  
     _note: current maximum is 32, due to representing objects by unsigned longs (32 bits)_
   * **SIZE_INPUT_LAYER**  
-    number if inputs in the selector layer (these are automatically attached to first bytes of test vectors)
+    number of inputs in the selector layer (these serve as inputs to the first function layer)
   * **SIZE_OUTPUT_LAYER**  
     number of outputs in the final layer, must not be greater than common layer size
   * **NUM_CONNECTORS**  
