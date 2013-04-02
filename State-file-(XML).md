@@ -1,11 +1,3 @@
-This file holds complete state of all random generators, seeds and basic run info. 
-
-It is formatted as XML document, order of the directives is irrelevant, if parent-child relations are kept. The file is validated as XML when loaded -- if not valid, program will refuse to load it. Exact file name can be found in EACirc constants for files. (currently _state.xml_)
-
-_Note: If not said differently, for bool variables is any non-zero value considered as '1'_
-
-## XML strucutre
-
 root element: eacirc_state
 
 * **generations_required**  
