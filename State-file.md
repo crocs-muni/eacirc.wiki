@@ -31,7 +31,7 @@ root element: eacirc_state
   current project state, mostly project-specific, following 3 attributes are generated automatically by the framework  
   * **type**  
     project constant
-  * **description**
+  * **description**  
     short, human-readable project description
   * **loadable**  
     is the project state loadable/recoverable?
