@@ -4,7 +4,7 @@ Num | Hash function | State | OutLengths | NumRounds | Note | Webpage
 ----|----|----|----|----|----|----
 1 | **Abacus** | ok | 1-x (?) | 1-280 (135) | numRounds only changes dataLength in final() operation | ?
 2 | **ARIRANG** | ok | 224, 256, 384, 512 | 0-4 (4) | | [website](http://cist.korea.ac.kr/~arirang)
-3 | Aurora| ok | ? | ? | ? | ?
+3 | **Aurora** | ok | 224, 256, 384, 512 | 0-16 (17) | One final round is always added, rounds are executed always 2 together | ?
 4 | Blake | ok | ? | ? | ? | [webpage](http://131002.net/blake/)
 5 | Blender | ok | ? | ? | ? | ?
 6 | Blue Midnight Wish | ok | ? | ? | ? | [webpage](http://www.q2s.ntnu.no/sha3_nist_competition/start)
