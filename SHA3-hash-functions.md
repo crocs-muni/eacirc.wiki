@@ -39,7 +39,7 @@ Num | Hash function | State | Supported output lengths | Number of rounds | Lice
 35 | Sarmal| ok | ? | ? | ? | ?
 36 | Shabal | ok | ? | ? | ? | [webpage](http://www.shabal.com/)
 37 | Shameta| ok | ? | ? | ? | ?
-38 | SHAvite-3| ok | ? | ? | ? | [webpage]http://www.cs.technion.ac.il/~orrd/SHAvite-3/
+38 | SHAvite-3| ok | ? | ? | ? | [webpage](http://www.cs.technion.ac.il/~orrd/SHAvite-3/)
 39 | SIMD| ok | ? | ? | ? | [webpage](http://www.di.ens.fr/~leurent/simd.html)
 40 | Skein| ok | ? | ? | ? | [webpage](http://www.skein-hash.info/)
 41 | SpectralHash| ok | ? | ? | ? | ?
