@@ -1,8 +1,8 @@
 Table containing some useful information about the SHA-3 candidate functions along with their licence conditions and link to authors' website. Further details about the SHA-3 public competition can be found [on NIST's website](http://csrc.nist.gov/groups/ST/hash/sha-3/index.html) or [The SHA-3 Zoo](http://ehash.iaik.tugraz.at/wiki/The_SHA-3_Zoo) at ECRYPT project.
 
-Num | Hash function | State | OutLengths | NumRounds | Licence | Webpage
+Num | Hash function | State | OutLengths | NumRounds | Note | Webpage
 ----|----|----|----|----|----|----
-1 | Abacus | ok | ? | ? | ? | ?
+1 | Abacus | ok | ? | 1-280 (135) | numRounds only changes dataLength in final() | ?
 2 | ARIRANG| ok | ? | ? | ? | ?
 3 | Aurora| ok | ? | ? | ? | ?
 4 | Blake | ok | ? | ? | ? | [webpage](http://131002.net/blake/)
