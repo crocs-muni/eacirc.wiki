@@ -3,7 +3,7 @@ Table containing some useful information about the SHA-3 candidate functions alo
 Num | Hash function | State | OutLengths | NumRounds | Note | Webpage
 ----|----|----|----|----|----|----
 1 | **Abacus** | ok | 1-x (?) | 1-280 (135) | numRounds only changes dataLength in final() operation | none
-2 | **ARIRANG** | ok | 224, 256, 384, 512 | 0-4 (4) | | [website](http://cist.korea.ac.kr/~arirang)
+2 | **ARIRANG** | ok | 224, 256, 384, 512 | 0-4 (4) | | [webspage](http://cist.korea.ac.kr/~arirang)
 3 | **Aurora** | ok | 224, 256, 384, 512 | 0-16 (17) | one final round is always added, rounds are executed always 2 together | [webpage](http://www.sony.net/Products/cryptography/aurora/?j-short=aurora)
 4 | Blake | ok | ? | ? | ? | [webpage](http://131002.net/blake/)
 5 | Blender | ok | ? | ? | ? | ?
