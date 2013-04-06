@@ -2,7 +2,7 @@ Table containing some useful information about the SHA-3 candidate functions alo
 
 Num | Hash function | State | OutLengths | NumRounds | Note | Webpage
 ----|----|----|----|----|----|----
-1 | Abacus | ok | ? | 1-280 (135) | numRounds only changes dataLength in final() | ?
+1 | **Abacus** | ok | ? | 1-280 (135) | numRounds only changes dataLength in final() operation | ?
 2 | ARIRANG| ok | ? | ? | ? | ?
 3 | Aurora| ok | ? | ? | ? | ?
 4 | Blake | ok | ? | ? | ? | [webpage](http://131002.net/blake/)
