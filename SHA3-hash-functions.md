@@ -1,35 +1,35 @@
 Table containing some useful information about the SHA-3 candidate functions along with their licence conditions and link to authors' website. Further details about the SHA-3 public competition can be found [on NIST's website](http://csrc.nist.gov/groups/ST/hash/sha-3/index.html) or [The SHA-3 Zoo](http://ehash.iaik.tugraz.at/wiki/The_SHA-3_Zoo) at ECRYPT project.
 
-Num | Hash function | State | Supported output lengths | Number of rounds | Licence | Project webpage
+Num | Hash function | State | Supported output lengths | Number of rounds | Licence | Webpage
 ----|----|----|----|----|----|----
 1 | Abacus | ok | ? | ? | ? | ?
 2 | ARIRANG| ok | ? | ? | ? | ?
 3 | Aurora| ok | ? | ? | ? | ?
 4 | Blake | ok | ? | ? | ? | [webpage](http://131002.net/blake/)
 5 | Blender | ok | ? | ? | ? | ?
-6 | BMW| ok | ? | ? | ? | ?
+6 | Blue Midnight Wish | ok | ? | ? | ? | [webpage](http://www.q2s.ntnu.no/sha3_nist_competition/start)
 7 | Boole| ok | ? | ? | ? | ?
 8 | Cheetah| ok | ? | ? | ? | ?
 9 | CHI| ok | ? | ? | ? | ?
 10 | CRUNCH| ok | ? | ? | ? | ?
-11 | CubeHash| ok | ? | ? | ? | ?
+11 | CubeHash| ok | ? | ? | ? | [webpage](http://cubehash.cr.yp.to/)
 12 | DCH| ok | ? | ? | ? | ?
 13 | DynamicSHA| ok | ? | ? | ? | ?
 14 | DynamicSHA2| ok | ? | ? | ? | ?
-15 | ECHO| ok | ? | ? | ? | ?
+15 | ECHO| ok | ? | ? | ? | [webpage](http://crypto.rd.francetelecom.com/echo/)
 16 | ECOH| no-compile | ? | ? | ? | ?
 17 | EDON| ok | ? | ? | ? | ?
 18 | EnRUPT| no-compile | ? | ? | ? | ?
 19 | ESSENCE| ok | ? | ? | ? | ?
-20 | Fugue| ok | ? | ? | ? | ?
+20 | Fugue| ok | ? | ? | ? | [webpage](http://domino.research.ibm.com/comm/research_projects.nsf/pages/fugue.index.html)
 21 | Grøstl | ok | ? | ? | ? | [webpage](http://www.groestl.info/)
-22 | Hamsi| ok | ? | ? | ? | ?
+22 | Hamsi| ok | ? | ? | ? | [webpage](http://homes.esat.kuleuven.be/~okucuk/hamsi/index.html)
 23 | JH | ok | ? | ? | ? | [webpage](http://www3.ntu.edu.sg/home/wuhj/research/jh/)
 24 | Keccak| ok | ? | ? | ? | [webpage](http://keccak.noekeon.org/)
 25 | Khichidi| ok | ? | ? | ? | ?
 26 | Lane| ok | ? | ? | ? | ?
 27 | Lesamnta| ok | ? | ? | ? | ?
-28 | Luffa| ok | ? | ? | ? | ?
+28 | Luffa| ok | ? | ? | ? | [webpage](http://www.hitachi.com/rd/yrl/crypto/luffa/)
 29 | LUX| no-compile | ? | ? | ? | ?
 30 | MCSSHA3| ok | ? | ? | ? | ?
 31 | MD6| ok | ? | ? | ? | ?
@@ -37,10 +37,10 @@ Num | Hash function | State | Supported output lengths | Number of rounds | Lice
 33 | NaSHA| ok | ? | ? | ? | ?
 34 | SANDstorm| no-compile | ? | ? | ? | ?
 35 | Sarmal| ok | ? | ? | ? | ?
-36 | Shabal | ok | ? | ? | ? | ?
+36 | Shabal | ok | ? | ? | ? | [webpage](http://www.shabal.com/)
 37 | Shameta| ok | ? | ? | ? | ?
-38 | SHAvite3| ok | ? | ? | ? | ?
-39 | SIMD| ok | ? | ? | ? | ?
+38 | SHAvite-3| ok | ? | ? | ? | [webpage]http://www.cs.technion.ac.il/~orrd/SHAvite-3/
+39 | SIMD| ok | ? | ? | ? | [webpage](http://www.di.ens.fr/~leurent/simd.html)
 40 | Skein| ok | ? | ? | ? | [webpage](http://www.skein-hash.info/)
 41 | SpectralHash| ok | ? | ? | ? | ?
 42 | StreamHash| ok | ? | ? | ? | ?
@@ -70,5 +70,5 @@ If a function can be reduced in number of rounds, allowed range is stated here. 
 **Licence**  
 Licence of hash function's code. For more details, see function's webpage.
 
-**Project webpage**  
+**Webpage**  
 Link to webpage provided by the authors of the function, as submitted to SHA-3 competition.
