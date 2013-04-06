@@ -18,32 +18,32 @@ Num | Hash function | State | Supported output lengths | Number of rounds | Lice
 14 | DynamicSHA2| ok | ? | ? | ? | ?
 15 | ECHO| ok | ? | ? | ? | [webpage](http://crypto.rd.francetelecom.com/echo/)
 16 | ECOH| no-compile | ? | ? | ? | ?
-17 | EDON| ok | ? | ? | ? | ?
+17 | EDON| ok | ? | n/a | ? | ?
 18 | EnRUPT| no-compile | ? | ? | ? | ?
 19 | ESSENCE| ok | ? | ? | ? | ?
 20 | Fugue| ok | ? | ? | ? | [webpage](http://domino.research.ibm.com/comm/research_projects.nsf/pages/fugue.index.html)
 21 | Grøstl | ok | ? | ? | ? | [webpage](http://www.groestl.info/)
 22 | Hamsi| ok | ? | ? | ? | [webpage](http://homes.esat.kuleuven.be/~okucuk/hamsi/index.html)
 23 | JH | ok | ? | ? | ? | [webpage](http://www3.ntu.edu.sg/home/wuhj/research/jh/)
-24 | Keccak| ok | ? | ? | ? | [webpage](http://keccak.noekeon.org/)
-25 | Khichidi| ok | ? | ? | ? | ?
+24 | Keccak| ok | ? | n/a | ? | [webpage](http://keccak.noekeon.org/)
+25 | Khichidi| ok | ? | n/a | ? | ?
 26 | Lane| ok | ? | ? | ? | ?
 27 | Lesamnta| ok | ? | ? | ? | ?
 28 | Luffa| ok | ? | ? | ? | [webpage](http://www.hitachi.com/rd/yrl/crypto/luffa/)
 29 | LUX| no-compile | ? | ? | ? | ?
-30 | MCSSHA3| ok | ? | ? | ? | ?
+30 | MCSSHA3| ok | ? | n/a | ? | ?
 31 | MD6| ok | ? | ? | ? | ?
 32 | MeshHash | ok | ? | ? | ? | ?
-33 | NaSHA| ok | ? | ? | ? | ?
+33 | NaSHA| ok | ? | n/a | ? | ?
 34 | SANDstorm| no-compile | ? | ? | ? | ?
 35 | Sarmal| ok | ? | ? | ? | ?
-36 | Shabal | ok | ? | ? | ? | [webpage](http://www.shabal.com/)
-37 | Shameta| ok | ? | ? | ? | ?
+36 | Shabal | ok | ? | n/a | ? | [webpage](http://www.shabal.com/)
+37 | Shameta| ok | ? | n/a | ? | ?
 38 | SHAvite-3| ok | ? | ? | ? | [webpage](http://www.cs.technion.ac.il/~orrd/SHAvite-3/)
 39 | SIMD| ok | ? | ? | ? | [webpage](http://www.di.ens.fr/~leurent/simd.html)
-40 | Skein| ok | ? | ? | ? | [webpage](http://www.skein-hash.info/)
-41 | SpectralHash| ok | ? | ? | ? | ?
-42 | StreamHash| ok | ? | ? | ? | ?
+40 | Skein| ok | ? | n/a | ? | [webpage](http://www.skein-hash.info/)
+41 | SpectralHash| ok | ? | n/a | ? | ?
+42 | StreamHash| ok | ? | n/a | ? | ?
 43 | SWIFFTX| no-compile | ? | ? | ? | ?
 44 | Tangle| ok | ? | ? | ? | ?
 45 | TIB3| no-compile | ? | ? | ? | ?
