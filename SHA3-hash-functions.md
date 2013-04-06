@@ -14,8 +14,8 @@ Num | Hash function | State | OutLengths | NumRounds | Note | Webpage
 10 | CRUNCH| ok | ? | ? | ? | ?
 11 | CubeHash| ok | ? | ? | ? | [webpage](http://cubehash.cr.yp.to/)
 12 | DCH| ok | ? | ? | ? | ?
-13 | DynamicSHA| ok | ? | ? | ? | ?
-14 | DynamicSHA2| ok | ? | ? | ? | ?
+13 | **Dynamic SHA** | ok | 224, 256, 384, 512 | 0-16 (16) | | none
+14 | Dynamic SHA2| ok | ? | ? | ? | ?
 15 | ECHO| ok | ? | ? | ? | [webpage](http://crypto.rd.francetelecom.com/echo/)
 16 | ECOH| no-compile | ? | ? | ? | ?
 17 | EDON| ok | ? | n/a | ? | ?
