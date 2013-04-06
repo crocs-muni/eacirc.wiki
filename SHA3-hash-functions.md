@@ -1,6 +1,6 @@
 Table containing some useful information about the SHA-3 candidate functions along with their licence conditions and link to authors' website. Further details about the SHA-3 public competition can be found [on NIST's website](http://csrc.nist.gov/groups/ST/hash/sha-3/index.html) or [The SHA-3 Zoo](http://ehash.iaik.tugraz.at/wiki/The_SHA-3_Zoo) at ECRYPT project.
 
-Num | Hash function | State | Supported output lengths | Number of rounds | Licence | Webpage
+Num | Hash function | State | OutLengths | NumRounds | Licence | Webpage
 ----|----|----|----|----|----|----
 1 | Abacus | ok | ? | ? | ? | ?
 2 | ARIRANG| ok | ? | ? | ? | ?
@@ -61,10 +61,10 @@ Name of the function as submitted to the SHA-3 competition.
 **State**  
 Working state in EACirc - 'ok'/'no-compile'/'no-run'.
 
-**Supported output lengths**  
+**OutLengths**  
 The competition required the algorithms to support 224, 256, 384, and 512-bit message digests and support a maximum message length of at least 264 bits. However, some hash functions also provide other message digest lengths.
 
-**Number of rounds**  
+**NumRounds**  
 If a function can be reduced in number of rounds, allowed range is stated here. Standard number of rounds is written in parentheses.
 
 **Licence**  
