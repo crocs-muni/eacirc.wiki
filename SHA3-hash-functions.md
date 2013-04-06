@@ -5,7 +5,7 @@ Num | Hash function | State | Supported output lengths | Number of rounds | Lice
 1 | Abacus | ok | ? | ? | ? | ?
 2 | ARIRANG| ok | ? | ? | ? | ?
 3 | Aurora| ok | ? | ? | ? | ?
-4 | Blake | ok | ? | ? | ? | http://131002.net/blake/
+4 | Blake | ok | ? | ? | ? | [webpage](http://131002.net/blake/)
 5 | Blender | ok | ? | ? | ? | ?
 6 | BMW| ok | ? | ? | ? | ?
 7 | Boole| ok | ? | ? | ? | ?
@@ -22,10 +22,10 @@ Num | Hash function | State | Supported output lengths | Number of rounds | Lice
 18 | EnRUPT| no-compile | ? | ? | ? | ?
 19 | ESSENCE| ok | ? | ? | ? | ?
 20 | Fugue| ok | ? | ? | ? | ?
-21 | Grøstl | ok | ? | ? | ? | http://www.groestl.info/
+21 | Grøstl | ok | ? | ? | ? | [webpage](http://www.groestl.info/)
 22 | Hamsi| ok | ? | ? | ? | ?
-23 | JH | ok | ? | ? | ? | http://www3.ntu.edu.sg/home/wuhj/research/jh/
-24 | Keccak| ok | ? | ? | ? | http://keccak.noekeon.org/
+23 | JH | ok | ? | ? | ? | [webpage](http://www3.ntu.edu.sg/home/wuhj/research/jh/)
+24 | Keccak| ok | ? | ? | ? | [webpage](http://keccak.noekeon.org/)
 25 | Khichidi| ok | ? | ? | ? | ?
 26 | Lane| ok | ? | ? | ? | ?
 27 | Lesamnta| ok | ? | ? | ? | ?
@@ -41,7 +41,7 @@ Num | Hash function | State | Supported output lengths | Number of rounds | Lice
 37 | Shameta| ok | ? | ? | ? | ?
 38 | SHAvite3| ok | ? | ? | ? | ?
 39 | SIMD| ok | ? | ? | ? | ?
-40 | Skein| ok | ? | ? | ? | http://www.skein-hash.info/
+40 | Skein| ok | ? | ? | ? | [webpage](http://www.skein-hash.info/)
 41 | SpectralHash| ok | ? | ? | ? | ?
 42 | StreamHash| ok | ? | ? | ? | ?
 43 | SWIFFTX| no-compile | ? | ? | ? | ?
