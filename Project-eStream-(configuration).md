@@ -1,12 +1,12 @@
-### Project constatnt: **101**
+### Project constatnt: **100**
 
 Configuration settings for eStream project in EACirc:
 * **EASTREAM**
-  * **ESTREAM_USAGE_TYPE**  
+  * **USAGE_TYPE**  
     determines how to use eStream (see EACconstants)  
-    667: TESTVECT_ESTREAM_DISTINCT  
-    668: TESTVECT_ESTREAM_PREDICT_KEY  
-    669: TESTVECT_ESTREAM_BITS_TO_CHANGE
+    101: distinguisher mode - tries to evaluate distinguisher between 2 streams of data
+    102: key predictor mode - not working at the moment  
+    103: bits to change mode - not working at the moment
   * **CIPHER_INIT_FREQ**  
     0: ciphers are initialized with IV and key just once, at the beginning of computation  
     1: ciphers are reinitialized with new IV and key for every test set  
@@ -19,7 +19,7 @@ Configuration settings for eStream project in EACirc:
     2nd algorithm to use (if 2 are needed; see [table of ciphers](eStream-ciphers))  
     99: random input
   * **BALANCED_TEST_VECTORS**  
-    1: test vectors are balanced (50% random, 50% eStream)  
+    1: test vectors are balanced (50% algorithm_1, 50% algorithm_2)  
     0: test vectors may not be balanced (determined randomly)  
   * **LIMIT_NUM_OF_ROUNDS**  
     1: algorithms will run only a limited number of rounds  
@@ -40,11 +40,9 @@ Configuration settings for eStream project in EACirc:
     initialization vector content for ciphers (see plaintext types)
   * **GENERATE_STREAM**  
     0: normal mode  
-    1: datastream generation mode - generate infinite stream of ciphertexts according to settings to _cout_ (used for statistical testig, e.g. Dieharder)  
-    _note: This mode prevents evolution from starting and must be ended by killing the program externally._
+    1: datastream generation mode - generate stream of ciphertexts according to settings (used for statistical testig, e.g. Dieharder) Data will be saved to file.  
+    _Note: This mode breaks the consistency of generators and therefore prevents the evolution from starting after finishing stream generation._
   * **STREAM_SIZE**  
-    0: geerate unlimited stream  
-    n: minimal size of generated stream (in bytes)  
-    _note: This directive is considered only if GENERATE_STREAM=1._
-
-_note: Make sure you use supported test vector length (eStream requires length divisible by 8)._
+    0: generate unlimited stream (is sent to cout instead of file)  
+    n: minimal size of generated stream (in bytes, saved to file)  
+    _Note: This directive is considered only if GENERATE_STREAM=1._
