@@ -6,6 +6,6 @@ The algorithm must support
 digests, and must support a maximum 
 message length of at least 264 bits.
 
-table of hash functions [here](SHA3 hash functions)
+table of hash functions [here](SHA3-hash-functions)
 
 configuration to be added [here](Project-SHA3-(configuration\))
