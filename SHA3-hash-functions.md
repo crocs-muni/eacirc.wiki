@@ -7,9 +7,9 @@ Num | Hash function | State | OutLengths | NumRounds | Note | Webpage
 3 | **Aurora** | ok | 224, 256, 384, 512 | 0-16 (17) | one final round is always added, rounds are executed always 2 together | [webpage](http://www.sony.net/Products/cryptography/aurora/?j-short=aurora)
 4 | **Blake** | ok | 224, 256, 384, 512 | 0-x (l<384 ? 14 : 16) | numRounds not limited | [webpage](http://131002.net/blake/)
 5 | **Blender** | ok | any divsible by 16 | 0-x (32) | round limiting probably does nothing | -
-6 | Blue Midnight Wish | ok | ? | ? | ? | [webpage](http://www.q2s.ntnu.no/sha3_nist_competition/start)
-7 | Boole| ok | ? | ? | ? | -
-8 | Cheetah| ok | ? | ? | ? | [webpage](http://www.cryptolux.org/Cheetah)
+6 | **Blue Midnight Wish** | ok | 224, 256, 384, 512 | 0-16 (16) | | [webpage](http://www.q2s.ntnu.no/sha3_nist_competition/start)
+7 | **Boole** | ok | 1-512 | (16) | Limiting rounds influences only some register copying (probably not interesting) | -
+8 | **Cheetah** | ok | 224, 256, 384, 512 | l<256 ? 0-15 (16) : 0-11(12) | one final round is always added | [webpage](http://www.cryptolux.org/Cheetah)
 9 | CHI| ok | ? | ? | ? | [webpage](http://www.qualcomm.com.au/CHI.html)
 10 | CRUNCH| ok | ? | ? | ? | -
 11 | CubeHash| ok | ? | ? | ? | [webpage](http://cubehash.cr.yp.to/)
