@@ -7,16 +7,17 @@ Projects are identified by their "project constant" (to be found in _EACconstant
 General functionality implemented _solely_ on project layer includes following:
 * Project **constant** is automatically set in general project constructor and can be accessed anytime using constant method _getProjectType()_.
 * If **project-specific evaluator** was allocated (this would be done in _initializeProject()_), it is deallocated automatically at project destruction. During its existance, it can be accessed via project's _getProjectEvaluator()_ method.
-* Basic header for **test vector file** with general circuit settings is automatically created in _createTestVectorFilesHeadersMain()_ (if test vector saving is enabled).
+* Basic header for **test vector files** with general circuit settings is automatically created in _createTestVectorFilesHeadersMain()_ (if test vector saving is enabled).
+* When **saving and loading state**, general attributes (type, description, loadability) are created and checked at the project layer.
 
 Some important methods of projects are private in IProject, because they should be called via general project interface that provides functionality useful for all projects. These are mostly distinguished by the suffix _-Main_ in their public variant. The functionality on the project layer is as follows:
-* **initializeProjectMain()**  
-  Calls _initializeProject()_. Then adds separator (empty line) in test vectors file (this could not have been done earlier, since project-specific settings are written to the header only during the project initialization).
 * **saveProjectStateMain()**  
   Creates project state tree with project constant, description and loadability attribute.  
   _Note: Beware, all projects are unloadable by default!_
 * **loadProjectStateMain()**  
-  Checks, if the project constant is correct and whether the project state is loadable. Then calls _loadProjectState()_.
+  Checks, if the project constant is correct and whether the project state is loadable. If loadable, calls _loadProjectState()_.
+* **createTestVectorFilesHeadersMain()**  
+  If EACirc is set to save test vectors, creates basic header in test vector files with general circuit and test set settings. Calls virtual _createTestVectorFilesHeaders()_ for project-specific settings.
 * **generateAndSaveTestVectors()**  
   Calls _generateTestVectors()_, then saves the vectors (both inputs and outputs) to the test vector file (if test vector saving is enabled).
 
@@ -42,3 +43,5 @@ Some important methods of projects are private in IProject, because they should 
   _Note2: All projects are non-loadable by default, if have these methods implemented, set the attribute loadable to 1_
 * **loadProjectState()**  
   Load complete project state. Project type and loadability are checked automatically by the framework.
+* **createTestVectorFilesHeaders()**  
+  Create project-specific header in test vector files. This method is called only if EACirc is saving test vector, there is no need to double-check this.
