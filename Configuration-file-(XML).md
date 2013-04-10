@@ -70,6 +70,11 @@ Project-specific settings are added separate subtrees linked to the root element
   * **NUM_CONNECTORS**  
     determines maximal number of connectors to a node  
     _note: current maximum is 32, due to representing connectors as bits in unsigned longs_
+  * **USE_MEMORY**  
+    1: use part of the output as input (simulating memory)  
+    0: do not use output as memory
+  * **MEMORY_SIZE**  
+    number of bytes to return from output to input
   * **ALLOW_PRUNNING**  
     1: when saving circuits, save also prunned version of each (version without useless functions and connectors)  
     0: only save full circuits, do not prune
