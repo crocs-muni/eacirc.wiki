@@ -9,6 +9,8 @@ Supported command line parameters for EACirc. They may not all be available in a
 * **-log2file**  
   Enables logging during computation; logging output is send to external file (currently _eacirc.log_).  
   _Note: It is not possible to log to both terminal and file._
+* **-c <filename>**  
+  Load configuration from file provided instead of default config filename (_config.xml_).
 * **-test**  
   Run the set of internal self-tests. All following arguments are passed to the testing framework. More details to be found on [page about testing](Testing-EACirc).
   _Note: Enabling logging during testing might be helpful._
