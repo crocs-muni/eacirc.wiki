@@ -5,8 +5,8 @@ Num | Hash function | State | OutLengths | NumRounds | Note | Webpage
 1 | **Abacus** | ok | 1-x (?) | 1-280 (135) | numRounds only changes dataLength in final() operation | -
 2 | **ARIRANG** | ok | 224, 256, 384, 512 | 0-4 (4) | | [webpage](http://cist.korea.ac.kr/~arirang)
 3 | **Aurora** | ok | 224, 256, 384, 512 | 0-16 (17) | one final round is always added, rounds are executed always 2 together | [webpage](http://www.sony.net/Products/cryptography/aurora/?j-short=aurora)
-4 | Blake | ok | ? | ? | ? | [webpage](http://131002.net/blake/)
-5 | Blender | ok | ? | ? | ? | -
+4 | **Blake** | ok | 224, 256, 384, 512 | 0-x (l<384 ? 14 : 16) | numRounds not limited | [webpage](http://131002.net/blake/)
+5 | **Blender** | ok | any divsible by 16 | 0-x (32) | round limiting probably does nothing | -
 6 | Blue Midnight Wish | ok | ? | ? | ? | [webpage](http://www.q2s.ntnu.no/sha3_nist_competition/start)
 7 | Boole| ok | ? | ? | ? | -
 8 | Cheetah| ok | ? | ? | ? | [webpage](http://www.cryptolux.org/Cheetah)
