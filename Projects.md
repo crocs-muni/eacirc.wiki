@@ -7,7 +7,7 @@ Projects are identified by their "project constant" (to be found in _EACconstant
 General functionality implemented _solely_ on project layer includes following:
 * Project **constant** is automatically set in general project constructor and can be accessed anytime using constant method _getProjectType()_.
 * If **project-specific evaluator** was allocated (this would be done in _initializeProject()_), it is deallocated automatically at project destruction. During its existance, it can be accessed via project's _getProjectEvaluator()_ method.
-* Header for **test vector file** with general circuit settings is automatically created in general project constructor (if test vector saving is enabled).
+* Basic header for **test vector file** with general circuit settings is automatically created in _createTestVectorFilesHeadersMain()_ (if test vector saving is enabled).
 
 Some important methods of projects are private in IProject, because they should be called via general project interface that provides functionality useful for all projects. These are mostly distinguished by the suffix _-Main_ in their public variant. The functionality on the project layer is as follows:
 * **initializeProjectMain()**  
