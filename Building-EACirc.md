@@ -1,13 +1,17 @@
 EACirc can be comfortably build in 3 independent ways: using MS Visual Studio, using QT Creator or using GNU Make. If using other methods, please make sure to add _EACirc/_ _EACirc/galib/_ and _EACirc/tinyXML/_ to includepath.
 
+The project consists of several parts, most notably the **EACirc** framwork and static **Checher**. These part can be built independently. For more info on supporting tools, see section [Supporting tools, scripts, related works](Home#supporting-tools-scripts-related-works).
+
+_Note: EACirc is mixing plain C and C++ source files (C files included by typical extern "C" method). Beware if you are using some other building system, since problems in linking may occur because of this._
+
 ## MS Visual Studio:
 
-Load the solution file -- Visual studio 2012 or higher required. Older versions not tested.
+Load the solution file -- Visual studio 2012 or higher required. Older versions not tested. Solution contains several projects over the same set of source files, these project can however be build independently of one another.
 
 ## QT Creator:
 
-G++-4.7 or higher required (or equivalent, e.g. MinGW-4.7 or higher). Load the QTProject file provided with the code. If you want to link libraries (GAlib and tinyXML) externally, see instructions provided in the project file. To run the application, config.xml must be present in the running folder (determined by setting in Projects > Run Settings > Run > Working directory)
-_Note: The "run in terminal" option must be disabled in som configurations (especially when debugging)._
+G++-4.7 or higher required (or equivalent, e.g. MinGW-4.7 or higher). Load the QTProject file provided with the code. There are multiple project files - one for each tool. If you want to link libraries (GAlib and tinyXML) externally, see instructions provided in the project file. To run the application, config.xml must be present in the running folder (determined by setting in Projects > Run Settings > Run > Working directory)
+_Note: The "run in terminal" option must be disabled in some configurations (especially when debugging)._
 
 For running comfortably from within the Qt Creator, separate run folder can be used and custom build and clean steps set to handle config.xml, see below for examples.
 
@@ -33,14 +37,18 @@ For running comfortably from within the Qt Creator, separate run folder can be u
 
 EACirc makefile can be used on UNIX platforms only (due to shell commands and paths format), however libraries GAlib and tinyXML can be build on other platforms using equivalent of make (e.g. mingw32-make). Details provided in the makefiles.
 
-EACirc requires G++-4.7 or higher. Before running 'make -f EACirc.makefile <target>' chceck the settings at the top of the 'EACirc.makefile'.  
+EACirc requires G++-4.7 or higher. Before running 'make -f EACirc.makefile <target>' check the settings at the top of the 'EACirc.makefile'.  
 There are several targets for make:
 
-* all        (builds libraries, application and links everything together)
-* libs       (builds both GAlib and tinyXML libraries)
-* main       (builds and links the main application - libraries need to be built before!)
-* clean      (cleans the previous build, both libraries and main application)
-* cleanmain  (cleans the previous build, main application only)
+* all          (builds libraries, EACirc, static checker)
+* libs         (builds both GAlib and tinyXML libraries)
+* main         (builds and links the main EACirc framework - libraries need to be built before!)
+* checker      (builds static checker)
+* cleanall     (cleans the previous build - run results, libraries, EACirc framework and static checker)
+* cleanresults (cleans the results from the previous run)
+* cleanlibs    (cleans both GAlib and tinyXML libraries)
+* cleanmain    (cleans the previous build, main EACirc framework application only)
+* cleanchecker (cleans the previous build, static checker only)
 
 ## Notes on static linking and XP deployment
 
