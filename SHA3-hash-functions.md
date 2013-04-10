@@ -2,55 +2,57 @@ Table containing some useful information about the SHA-3 candidate functions alo
 
 Num | Hash function | State | OutLengths | NumRounds | Note | Webpage
 ----|----|----|----|----|----|----
-1 | **Abacus** | ok | 1-x (?) | 1-280 (135) | numRounds only changes dataLength in final() operation | none
+1 | **Abacus** | ok | 1-x (?) | 1-280 (135) | numRounds only changes dataLength in final() operation | -
 2 | **ARIRANG** | ok | 224, 256, 384, 512 | 0-4 (4) | | [webpage](http://cist.korea.ac.kr/~arirang)
 3 | **Aurora** | ok | 224, 256, 384, 512 | 0-16 (17) | one final round is always added, rounds are executed always 2 together | [webpage](http://www.sony.net/Products/cryptography/aurora/?j-short=aurora)
 4 | Blake | ok | ? | ? | ? | [webpage](http://131002.net/blake/)
-5 | Blender | ok | ? | ? | ? | ?
+5 | Blender | ok | ? | ? | ? | -
 6 | Blue Midnight Wish | ok | ? | ? | ? | [webpage](http://www.q2s.ntnu.no/sha3_nist_competition/start)
-7 | Boole| ok | ? | ? | ? | ?
-8 | Cheetah| ok | ? | ? | ? | ?
-9 | CHI| ok | ? | ? | ? | ?
-10 | CRUNCH| ok | ? | ? | ? | ?
+7 | Boole| ok | ? | ? | ? | -
+8 | Cheetah| ok | ? | ? | ? | [webpage](http://www.cryptolux.org/Cheetah)
+9 | CHI| ok | ? | ? | ? | [webpage](http://www.qualcomm.com.au/CHI.html)
+10 | CRUNCH| ok | ? | ? | ? | -
 11 | CubeHash| ok | ? | ? | ? | [webpage](http://cubehash.cr.yp.to/)
-12 | DCH| ok | ? | ? | ? | ?
-13 | **Dynamic SHA** | ok | 224, 256, 384, 512 | 0-16 (16) | | none
-14 | Dynamic SHA2| ok | ? | ? | ? | ?
+12 | DCH| ok | ? | ? | ? | -
+13 | **Dynamic SHA** | ok | 224, 256, 384, 512 | 0-16 (16) | | -
+14 | Dynamic SHA2| ok | ? | ? | ? | -
 15 | ECHO| ok | ? | ? | ? | [webpage](http://crypto.rd.francetelecom.com/echo/)
-16 | ECOH| no-compile | ? | ? | ? | ?
-17 | EDON| ok | ? | n/a | ? | ?
-18 | EnRUPT| no-compile | ? | ? | ? | ?
-19 | ESSENCE| ok | ? | ? | ? | ?
+16 | ECOH| no-compile | ? | ? | ? | -
+17 | EDON| ok | ? | n/a | ? | -
+18 | EnRUPT| no-compile | ? | ? | ? | -
+19 | ESSENCE| ok | ? | ? | ? | -
+- | FSB | no-code | | | | -
 20 | Fugue| ok | ? | ? | ? | [webpage](http://domino.research.ibm.com/comm/research_projects.nsf/pages/fugue.index.html)
 21 | Grøstl | ok | ? | ? | ? | [webpage](http://www.groestl.info/)
 22 | Hamsi| ok | ? | ? | ? | [webpage](http://homes.esat.kuleuven.be/~okucuk/hamsi/index.html)
 23 | JH | ok | ? | ? | ? | [webpage](http://www3.ntu.edu.sg/home/wuhj/research/jh/)
 24 | Keccak| ok | ? | n/a | ? | [webpage](http://keccak.noekeon.org/)
-25 | Khichidi| ok | ? | n/a | ? | ?
-26 | Lane| ok | ? | ? | ? | ?
-27 | Lesamnta| ok | ? | ? | ? | ?
+25 | Khichidi| ok | ? | n/a | ? | -
+26 | Lane| ok | ? | ? | ? | -
+27 | Lesamnta| ok | ? | ? | ? | [webpage](http://www.hitachi.com/rd/yrl/crypto/lesamnta/)
 28 | Luffa| ok | ? | ? | ? | [webpage](http://www.hitachi.com/rd/yrl/crypto/luffa/)
-29 | LUX| no-compile | ? | ? | ? | ?
-30 | MCSSHA3| ok | ? | n/a | ? | ?
-31 | MD6| ok | ? | ? | ? | ?
-32 | MeshHash | ok | ? | ? | ? | ?
-33 | NaSHA| ok | ? | n/a | ? | ?
-34 | SANDstorm| no-compile | ? | ? | ? | ?
-35 | Sarmal| ok | ? | ? | ? | ?
+29 | LUX| no-compile | ? | ? | ? | -
+30 | MCSSHA3| ok | ? | n/a | ? | [webpage](http://registercsp.nets.co.kr/hash_competition.htm)
+31 | MD6| ok | ? | ? | ? | [webpage](http://groups.csail.mit.edu/cis/md6/)
+32 | MeshHash | ok | ? | ? | ? | -
+33 | NaSHA| ok | ? | n/a | ? | [webpage](http://inf.ugd.edu.mk/images/stories/file/Mileva/nasha_hf.html)
+34 | SANDstorm| no-compile | ? | ? | ? | -
+35 | Sarmal| ok | ? | ? | ? | -
+- | Sgail | no-code | | | | [webpage](http://www.allicient.co.uk/sgail/)
 36 | Shabal | ok | ? | n/a | ? | [webpage](http://www.shabal.com/)
-37 | Shameta| ok | ? | n/a | ? | ?
+37 | Shameta| ok | ? | n/a | ? | [webpage](http://www.uekae.tubitak.gov.tr/home.do?ot=1&sid=601&pid=547)
 38 | SHAvite-3| ok | ? | ? | ? | [webpage](http://www.cs.technion.ac.il/~orrd/SHAvite-3/)
 39 | SIMD| ok | ? | ? | ? | [webpage](http://www.di.ens.fr/~leurent/simd.html)
 40 | Skein| ok | ? | n/a | ? | [webpage](http://www.skein-hash.info/)
-41 | SpectralHash| ok | ? | n/a | ? | ?
-42 | StreamHash| ok | ? | n/a | ? | ?
-43 | SWIFFTX| no-compile | ? | ? | ? | ?
-44 | Tangle| ok | ? | ? | ? | ?
-45 | TIB3| no-compile | ? | ? | ? | ?
-46 | Twister| ok | ? | ? | ? | ?
-47 | Vortex| ok | ? | ? | ? | ?
-48 | WaMM| ok | ? | ? | ? | ?
-49 | Waterfall| ok | ? | ? | ? | ?
+41 | SpectralHash| ok | ? | n/a | ? | -
+42 | StreamHash| ok | ? | n/a | ? | -
+43 | SWIFFTX| no-compile | ? | ? | ? | -
+44 | Tangle| ok | ? | ? | ? | -
+45 | TIB3| no-compile | ? | ? | ? | -
+46 | Twister| ok | ? | ? | ? | -
+47 | Vortex| ok | ? | ? | ? | [webpage](http://math.haifa.ac.il/~vortex/)
+48 | WaMM| ok | ? | ? | ? | -
+49 | Waterfall| ok | ? | ? | ? | -
 
 **Num**  
 Constant used to distinguish this function inside EACirc. For detailed usage, see [configuration of SHA-3 project](Project-SHA3-(configuration\))
