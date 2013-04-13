@@ -10,12 +10,12 @@ Num | Hash function | State | OutLengths | NumRounds | Note | Webpage
 6 | **Blue Midnight Wish** | ok | 224, 256, 384, 512 | 0-16 (16) | | [webpage](http://www.q2s.ntnu.no/sha3_nist_competition/start)
 7 | **Boole** | ok | 1-512 | (16) | Limiting rounds influences only some register copying (probably not interesting) | -
 8 | **Cheetah** | ok | 224, 256, 384, 512 | l<256 ? 0-15 (16) : 0-11(12) | one final round is always added | [webpage](http://www.cryptolux.org/Cheetah)
-9 | CHI| ok | ? | ? | ? | [webpage](http://www.qualcomm.com.au/CHI.html)
-10 | CRUNCH| ok | ? | ? | ? | -
-11 | CubeHash| ok | ? | ? | ? | [webpage](http://cubehash.cr.yp.to/)
-12 | DCH| ok | ? | ? | ? | -
+9 | **CHI** | ok | 224, 256, 384, 512 | 0-x (l<300 ? 20 : 40) | similar small number of rounds (1,2,3 etc) may have same functionality | [webpage](http://www.qualcomm.com.au/CHI.html)
+10 | **CRUNCH** | ok | 224, 256, 384, 512 | 0-x (224) | rounds less than 34 may do nothing (Why? Ondrej writes so.) | -
+11 | **CubeHash** | ok | 8-512, divisible by 8 | 0-x (8) | | [webpage](http://cubehash.cr.yp.to/)
+12 | **DCH** | ok | 224, 256, 384, 512 | 0-x (4) |  | -
 13 | **Dynamic SHA** | ok | 224, 256, 384, 512 | 0-16 (16) | | -
-14 | Dynamic SHA2| ok | ? | ? | ? | -
+14 | **Dynamic SHA2** | ok | 224, 256, 384, 512 | 1-17 (17) | | -
 15 | ECHO| ok | ? | ? | ? | [webpage](http://crypto.rd.francetelecom.com/echo/)
 16 | ECOH| no-compile | ? | ? | ? | -
 17 | EDON| ok | ? | n/a | ? | -
