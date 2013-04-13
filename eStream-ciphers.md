@@ -5,19 +5,19 @@ Num | Cipher | State | NumRounds | Note | Licence | Webpage
 1 | **ABC** | no-compile (A) | ? |  | ? | [phase 2](http://www.ecrypt.eu.org/stream/abcp2.html) 
 2 | **Achterbahn** | ok | n/a | | ? | [phase 2](http://www.ecrypt.eu.org/stream/achterbahnp2.html)  
 3 | **CryptMT** | no-compile (G) | n/a | | ? | [phase 3](http://www.ecrypt.eu.org/stream/cryptmtp3.html)  
-4   DECIM       yes     1-8 (8)  
-5   DICING      yes     no  
-6   Dragon      yes     no  
-7   Edon80      no(C)   -  
-8   F-FCSR      yes     no  
-9   Fubuki      yes     1-32 (4)  
-10  Grain       yes     1-13 (13)  
-11  HC          yes     1-2 (2)
-12  Hermes      yes     1-13 (10)  
-13  LEX         yes     1-10 (10) (up to 14 when altering internal constant)
-14  MAG         yes     no
-15  MICKEY      yes     no
-16  Mir-1       yes     no
+4 | **DECIM** | ok | 1-8 (8) | | ? | [phase 3](http://www.ecrypt.eu.org/stream/decimp3.html)
+5 | **DICING** | ok | n/a | | ? | [phase 2](http://www.ecrypt.eu.org/stream/dicingp2.html)
+6 | **Dragon** | ok | n/a | | ? | [phase 3](http://www.ecrypt.eu.org/stream/dragonp3.html)
+7 | **Edon80** | no-compile (C) | n/a | | ? | [phase 3](http://www.ecrypt.eu.org/stream/edon80p3.html)
+8 | **F-FCSR** | ok | n/a | | ? | [phase 3](http://www.ecrypt.eu.org/stream/ffcsrp3.html)
+9 | **Fubuki** | ok | 1-32 (4) | | ? | [phase 1](http://www.ecrypt.eu.org/stream/cryptmtfubuki.html)
+10 | **Grain** | ok | 1-13 (13) | | ? | [phase 3](http://www.ecrypt.eu.org/stream/grainp3.html)
+11 | **HC** | ok | 1-2 (2) | | ? | [phase 3](http://www.ecrypt.eu.org/stream/hcp3.html)
+12 | **Hermes** | ok | 1-13 (10) | | ? | [phase 2](http://www.ecrypt.eu.org/stream/hermes8p2.html)
+13 | **LEX** | ok | 1-10 (10) | rounds up to 14 when altering internal constant | ? | [phase 3](http://www.ecrypt.eu.org/stream/lexp3.html)
+14 | **MAG** | ok | n/a | | ? | [phase 1](http://www.ecrypt.eu.org/stream/mag.html)
+15 | **MICKEY** | ok | n/a | | ? | [phase 3](http://www.ecrypt.eu.org/stream/mickeyp3.html)
+16 | **Mir-1** | ok | n/a | | ? | [phase 1](http://www.ecrypt.eu.org/stream/mir1.html)
 -   Moustique   -(E)    -
 -   NLS         -(E)    -
 -   Polarbear   -(E)    -
