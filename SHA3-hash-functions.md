@@ -1,4 +1,4 @@
-Table containing some useful information about the SHA-3 candidate functions along with their licence conditions and link to authors' website. Further details about the SHA-3 public competition can be found [on NIST's website](http://csrc.nist.gov/groups/ST/hash/sha-3/index.html) or [The SHA-3 Zoo](http://ehash.iaik.tugraz.at/wiki/The_SHA-3_Zoo) at ECRYPT project.
+Table containing some useful information about the SHA-3 candidate functions along with link to authors' website. Further details about the SHA-3 public competition can be found [on NIST's website](http://csrc.nist.gov/groups/ST/hash/sha-3/index.html) or [The SHA-3 Zoo](http://ehash.iaik.tugraz.at/wiki/The_SHA-3_Zoo) at ECRYPT project.
 
 Num | Hash function | State | OutLengths | NumRounds | Note | Webpage
 ----|----|----|----|----|----|----
@@ -69,8 +69,8 @@ The competition required the algorithms to support 224, 256, 384, and 512-bit me
 **NumRounds**  
 If a function can be reduced in number of rounds, allowed range is stated here. Standard number of rounds is written in parentheses.
 
-**Licence**  
-Licence of hash function's code. For more details, see function's webpage.
+**Note**
+Any further information, particularly regarding limiting the number of rounds.
 
 **Webpage**  
 Link to webpage provided by the authors of the function, as submitted to SHA-3 competition.
