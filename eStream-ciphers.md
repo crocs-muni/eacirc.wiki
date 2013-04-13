@@ -18,20 +18,20 @@ Num | Cipher | State | NumRounds | Note | Licence | Webpage
 14 | **MAG** | ok | n/a | | ? | [phase 1](http://www.ecrypt.eu.org/stream/mag.html)
 15 | **MICKEY** | ok | n/a | | ? | [phase 3](http://www.ecrypt.eu.org/stream/mickeyp3.html)
 16 | **Mir-1** | ok | n/a | | ? | [phase 1](http://www.ecrypt.eu.org/stream/mir1.html)
--   Moustique   -(E)    -
--   NLS         -(E)    -
--   Polarbear   -(E)    -
-17  Pomaranch   yes     no
-18  Py          yes     no
-19  Rabbit      yes     no
-20  Salsa20     yes     1-20 (20/12)
-21  Sfinks      yes     no
-22  SOSEMANUK   yes     no
-23  Trivium     ! (F)   no
-24  TSC         yes     1-32 (32)
-25  WG          yes     no
-26  Yamb        yes     no
-27  Zk-Crypt    no(B)   -
+- | **Moustique** | no-compile | - | | ? | [phase 3](http://www.ecrypt.eu.org/stream/mosquitop3.html)
+- | **NLS** | no-compile | - | | ? | [phase 3](http://www.ecrypt.eu.org/stream/nlsp3.html)
+- | **Polar Bear** | no-compile | - | | ? | [phase 2](http://www.ecrypt.eu.org/stream/polarbearp2.html)
+17 | **Pomaranch** | ok | n/a | | ? | [phase 3](http://www.ecrypt.eu.org/stream/pomaranchp3.html)
+18 | **Py** | ok | n/a | | ? | [phase 2](http://www.ecrypt.eu.org/stream/pyp2.html)
+19 | **Rabbit** | ok | n/a | | ? | [phase 3](http://www.ecrypt.eu.org/stream/rabbitp3.html)
+20 | **Salsa20** | ok | 1-20 (20/12) | | ? | [phase 3](http://www.ecrypt.eu.org/stream/salsa20p3.html)
+21 | **Sfinks** | ok | n/a | | ? | [phase 1](http://www.ecrypt.eu.org/stream/sfinks.html)
+22 | **SOSEMANUK** | ok | n/a | | ? | [phase 3](http://www.ecrypt.eu.org/stream/sosemanukp3.html)
+23 | **Trivium** | no-run (F) | n/a | | ? | [phase 3](http://www.ecrypt.eu.org/stream/triviump3.html)
+24 | **TSC-3** | ok | 1-32 (32) | | ? | [phase 2](http://www.ecrypt.eu.org/stream/tsc3p2.html)
+25 | **WG** | ok | n/a | | ? | [phase 2](http://www.ecrypt.eu.org/stream/wgp2.html)
+26 | **Yamb** | ok | n/a | | ? | [phase 1](http://www.ecrypt.eu.org/stream/yamb.html)
+27 | **Zk-Crypt** | no-compile (B) | - | | ? | [phase 2](http://www.ecrypt.eu.org/stream/zkcryptp2.html)
 
 **Num**  
 Constant used to distinguish this function inside EACirc. For detailed usage, see [configuration of eStream project](Project-eStream-(configuration\))
@@ -57,6 +57,5 @@ Link to webpage provided by the authors of the function, as submitted to SHA-3 c
 (A) passing same streams for output every time, not used  
 (B) unable to get it working, not used  
 (C) cannot use 128b IV (only 80b)  
-(E) not implemented in EncryptorDecryptor.cpp, not used  
 (F) does not work, sould be working!  
 (G) seems to work in Ubuntu, TBD: win
