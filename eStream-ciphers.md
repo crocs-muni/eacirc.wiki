@@ -2,7 +2,7 @@ Table containing some useful information about the eStream candidate functions a
 
 Num | Cipher | State | NumRounds | Note | Licence | Webpage
 ----|----|----|----|----|----|----
-1 | **ABC** | no-compile (A) | ? |  | ? | [phase 2](http://www.ecrypt.eu.org/stream/abcp2.html) 
+1 | **ABC** | no-run (A) | ? |  | ? | [phase 2](http://www.ecrypt.eu.org/stream/abcp2.html) 
 2 | **Achterbahn** | ok | n/a | | ? | [phase 2](http://www.ecrypt.eu.org/stream/achterbahnp2.html)  
 3 | **CryptMT** | no-run (G) | n/a | | ? | [phase 3](http://www.ecrypt.eu.org/stream/cryptmtp3.html)  
 4 | **DECIM** | ok | 1-8 (8) | | ? | [phase 3](http://www.ecrypt.eu.org/stream/decimp3.html)
@@ -40,7 +40,7 @@ Constant used to distinguish this function inside EACirc. For detailed usage, se
 Name of the function as submitted to the eStream competition.
 
 **State**  
-Working state in EACirc - 'ok'/'no-compile'/'no-run'.
+Working state in EACirc - 'ok'/'no-compile'/'no-run'/'no-code'.
 
 **NumRounds**  
 If a function can be reduced in number of rounds, allowed range is stated here. Standard number of rounds is written in parentheses.
