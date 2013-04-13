@@ -9,7 +9,7 @@ Num | Cipher | State | NumRounds | Note | Licence | Webpage
 5 | **DICING** | ok | n/a | | ? | [phase 2](http://www.ecrypt.eu.org/stream/dicingp2.html)
 6 | **Dragon** | ok | n/a | | ? | [phase 3](http://www.ecrypt.eu.org/stream/dragonp3.html)
 7 | **Edon80** | no-run | - | cannot use 128b IV (only 80b) | ? | [phase 3](http://www.ecrypt.eu.org/stream/edon80p3.html)
-8 | **F-FCSR** | ok | n/a | | ? | [portfolio](http://www.ecrypt.eu.org/stream/ffcsrpf.html)
+8 | **F-FCSR** | ok | n/a | | ? | [phase 3+](http://www.ecrypt.eu.org/stream/ffcsrpf.html)
 - | **Frogbit** | no-code | - | | ? | [phase 1](http://www.ecrypt.eu.org/stream/frogbit.html)
 9 | **Fubuki** | ok | 1-32 (4) | | ? | [phase 1](http://www.ecrypt.eu.org/stream/cryptmtfubuki.html)
 10 | **Grain** | ok | 1-13 (13) | | ? | [portfolio](http://www.ecrypt.eu.org/stream/grainpf.html)
