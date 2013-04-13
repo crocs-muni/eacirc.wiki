@@ -61,7 +61,7 @@ Constant used to distinguish this function inside EACirc. For detailed usage, se
 Name of the function as submitted to the SHA-3 competition.
 
 **State**  
-Working state in EACirc - 'ok'/'no-compile'/'no-run'.
+Working state in EACirc - _ok_/_no-compile_/_no-run_/_no-code_.
 
 **OutLengths**  
 The competition required the algorithms to support 224, 256, 384, and 512-bit message digests and support a maximum message length of at least 264 bits. However, some hash functions also provide other message digest lengths.
