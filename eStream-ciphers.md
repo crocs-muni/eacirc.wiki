@@ -4,11 +4,11 @@ Num | Cipher | State | NumRounds | Note | Licence | Webpage
 ----|----|----|----|----|----|----
 1 | **ABC** | no-compile (A) | ? |  | ? | [phase 2](http://www.ecrypt.eu.org/stream/abcp2.html) 
 2 | **Achterbahn** | ok | n/a | | ? | [phase 2](http://www.ecrypt.eu.org/stream/achterbahnp2.html)  
-3 | **CryptMT** | no-compile (G) | n/a | | ? | [phase 3](http://www.ecrypt.eu.org/stream/cryptmtp3.html)  
+3 | **CryptMT** | no-run (G) | n/a | | ? | [phase 3](http://www.ecrypt.eu.org/stream/cryptmtp3.html)  
 4 | **DECIM** | ok | 1-8 (8) | | ? | [phase 3](http://www.ecrypt.eu.org/stream/decimp3.html)
 5 | **DICING** | ok | n/a | | ? | [phase 2](http://www.ecrypt.eu.org/stream/dicingp2.html)
 6 | **Dragon** | ok | n/a | | ? | [phase 3](http://www.ecrypt.eu.org/stream/dragonp3.html)
-7 | **Edon80** | no-compile (C) | n/a | | ? | [phase 3](http://www.ecrypt.eu.org/stream/edon80p3.html)
+7 | **Edon80** | no-run (C) | n/a | | ? | [phase 3](http://www.ecrypt.eu.org/stream/edon80p3.html)
 8 | **F-FCSR** | ok | n/a | | ? | [phase 3](http://www.ecrypt.eu.org/stream/ffcsrp3.html)
 9 | **Fubuki** | ok | 1-32 (4) | | ? | [phase 1](http://www.ecrypt.eu.org/stream/cryptmtfubuki.html)
 10 | **Grain** | ok | 1-13 (13) | | ? | [phase 3](http://www.ecrypt.eu.org/stream/grainp3.html)
@@ -31,7 +31,7 @@ Num | Cipher | State | NumRounds | Note | Licence | Webpage
 24 | **TSC-3** | ok | 1-32 (32) | | ? | [phase 2](http://www.ecrypt.eu.org/stream/tsc3p2.html)
 25 | **WG** | ok | n/a | | ? | [phase 2](http://www.ecrypt.eu.org/stream/wgp2.html)
 26 | **Yamb** | ok | n/a | | ? | [phase 1](http://www.ecrypt.eu.org/stream/yamb.html)
-27 | **Zk-Crypt** | no-compile (B) | - | | ? | [phase 2](http://www.ecrypt.eu.org/stream/zkcryptp2.html)
+27 | **Zk-Crypt** | no-run (B) | - | | ? | [phase 2](http://www.ecrypt.eu.org/stream/zkcryptp2.html)
 
 **Num**  
 Constant used to distinguish this function inside EACirc. For detailed usage, see [configuration of eStream project](Project-eStream-(configuration\))
