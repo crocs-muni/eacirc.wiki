@@ -15,7 +15,7 @@ Num | Cipher | State | NumRounds | Note | Licence | Webpage
 10 | **Grain** | ok | 1-13 (13) | | Free for any use | [portfolio](http://www.ecrypt.eu.org/stream/grainpf.html)
 11 | **HC** | ok | 1-2 (2) | | Free for any use | [portfolio](http://www.ecrypt.eu.org/stream/hcpf.html)
 12 | **Hermes** | ok | 1-13 (10) | | ? | [phase 2](http://www.ecrypt.eu.org/stream/hermes8p2.html)
-13 | **LEX** | ok | 1-10 (10) | rounds up to 14 when altering internal constant | Free for any use | [phase 3](http://www.ecrypt.eu.org/stream/lexp3.html)
+13 | **LEX** | ok | 1-10 (10) | rounds up to 14 when altering internal constant, rounds only limit number of output bytes, not their strength! | Free for any use | [phase 3](http://www.ecrypt.eu.org/stream/lexp3.html)
 14 | **MAG** | ok | n/a | | ? | [phase 1](http://www.ecrypt.eu.org/stream/mag.html)
 15 | **MICKEY** | ok | n/a | | Free for any use | [portfolio](http://www.ecrypt.eu.org/stream/mickeypf.html)
 16 | **Mir-1** | ok | n/a | | ? | [phase 1](http://www.ecrypt.eu.org/stream/mir1.html)
