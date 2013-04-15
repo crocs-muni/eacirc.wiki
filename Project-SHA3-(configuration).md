@@ -3,7 +3,7 @@ Configuration settings for SHA-3 project in EACirc:
   * **USAGE_TYPE**  
     determines how to use SHA-3 project 
     201: distinguisher mode - tries to evaluate distinguisher between 2 streams of data
-  * **VECTOR_GENERATION_METHOD**  
+  * **PLAINTEXT_TYPE**  
     210: counter mode - hash random counters incremented by 1
   * **USE_FIXED_SEED**  
     0: begin counters from random value  
