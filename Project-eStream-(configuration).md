@@ -1,5 +1,3 @@
-### Project constatnt: **100**
-
 Configuration settings for eStream project in EACirc:
 * **EASTREAM**
   * **USAGE_TYPE**  
