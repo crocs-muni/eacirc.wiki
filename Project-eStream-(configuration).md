@@ -1,8 +1,8 @@
 Configuration settings for eStream project in EACirc:
 * **EASTREAM**
   * **USAGE_TYPE**  
-    determines how to use eStream
-    101: distinguisher mode - tries to evaluate distinguisher between 2 streams of data
+    determines how to use eStream  
+    101: distinguisher mode - tries to evaluate distinguisher between 2 streams of data  
     102: key predictor mode - not working at the moment  
     103: bits to change mode - not working at the moment
   * **CIPHER_INIT_FREQ**  
