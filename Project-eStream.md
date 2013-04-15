@@ -1,4 +1,4 @@
-This project analyses security of candidate eStream ciphers.
+This project analyses security of candidate eStream ciphers. Several usage modes are possible.
 
 ## Project configuration
 * project constant: **100**
