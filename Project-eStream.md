@@ -1,5 +1,19 @@
 This project analyses security of candidate eStream ciphers.
 
+## Project configuration
+* project constant: **100**
+* project-specific configuration: [**EASTREAM** subtree in configuration](Project-eStream-(configuration\))
+* sub-modules: [eStream candidate functions](eStream-ciphers)
+* usage types  
+  * **101** (ESTREAM_DISTINGUISHER)  
+    to be added.
+  * **102** (ESTREAM_PREDICT_KEY)  
+    to be added.
+  * **103** (ESTREAM_BITS_TO_CHANGE)  
+    to be added.
+
+## Developer documentation
+
 The project functionality is separated into several files:
   * **EstreamProject**  
     Main project file, implenets public IProject interface.
@@ -11,5 +25,3 @@ The project functionality is separated into several files:
     Provides unified access to all eStream ciphers
   * **ciphers folder**  
     Contains files with general macros used in unified cipher interface and subfolders for cipher source codes.
-
-Complete configuration of the project can be [found here](Project-eStream-(configuration\)). Some notes of the ciphers can be found in [the table of eStream ciphers](eStream-ciphers).
