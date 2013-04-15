@@ -5,7 +5,7 @@ Project for creating test vectors from external files. Several usage modes are p
 * project-specific configuration: [**FILES** subtree in configuration](Project-files-(configuration\))
 * usage types  
   * **401** (PROJECTS_DISTINGUISH_TWO)  
-    Find distinguisher between 2 binary streams taken from external files. Initial reading offset can be specified in config file or generated at random. Expected test vector output is 0x00 for first stream and 0xff for second stream.
+    Find distinguisher between 2 binary streams taken from external files. Initial reading offset can be specified in config file or generated at random. Expected test vector output is _0x00_ for first stream and _0xff_ for second stream.
 
 ## Developer documentation
 
