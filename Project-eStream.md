@@ -6,11 +6,13 @@ This project analyses security of candidate eStream ciphers.
 * sub-modules: [eStream candidate functions](eStream-ciphers)
 * usage types  
   * **101** (ESTREAM_DISTINGUISHER)  
-    to be added.
+    Find distinguisher between 2 binary streams. Streams are either ciphertexts created according to specified settings or completely random data. Expected test vector output is _0x00_ for first stream and _0xff_ for second stream.
   * **102** (ESTREAM_PREDICT_KEY)  
-    to be added.
+    Tries to predict key from ciphertext.  
+    _Note: This part of eStream project is not working at the moment!_
   * **103** (ESTREAM_BITS_TO_CHANGE)  
-    to be added.
+    Bits to change mode.  
+    _Note: This part of eStream project is not working at the moment!_
 
 ## Developer documentation
 
@@ -22,6 +24,6 @@ The project functionality is separated into several files:
   * **EncryptorDecryptor**  
     Provides encryption and decryption routines for eStream ciphers. See documentation in code for exact provided functionality.
   * **EstreamInterface**  
-    Provides unified access to all eStream ciphers
+    Provides unified access to all eStream ciphers.
   * **ciphers folder**  
     Contains files with general macros used in unified cipher interface and subfolders for cipher source codes.
