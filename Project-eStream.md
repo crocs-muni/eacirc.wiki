@@ -1,4 +1,4 @@
-This project analyses security of candidate eStream ciphers. Several usage modes are possible.
+This project analyses security of candidate eStream ciphers. Several usage modes are possible. For more information on eStream candidates ciphers and project background, see the [official eStream webpage](http://www.ecrypt.eu.org/stream/index.html).
 
 ## Project configuration
 * project constant: **100**
