@@ -2,7 +2,7 @@ Project for creating test vectors from external files. Several usage modes are p
 
 ## Project configuration
 * project constant: **400**
-* project-specific configuration: [FILES subtree in configuration](Project-files-(configuration\))
+* project-specific configuration: [**FILES** subtree in configuration](Project-files-(configuration\))
 * usage types  
   * **401** (PROJECTS_DISTINGUISH_TWO)  
     Find distinguisher between 2 binary streams taken from external files. Initial reading offset can be specified in config file or generated at random.
