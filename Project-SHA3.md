@@ -6,10 +6,11 @@ This project analyses security of candidate SHA-3 hash functions. Several usage 
 * sub-modules: [SHA-3 candidate functions](SHA3-hash-functions)
 * usage types  
   * **201** (SHA3_DISTINGUISHER)  
-    to be added.
-* test vector generation methods  
+    Find distinguisher between 2 binary streams. Streams are either hash outputs (digests) created according to specified settings or completely random data. Expected test vector output is 0x00 for first stream and 0xff for second stream.  
+    _Note: Test vector in never created from 2 different hash outputs. If there is not enough data in already generated digest, warning of trashed data is issued and new hash is computed._
+* plaintext types  
   * **210** (SHA3_COUNTER)  
-    to be added.
+    Hashed plaintext is one 4-byte counter ( _unsigned long_), incremeted by 1 for each test vector. Initial counter value is generted randomly.
 
 ## Developer documentation
 
