@@ -67,12 +67,16 @@ The framework is developed at the [Laboratory of Security and Applied Cryptograp
 
 * **Milan Čermák**  
   2012-now (CUDA support)
+* **Zdenek Říha**  
+  2013-now (bytecode emulator)
 * **Petr Švenda**  
   2008-now (project lead, initial implementation)
 * **Martin Ukrop**  
   2012-now (framework model, refactoring, SHA-3 candidates testing, supporting tools)
 
 Former:
+* **Ondrej Dubovec**  
+  2011-2012 (SHA-3 candidates testing)
 * **Matěj Prišťák**  
   2011-2012 (object model and refactoring, batch mode for BOINC via XML, eStream candidates testing)
 * **Tobiáš Smolka**  
