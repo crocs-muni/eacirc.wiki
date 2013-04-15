@@ -13,6 +13,10 @@ This project analyses security of candidate eStream ciphers. Several usage modes
   * **103** (ESTREAM_BITS_TO_CHANGE)  
     Bits to change mode.  
     _Note: This part of eStream project is not working at the moment!_
+* project-specific evaluators:  
+  * **126** (ESTREAM_EVALUATOR_AVALANCHE)  
+    Evaluator for analysing avalanche effect.  
+    _Note: This part of eStream project is not working at the moment!_
 
 ## Developer documentation
 
