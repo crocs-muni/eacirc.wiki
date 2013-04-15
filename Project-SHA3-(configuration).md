@@ -1,5 +1,3 @@
-### Project constatnt: **200**
-
 Configuration settings for SHA-3 project in EACirc:
 * **SHA3**
   * **USAGE_TYPE**  
