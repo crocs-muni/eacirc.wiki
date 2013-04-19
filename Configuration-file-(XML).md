@@ -35,6 +35,9 @@ Project-specific settings are added separate subtrees linked to the root element
     seed value is ignored if 0 (even if USE_FIXED_SEED = 1)
   * **BIAS_RNDGEN_FACTOR**  
     probability of generating 1 over 0 in bias RNG (number 0%-100%)
+  * **USE_NET_SHARE**  
+    1: tries to invoke external commands mapping network share with random data (used on Metacentrum machines)  
+    0: do not try to map network share
   * **QRNG_PATH**  
     path to files with random data, relative from the executed binary or absolute ( _note: path must end with a directory separator_ )  
     only first 10 MB of each file are used (or less if file is smaller)  
