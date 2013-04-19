@@ -41,7 +41,7 @@ The EACirc framework consists of main application and several supporting tools a
   Build-in self-tests using Catch testing framework.
 * [**Third party libraries**](wiki/Third-party-libraries)  
   Description, licence and credits of used third-party libraries.
-* [**Program files structure**](wiki/Program-files-structure)  
+* [**Input/Output files structure**](wiki/Program-files-structure)  
   EACirc produces number of output files containing circuits, statistics and saved state.
   
 ## Project specific docementation
