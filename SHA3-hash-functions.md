@@ -17,11 +17,11 @@ Num | Hash function | State | OutLengths | NumRounds | Note | Webpage
 13 | **Dynamic SHA** | ok | 224, 256, 384, 512 | 0-16 (16) | | -
 14 | **Dynamic SHA2** | ok | 224, 256, 384, 512 | 1-17 (17) | | -
 15 | **ECHO** | ok | 1-x | 0-x l<=256 ? (8) : (10) |  | [webpage](http://crypto.rd.francetelecom.com/echo/)
-16 | ECOH | no-compile | ? | ? | ? | -
-17 | EDON | ok | ? | n/a | ? | -
-18 | EnRUPT| no-compile | ? | ? | ? | -
+16 | **ECOH** | no-compile | | | | -
+17 | **EDON** | ok | 224, 256, 384, 512 | n/a | | -
+18 | **EnRUPT** | no-compile | | | | -
 19 | **ESSENCE** | ok | 128-512 | 8-x (32) | numRounds must be divisible by 8 | -
-- | FSB | no-code | | | | -
+- | **FSB** | no-code | | | | -
 20 | **Fugue** | ok | 1-x (?) | ?? (*5*,6,8,13) | complicated initialization, not sure of supported hash lengths, code unclear | [webpage](http://domino.research.ibm.com/comm/research_projects.nsf/pages/fugue.index.html)
 21 | **Grøstl** | ok | 1-512, divisible by 8 | l<=256 ? 0-10 (10) : 2-x (14) | in higher variant rounds are executed in pairs | [webpage](http://www.groestl.info/)
 22 | Hamsi| ok | ? | ? | ? | [webpage](http://homes.esat.kuleuven.be/~okucuk/hamsi/index.html)
