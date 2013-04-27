@@ -50,9 +50,9 @@ Num | Hash function | State | OutLengths | NumRounds | Note | Webpage
 44 | **Tangle** | ok | 224, 256, 384, 512, 768, 1024 | 0-x (72, 80, 96, 112, 128, 144) | default number of rounds depends on hahsLength | -
 45 | **TIB3** | no-compile | | | | -
 46 | **Twister** | ok | 32-512 (divisible by 32) | l<=256 ? 0-9 (9) : 0-10 (10) | | -
-47 | Vortex| ok | ? | ? | ? | [webpage](http://math.haifa.ac.il/~vortex/)
-48 | WaMM| ok | ? | ? | ? | -
-49 | Waterfall| ok | ? | ? | ? | -
+47 | **Vortex** | ok | 224, 256, 384, 512 | 0-15 (15) | | [webpage](http://math.haifa.ac.il/~vortex/)
+48 | **WaMM** | ok | 192-2048 (divisible by 32) | 0-x (2) | complicated round handling, may not support arbitraty number of rounds | -
+49 | **Waterfall** | ok | 1-512 (divisible by 32) | 0-x (4+16) | steps done by macros, complicated, number of rounds apply to operation in Final with fixed input (may or may not be interesting) | -
 
 **Num**  
 Constant used to distinguish this function inside EACirc. For detailed usage, see [configuration of SHA-3 project](Project-SHA3-(configuration\))
