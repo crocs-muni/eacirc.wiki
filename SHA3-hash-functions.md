@@ -22,7 +22,7 @@ Num | Hash function | State | OutLengths | NumRounds | Note | Webpage
 18 | **EnRUPT** | no-compile | | | | -
 19 | **ESSENCE** | ok | 128-512 | 8-x (32) | numRounds must be divisible by 8 | -
 - | **FSB** | no-code | | | | -
-20 | **Fugue** | ok | 1-x (?) | ?? (*5*,6,8,13) | complicated initialization, not sure of supported hash lengths, code unclear | [webpage](http://domino.research.ibm.com/comm/research_projects.nsf/pages/fugue.index.html)
+20 | **Fugue** | ok | 1-x (?) | ?? ( **5**,6,8,13) | complicated initialization, not sure of supported hash lengths, code unclear | [webpage](http://domino.research.ibm.com/comm/research_projects.nsf/pages/fugue.index.html)
 21 | **Grøstl** | ok | 1-512, divisible by 8 | l<=256 ? 0-10 (10) : 2-x (14) | in higher variant rounds are executed in pairs | [webpage](http://www.groestl.info/)
 22 | **Hamsi** | ok | 224, 256, 384, 512 | 0-x (l<=256 3 : 6) | final has extra 6/12 rounds, when limitted rounds then extra numRounds | [webpage](http://homes.esat.kuleuven.be/~okucuk/hamsi/index.html)
 23 | **JH** | ok | 224, 256, 384, 512 | 0-x (42) | | [webpage](http://www3.ntu.edu.sg/home/wuhj/research/jh/)
