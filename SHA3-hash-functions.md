@@ -24,23 +24,23 @@ Num | Hash function | State | OutLengths | NumRounds | Note | Webpage
 - | **FSB** | no-code | | | | -
 20 | **Fugue** | ok | 1-x (?) | ?? (*5*,6,8,13) | complicated initialization, not sure of supported hash lengths, code unclear | [webpage](http://domino.research.ibm.com/comm/research_projects.nsf/pages/fugue.index.html)
 21 | **Grøstl** | ok | 1-512, divisible by 8 | l<=256 ? 0-10 (10) : 2-x (14) | in higher variant rounds are executed in pairs | [webpage](http://www.groestl.info/)
-22 | Hamsi| ok | ? | ? | ? | [webpage](http://homes.esat.kuleuven.be/~okucuk/hamsi/index.html)
-23 | JH | ok | ? | ? | ? | [webpage](http://www3.ntu.edu.sg/home/wuhj/research/jh/)
-24 | Keccak| ok | ? | n/a | ? | [webpage](http://keccak.noekeon.org/)
-25 | Khichidi| ok | ? | n/a | ? | -
-26 | Lane| ok | ? | ? | ? | -
-27 | Lesamnta| ok | ? | ? | ? | [webpage](http://www.hitachi.com/rd/yrl/crypto/lesamnta/)
-28 | Luffa| ok | ? | ? | ? | [webpage](http://www.hitachi.com/rd/yrl/crypto/luffa/)
-29 | LUX| no-compile | ? | ? | ? | -
-30 | MCSSHA3| ok | ? | n/a | ? | [webpage](http://registercsp.nets.co.kr/hash_competition.htm)
-31 | MD6| ok | ? | ? | ? | [webpage](http://groups.csail.mit.edu/cis/md6/)
-32 | MeshHash | ok | ? | ? | ? | -
-33 | NaSHA| ok | ? | n/a | ? | [webpage](http://inf.ugd.edu.mk/images/stories/file/Mileva/nasha_hf.html)
-34 | SANDstorm| no-compile | ? | ? | ? | -
-35 | Sarmal| ok | ? | ? | ? | -
-- | Sgail | no-code | | | | [webpage](http://www.allicient.co.uk/sgail/)
-36 | Shabal | ok | ? | n/a | ? | [webpage](http://www.shabal.com/)
-37 | Shameta| ok | ? | n/a | ? | [webpage](http://www.uekae.tubitak.gov.tr/home.do?ot=1&sid=601&pid=547)
+22 | **Hamsi** | ok | 224, 256, 384, 512 | 0-x (l<=256 3 : 6) | final has extra 6/12 rounds, when limitted rounds then extra numRounds | [webpage](http://homes.esat.kuleuven.be/~okucuk/hamsi/index.html)
+23 | **JH** | ok | 224, 256, 384, 512 | 0-x (42) | | [webpage](http://www3.ntu.edu.sg/home/wuhj/research/jh/)
+24 | **Keccak** | ok | 224, 256, 384, 512 | n/a | may support arbitrary output length, set hashbitlength 0 | [webpage](http://keccak.noekeon.org/)
+25 | **Khichidi** | ok | 224, 256, 384, 512 | n/a |  | -
+26 | **Lane** | ok | 224, 256, 384, 512 | (6+3,8+4) | confusing, some num rounds not used in code, limited rounds settings is commented | -
+27 | **Lesamnta** | ok | 224, 256, 384, 512 | 0-32 (32) |  | [webpage](http://www.hitachi.com/rd/yrl/crypto/lesamnta/)
+28 | **Luffa** | ok | 224, 256, 384, 512 | 0-8 (8) | | [webpage](http://www.hitachi.com/rd/yrl/crypto/luffa/)
+29 | **LUX** | no-compile |  |  |  | -
+30 | **MCSSHA3** | ok | 224, 256, 384, 512 | n/a | | [webpage](http://registercsp.nets.co.kr/hash_competition.htm)
+31 | **MD6** | ok | 1-512 | 0-104 (104) | if number of rounds is >104, then 40+(hashLength/4) rounds are used | [webpage](http://groups.csail.mit.edu/cis/md6/)
+32 | **MeshHash** | ok | 0-32767 (divisible by 8) | (32) | number of rounds is internally multiplied by 8, limiting number of rounds probably does nothing | -
+33 | **NaSHA** | ok | 224, 256, 384, 512 | n/a | | [webpage](http://inf.ugd.edu.mk/images/stories/file/Mileva/nasha_hf.html)
+34 | **SANDstorm** | no-compile | | | | -
+35 | **Sarmal** | ok | 224, 256, 384, 512 | l<=256 ? 0-16 (16) : 0-20 (20) |  | -
+- | **Sgail** | no-code | | | | [webpage](http://www.allicient.co.uk/sgail/)
+36 | **Shabal** | ok | 192, 224, 256, 384, 512 | n/a | | [webpage](http://www.shabal.com/)
+37 | **Shameta** | ok | ?224, 256, 384, 512 | n/a | | [webpage](http://www.uekae.tubitak.gov.tr/home.do?ot=1&sid=601&pid=547)
 38 | SHAvite-3| ok | ? | ? | ? | [webpage](http://www.cs.technion.ac.il/~orrd/SHAvite-3/)
 39 | SIMD| ok | ? | ? | ? | [webpage](http://www.di.ens.fr/~leurent/simd.html)
 40 | Skein| ok | ? | n/a | ? | [webpage](http://www.skein-hash.info/)
