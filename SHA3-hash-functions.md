@@ -40,7 +40,7 @@ Num | Hash function | State | OutLengths | NumRounds | Note | Webpage
 35 | **Sarmal** | ok | 224, 256, 384, 512 | l<=256 ? 0-16 (16) : 0-20 (20) |  | -
 - | **Sgail** | no-code | | | | [webpage](http://www.allicient.co.uk/sgail/)
 36 | **Shabal** | ok | 192, 224, 256, 384, 512 | n/a | | [webpage](http://www.shabal.com/)
-37 | **Shameta** | ok | ?224, 256, 384, 512 | n/a | | [webpage](http://www.uekae.tubitak.gov.tr/home.do?ot=1&sid=601&pid=547)
+37 | **Shameta** | ok | 224, 256, 384, 512 | n/a | | [webpage](http://www.uekae.tubitak.gov.tr/home.do?ot=1&sid=601&pid=547)
 38 | SHAvite-3| ok | ? | ? | ? | [webpage](http://www.cs.technion.ac.il/~orrd/SHAvite-3/)
 39 | SIMD| ok | ? | ? | ? | [webpage](http://www.di.ens.fr/~leurent/simd.html)
 40 | Skein| ok | ? | n/a | ? | [webpage](http://www.skein-hash.info/)
