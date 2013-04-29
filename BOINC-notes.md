@@ -11,7 +11,7 @@ Also present C:\boincdata\\!RNG\Random\0.bin ... 99.bin (files) - but should not
 0: (\<ROUNDS_ALG_1>)(\d+)(<\/ROUNDS_ALG_1>) -> \1 <? 1 + $id % 30 ?> \3
 
 ### CLI options to use
--log2file
+-log2file -c FILE_0
 
 ### Files to retrieve
 config.xml, eacirc.log, scores.log, population_initial.xml, population.xml, state_initial.xml, state.xml, avgfit_graph.txt, bestfit_graph.txt, fitness_progress.txt, EAC_circuit.xml, EAC_circuit.dot, EAC_circuit.c, EAC_circuit.txt
