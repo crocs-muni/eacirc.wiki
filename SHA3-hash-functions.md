@@ -16,7 +16,7 @@ Num | Hash function | State | OutLengths | NumRounds | Note | Webpage
 12 | **DCH** | ok | 224, 256, 384, 512 | 0-x (4) |  | -
 13 | **Dynamic SHA** | ok | 224, 256, 384, 512 | 0-16 (16) | | -
 14 | **Dynamic SHA2** | ok | 224, 256, 384, 512 | 1-17 (17) | | -
-15 | **ECHO** | ok | 1-x | 0-x l<=256 ? (8) : (10) |  | [webpage](http://crypto.rd.francetelecom.com/echo/)
+15 | **ECHO** | ok | 1-x | 1-x l<=256 ? (8) : (10) |  | [webpage](http://crypto.rd.francetelecom.com/echo/)
 16 | **ECOH** | no-compile | | | | -
 17 | **EDON** | ok | 224, 256, 384, 512 | n/a | | -
 18 | **EnRUPT** | no-compile | | | | -
