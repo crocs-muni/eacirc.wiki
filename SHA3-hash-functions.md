@@ -9,7 +9,7 @@ Num | Hash function | State | OutLengths | NumRounds | Note | Webpage
 5 | **Blender** | ok | any divsible by 16 | 0-x (32) | round limiting probably does nothing | -
 6 | **Blue Midnight Wish** | ok | 224, 256, 384, 512 | 0-16 (16) | | [webpage](http://www.q2s.ntnu.no/sha3_nist_competition/start)
 7 | **Boole** | ok | 1-512 | 0-x (16) | Limiting rounds influences only some register copying (probably not interesting) | -
-8 | **Cheetah** | ok | 224, 256, 384, 512 | l<256 ? 0-15 (16) : 0-11(12) | one final round is always added | [webpage](http://www.cryptolux.org/Cheetah)
+8 | **Cheetah** | ok | 224, 256, 384, 512 | l<=256 ? 0-15 (16) : 0-11 (12) | one final round is always added | [webpage](http://www.cryptolux.org/Cheetah)
 9 | **CHI** | ok | 224, 256, 384, 512 | 0-x (l<300 ? 20 : 40) | similar small number of rounds (1,2,3 etc) may have same functionality | [webpage](http://www.qualcomm.com.au/CHI.html)
 10 | **CRUNCH** | ok | 224, 256, 384, 512 | 0-x (224) | rounds less than 34 may do nothing (Why? Ondrej writes so.) | -
 11 | **CubeHash** | ok | 8-512, divisible by 8 | 0-x (8) | | [webpage](http://cubehash.cr.yp.to/)
