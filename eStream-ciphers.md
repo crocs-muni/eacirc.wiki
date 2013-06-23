@@ -31,7 +31,7 @@ Num | Cipher | State | NumRounds | Note | Licence | Webpage
 22 | **SOSEMANUK** | ok | n/a | | Free for any use | [portfolio](http://www.ecrypt.eu.org/stream/sosemanukpf.html)
 - | **SSS** | no-code | - | | ? | [phase 1](http://www.ecrypt.eu.org/stream/sss.html)
 - | **TRBDK3 YAEA** | no-code | - | | ? | [phase 1](http://www.ecrypt.eu.org/stream/trbdk3.html)
-23 | **Trivium** | no-run | - | Should be working! | Free for any use | [portfolio](http://www.ecrypt.eu.org/stream/triviumpf.html)
+23 | **Trivium** | no-compile | - | Should be working! Used to be no-run, but stopped working after IDE update | Free for any use | [portfolio](http://www.ecrypt.eu.org/stream/triviumpf.html)
 24 | **TSC-4** | ok | 1-32 (32) | | does not generate any output until round 9 | [phase 2](http://www.ecrypt.eu.org/stream/tsc3p2.html)
 - | **VEST** | no-code | - | | ? | [phase 2](http://www.ecrypt.eu.org/stream/vestp2.html)
 25 | **WG** | ok | n/a | | ? | [phase 2](http://www.ecrypt.eu.org/stream/wgp2.html)
