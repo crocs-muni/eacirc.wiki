@@ -35,7 +35,7 @@ Num | Cipher | State | NumRounds | Note | Licence | Webpage
 24 | **TSC-4** | ok | 1-32 (32) | | does not generate any output until round 9 | [phase 2](http://www.ecrypt.eu.org/stream/tsc3p2.html)
 - | **VEST** | no-code | - | | ? | [phase 2](http://www.ecrypt.eu.org/stream/vestp2.html)
 25 | **WG** | ok | n/a | | ? | [phase 2](http://www.ecrypt.eu.org/stream/wgp2.html)
-26 | **Yamb** | ok | n/a | | ? | [phase 1](http://www.ecrypt.eu.org/stream/yamb.html)
+26 | **Yamb** | no-compile | n/a | used to compile! | ? | [phase 1](http://www.ecrypt.eu.org/stream/yamb.html)
 27 | **Zk-Crypt** | no-run | - | | ? | [phase 2](http://www.ecrypt.eu.org/stream/zkcryptp2.html)
 
 **Num**  
