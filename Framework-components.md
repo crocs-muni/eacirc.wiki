@@ -39,7 +39,7 @@ After including _EACglobals.h_, you have access to following resources:
 * **pGlobals**  
   Pointer to global memory with settings, test vectors and statistics.
   * **settings**  
-    Data structure with EACirc and project settings (arrangement corresponding to [configuration file](Configuration-file)) with some additional extra information (see code header for further details).  
+    Data structure with EACirc and project settings (arrangement corresponding to [configuration file](Configuration-file-(XML\)) with some additional extra information (see code header for further details).  
     _Important: The consistency of extra information is maintained manually by the programmer._
   * **stats**  
     Statistics of current generation. For more details, see documentation in code.
