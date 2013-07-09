@@ -2,6 +2,8 @@ EACirc has a built-in set of self-test used for development. The tests use CATCH
 
 When in testing mode, EACirc uses dedicated config file saved as string in the main test header file. If tests require special configuration, they modify this config file as necessary just before run.
 
+Tests suites try to use all available projects. To include new project in testing, implement static function _testingConfiguration()_ that provides testing configuration as string. Then add project to _getTestingConfiguration()_ in _IProject_ and finally add project constant to _TestConfigurator_ constructor.
+
 ## Enabling testing
 
 Testing mode is enabled by command line argument _-test_. After identifying directive for testing, cli arguments parsing is discontinued and CATCH is called with the rest of the arguments (thus, if you want to enable logging, do it before calling testing). The full account of arguments for CATCH can be found [in CATCH's wiki page](http://github.com/philsquared/Catch/wiki/Command-line), some useful bits are summarized below.
