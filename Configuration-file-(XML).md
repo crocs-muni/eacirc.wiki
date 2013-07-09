@@ -2,20 +2,15 @@ root element: EACIRC
 
 Project-specific settings are added separate subtrees linked to the root element. Their structure is described in project documentation.
 
-* **INFO**
-  * **DATE**  
-    date of computation (descriptive only)
-  * **VERSION**  
-    EACirc version used for computation (descriptive only)
-  * **NOTES**  
-    developer notes (descriptive only)
+* **NOTES**
+  developer notes (descriptive only)
 * **MAIN**
   * **PROJECT** 
     determines which project will be used to generate test vectors  
     _note: Particular project constatns can be found in project documentation._
   * **EVALUATOR**  
     determines the algorithm to use when evaluating circuits  
-    _note: Evaluator constants and description can be found in [evaluator description](Evaluator-description)_
+    _note: Evaluator constants and description can be found in [evaluator description](Evaluators)_
   * **RECOMMENCE_COMPUTATION**  
     1: program recommences computation from saved state (=> implies load_initial_population)  
     0: program starts from clean initial state
@@ -26,6 +21,19 @@ Project-specific settings are added separate subtrees linked to the root element
     number of generation to compute in evolution
   * **SAVE_STATE_FREQ**  
     how often to save state of the computaion (immediately after saving the state, GAlib is reseeded to retain determinism and repeatability)
+* **OUTPUTS**
+  * **GRAPH_FILES**  
+    1: create graph files  
+    0: do not create graph files
+  * **INTERMEDIATE_CIRCUITS**  
+    1: save best circuits from intermediate generations  
+    0: do not save intermediate circuits
+  * **ALLOW_PRUNNING**  
+    1: when saving circuits, save also prunned version of each (version without useless functions and connectors)  
+    0: only save full circuits, do not prune
+  * **SAVE_TEST_VECTORS**  
+    1: save all the generated test vectors to file  
+    0: do not save test vectors to file
 * **RANDOM**
   * **USE_FIXED_SEED**  
     1: fixed seed loaded from these settings should be used  
@@ -78,9 +86,6 @@ Project-specific settings are added separate subtrees linked to the root element
     0: do not use output as memory
   * **MEMORY_SIZE**  
     number of bytes to return from output to input
-  * **ALLOW_PRUNNING**  
-    1: when saving circuits, save also prunned version of each (version without useless functions and connectors)  
-    0: only save full circuits, do not prune
   * **ALLOWED_FUNCTIONS**  
     determines which functions are allowed in the circuits (1=allowed, 0=disallowed)  
      * **FNC_NOP**  
@@ -119,6 +124,8 @@ Project-specific settings are added separate subtrees linked to the root element
      * **FNC_READX**  
        input read - return the input on index equal to input (the only way to access input bytes with bigger indexes than selector layer size)  
        TBD: how many inputs?
+     * **FNC_EQUAL**  
+       are inputs equal? (TBD: input processing? output format?)
 * **TEST_VECTORS**
   * **INPUT_LENGTH**  
     length of the test vectors in bytes  
@@ -133,9 +140,6 @@ Project-specific settings are added separate subtrees linked to the root element
     1: change test vectors progressively, more often in the beginning and less often in the end  
     0: change test vectors periodically as set by TEST_VECTOR_CHANGE_FREQ  
     _note: Progressive test vector changing does not support state saving._
-  * **SAVE_TEST_VECTORS**  
-    1: save all the generated test vectors to file  
-    0: do not save test vectors to file
   * **EVALUATE_BEFORE_TEST_VECTOR_CHANGE**  
     1: fitness data is written to file just before test vector change  
     0: fitness data is written to file after changing test vectors
