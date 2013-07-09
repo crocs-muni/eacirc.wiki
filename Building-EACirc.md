@@ -7,31 +7,27 @@ _Note: EACirc is mixing plain C and C++ source files (C files included by typica
 ## MS Visual Studio:
 
 Load the solution file -- Visual studio 2012 or higher required. Older versions not tested. Solution contains several projects over the same set of source files, these project can however be build independently of one another.
+3 batch files are run during build: pre-build.bat, post-build.bat and post-clean.bat. These provide convenient running and convey git commit hash to the program.
 
 ## QT Creator:
 
-G++-4.7 or higher required (or equivalent, e.g. MinGW-4.7 or higher). Load the QTProject file provided with the code. There are multiple project files - one for each tool. If you want to link libraries (GAlib and tinyXML) externally, see instructions provided in the project file. To run the application, config.xml must be present in the running folder (determined by setting in Projects > Run Settings > Run > Working directory)
+G++-4.7 or higher required (or equivalent, e.g. MinGW-4.7 or higher). Load the QTProject file provided with the code. There are multiple project files - one for each tool. 
 _Note: The "run in terminal" option must be disabled in some configurations (especially when debugging)._
 
 For running comfortably from within the Qt Creator, separate run folder can be used and custom build and clean steps set to handle config.xml, see below for examples.
 
 ### Windows:  
 * set project build directory to ./build (both debug and release, ignore warning)  
-* in project run settings edit the working directory (e.g. to "%{buildDir}/../run")  
-* create 3 batch files in build directory (e.g. post-build-debug.bat, post-build-release.bat and post-clean.bat) with this contents  
-* post-build-debug.bat (post-build-release.bat analogically):  
-  copy .\EACirc\config.xml .\run\config.xml  
-  copy .\build\debug\EACirc.exe .\run\EACirc.exe
-* post-clean.bat: cd .\run && del *.txt *.dot *.bin *.c *.log *.xml *.2 *.cat
-* add cutom build step: post-build.bat (command) in %{sourceDir} (working dir)   
+* in project run settings edit the working directory to %{buildDir}/../run  
+* add cutom build step: pre-build.bat (command) in %{sourceDir} (working dir), runs before qmake  
+* add cutom build step: post-build.bat (command) with "release" or "debug" as argument (according to build) in %{sourceDir} (working dir), runs last
 * custom clean step: post-clean.bat (command) in %{sourceDir} (working dir)
 
 ### Linux:  
 * set project build directory to ./build (both debug and release, ignore warning)
-* in project run settings edit the working directory (e.g. to "%{buildDir}/../run")  
-* add cutom build step: cp (command) ../EACirc/config.xml config.xml (arguments) in %{buildDir}/../run (working dir)  
-* if planning to run from cli, add cutom build step: cp (command) EACirc %{buildDir}/run (arguments) in %{buildDir} (working dir)  
-* custom clean step: rm (command) -f *.txt *.dot *.bin *.c *.log *.xml *.2 *.cat (arguments) in %{buildDir}/../run (working dir)
+* in project run settings edit the working directory to %{buildDir}/../run  
+* custom buils steps TBD (abbording to batch files)  
+* custom clean step: rm (command) *.txt *.dot *.bin *.c *.log *.xml *.2 *.cat (arguments) in %{buildDir}/../run (working dir)
     
 ## GNU Make
 
