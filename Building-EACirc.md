@@ -33,6 +33,8 @@ For running comfortably from within the Qt Creator, separate run folder can be u
 
 EACirc makefile can be used on UNIX platforms only (due to shell commands and paths format), however libraries GAlib and tinyXML can be build on other platforms using equivalent of make (e.g. mingw32-make). Details provided in the makefiles.
 
+**Cutom buils steps are not yet implemented!**
+
 EACirc requires G++-4.7 or higher. Before running 'make -f EACirc.makefile <target>' check the settings at the top of the 'EACirc.makefile'.  
 There are several targets for make:
 
