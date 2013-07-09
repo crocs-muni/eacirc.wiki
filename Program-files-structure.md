@@ -39,7 +39,7 @@ Statistics of the population best and average fitness, saved according to direct
 Formatted as comma-separated-values, the files contain generation number and maximum (average) fitness value in generations just after (before) test vector change.
 
 ## Circuit files
-Generated circuits, ideal for static testing or other use. Prunned best individual at the end of computation is saved under the name 'EAC_circuit'. Intermediate circuits (best individual after/before test vector change) are saved if set so in the configuration file. These circuits are named 'circuit_g<generation>_<fitness>[_prunned]'.
+Generated circuits, ideal for static testing or other use. Prunned best individual at the end of computation is saved under the name 'EAC_circuit'. Intermediate circuits (best individual after/before test vector change) are saved if set so in the configuration file. These circuits are named 'circuit_g\<generation>_\<fitness>[_prunned]'.
 
 ### Generation format (.xml)
 
