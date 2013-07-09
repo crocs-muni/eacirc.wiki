@@ -2,7 +2,7 @@ EACirc uses 3 libraries from external sources: GAlib for genetic programming, ti
 
 ## GAlib
 
-GAlib contains a set of C++ genetic algorithm objects. The library includes tools for using genetic algorithms to do optimization in any C++ program using any representation and genetic operators. Further details can be found at [http://lancet.mit.edu/ga/](project's webpage).
+GAlib contains a set of C++ genetic algorithm objects. The library includes tools for using genetic algorithms to do optimization in any C++ program using any representation and genetic operators. Further details can be found at [project's webpage](http://lancet.mit.edu/ga/).
 
 It was originally developed by Matthew Wall using MIT resources and MIT funding, the original GAlib source code copyright is owned by the Massachusetts Institute of Technology. Later portions were added by Matthew Wall without MIT funding. All rights are reserved. Full details of the copyright can be found in the project. 
 
