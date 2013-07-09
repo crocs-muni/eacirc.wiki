@@ -69,7 +69,7 @@ The framework is developed at the [Laboratory of Security and Applied Cryptograp
   2012-now (CUDA support)
 * **Zdenek Říha**  
   2013-now (bytecode emulator)
-* **Marek Sýs**
+* **Marek Sýs**  
   2013-now (project concept, results interpretation)
 * **Petr Švenda**  
   2008-now (project lead, initial implementation)
