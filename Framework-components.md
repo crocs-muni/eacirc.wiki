@@ -6,7 +6,7 @@ Evolution and basic population statistics are handled by [GAlib](Third-party-lib
 
 Test vector generation is managed by the system of _Projects_. Each project represents a research topic. All projects implement the base _IProject_ interface, but they can have many source files and separate confifuration subtrees in configuration file. For project-specific information, see the Projects section in [wiki Home](Home).
 
-When circuits are to be evaluated, they are interpreted from their numeric form (in _CircuitGenome_) and then their fitness is measured using an evaluator specified in configuration file. All evaluators inherit from _IEvaluator_. Description of evaluator units can be [found here](Evaluator-description). 
+When circuits are to be evaluated, they are interpreted from their numeric form (in _CircuitGenome_) and then their fitness is measured using an evaluator specified in configuration file. All evaluators inherit from _IEvaluator_. Description of evaluator units can be [found here](Evaluators). 
 
 Note: Evaluators are independent from projects.
 
