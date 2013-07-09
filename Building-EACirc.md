@@ -2,7 +2,7 @@ EACirc can be comfortably build in 3 independent ways: using MS Visual Studio, u
 
 The project consists of several parts, most notably the **EACirc** framwork and static **Checher**. These part can be built independently. For more info on supporting tools, see section [Supporting tools, scripts, related works](Home#supporting-tools-scripts-related-works).
 
-EACirc is self-version aware: to ease experiment replication, hash of the current git commit is build in the binary. The commit information is saved in file _Version.h_ and updated in pre-build step. This pre-build script is saved in batch version (_pre-build.bat_), Linux version described below. To run correctly, pre-build script must have access to command line git in source code directory.
+EACirc is self-version aware: to ease experiment replication, hash of the current git commit is build in the binary. The commit information is saved in file _Version.h_ and updated in pre-build step. This pre-build script is saved in batch version ( _pre-build.bat_), Linux version described below. To run correctly, pre-build script must have access to command line git in source code directory.
 
 _Note: EACirc is mixing plain C and C++ source files (C files included by typical extern "C" method). Beware if you are using some other building system, since problems in linking may occur because of this._
 
