@@ -45,3 +45,7 @@ Some important methods of projects are private in IProject, because they should 
   Load complete project state. Project type and loadability are checked automatically by the framework.
 * **createTestVectorFilesHeaders()**  
   Create project-specific header in test vector files. This method is called only if EACirc is saving test vector, there is no need to double-check this.
+
+### Static methods (optional in projects)
+* **testingConfiguration()**  
+  Return project configuration for testing purposes in string. Although this method is not prescribed in the IProject interface (as it needs to be statis), developers are advised to implement it. If implemented, project can be easily included in all existing self-tests (for more information, see part on [testing EACirc](Testing-EACirc)).
