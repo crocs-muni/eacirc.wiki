@@ -24,8 +24,6 @@ After including _EACglobals.h_, you have access to following resources:
 * **random generators**  
   * **mainGenerator**  
     Unbiased generator intended primarily for seeding other generators and objects. It should NOT be used for basic random operations. Initialized at state initialization of EACirc according to external seed or system time. Internally impleneted as MD5-based generator.
-  * **galibGenerator**  
-    Unbiased generator intended for evolutionary purposes only (GAlib reseeding, circuit initialization, mutation, crossover). Using this generator for other purposes will break the ability of repeating the computation from the file with pregenerated test vectors!
   * **rndGen**  
     All-purpose UNBIASED random generator. Initialized at state initialization of EACirc.
   * **biasRndGen**  
