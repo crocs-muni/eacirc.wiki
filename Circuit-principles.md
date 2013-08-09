@@ -19,8 +19,7 @@ example: numConnectors = 4
 
 Connectors in the first and last layers are relative as well, but the restriction of numConnectors does not apply. Restriction of _sizeInputLayer_ and _sizeOutputLayer_ are taken instead.
 
-**BEWARE!**
-
+**BEWARE!**  
 Connectors in text outputs are absolute for easier input/output. See output files description for more information.
 
 ## Function layers
