@@ -66,6 +66,12 @@ Project-specific settings are added separate subtrees linked to the root element
     0: evolution on
   * **PROB_MUTATION**  
     probability of genome mutation (number between 0.0 and 1.0)
+  * **MUTATE_FUNCTIONS**  
+    1: allow changing functions when performing mutation  
+    0: forbid changing functions
+  * **MUTATE_CONNECTORS**  
+    1: allow changing connectors when performing mutation  
+    0: forbid changing connectors
   * **PROB_CROSSING**  
     probability of genome crossing (number between 0.0 and 1.0)
   * **POPULATION_SIZE**  
