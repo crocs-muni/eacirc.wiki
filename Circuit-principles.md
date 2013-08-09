@@ -19,9 +19,13 @@ example: numConnectors = 4
 
 Connectors in the first and last layers are relative as well, but the restriction of numConnectors does not apply. Restriction of _sizeInputLayer_ and _sizeOutputLayer_ are taken instead.
 
+**BEWARE!**
+
+Connectors in text outputs are absolute for easier input/output. See output files description for more information.
+
 ## Function layers
 
-More to be added.
+The rightmost byte of unsigned long denotes function used (according to constants in _EACConstants.h_). The leftmost byte is a number used as the first argument of the node, if such is required (if not required, its value is ignored).
 
 ### Functions allowed in the circuits
 
