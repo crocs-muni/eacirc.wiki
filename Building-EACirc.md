@@ -29,7 +29,7 @@ For running comfortably from within the Qt Creator, separate run folder can be u
 * set project build directory to ./build (both debug and release, ignore warning)
 * in project run settings edit the working directory to %{buildDir}/../run  
 * custom buils steps TBD (abbording to batch files)  
-* custom clean step: rm (command) *.txt *.dot *.bin *.c *.log *.xml *.2 *.cat (arguments) in %{buildDir}/../run (working dir)
+* custom clean step: rm (command) -f *.txt *.dot *.bin *.c *.log *.xml *.2 *.cat (arguments) in %{buildDir}/../run (working dir)
     
 ## GNU Make
 
