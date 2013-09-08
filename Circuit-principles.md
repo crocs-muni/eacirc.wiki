@@ -1,6 +1,7 @@
 Each circuit is internally represented as an array of *unsigned longs* (defined by constant _GENOME_ITEM_TYPE_). These unsigned longs are virtually composed in layers of two types: 
 * connector layers (defining connections between nodes) and 
 * function layers (defining function nodes).
+
 Connector and function layers are alternating, starting with connector layer.
 
 ## Connector layers
