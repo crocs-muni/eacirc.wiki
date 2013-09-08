@@ -15,7 +15,7 @@ Each layer is internally as long as the longest one (information accessible from
 
 Connectors define relative offsets of nodes connected to corresponding node. Each internal node has at most _numConnectors_ connections (value from global settings). The leftmost connectible node has connector value of 2^0=1, the rightmost has connector value of 2^( _numConnectors_ - 1).
 
-Connector number is computes as sum of all present connectors. If _numConnectors_ is even, connectors are shifted half-a-slot to the left (see example). Edge connectors are wrapper to the other side.
+Connector number is computed as sum of all present connectors. If _numConnectors_ is even, connectors are shifted half-a-slot to the left (see example). Edge connectors are wrapper to the other side.
 
 ```
 example: numConnectors = 4
