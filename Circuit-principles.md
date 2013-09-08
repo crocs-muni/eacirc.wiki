@@ -2,7 +2,14 @@ Each circuit is internally represented as an array of *unsigned longs* (defined 
 * connector layers (defining connections between nodes) and 
 * function layers (defining function nodes).
 
-Connector and function layers are alternating, starting with connector layer.
+Connector and function layers are alternating, starting with connector layer. 
+
+### Circuit dimensions
+
+Circuit dimensions are calculated based on settings in [configuration file](State-file-(XML\)).
+Each layer is internally as long as the longest one (information accessible from _genomeWidth_ variable in global resources). For exact dimensions see the diagram below:
+
+![circuit dimensions](wiki/circuit-dimesions.png)
 
 ## Connector layers
 
