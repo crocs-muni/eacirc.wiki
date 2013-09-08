@@ -26,44 +26,37 @@ Connectors in text outputs are absolute for easier input/output. See output file
 
 The rightmost byte of unsigned long denotes function used (according to constants in _EACConstants.h_). The leftmost byte is a number used as the first argument of the node, if such is required (if not required, its value is ignored).
 
-### Functions allowed in the circuits
+### Functions in the circuits
 
-For now, older function description from configuration file:
- * **FNC_NOP**  
-   no operarion - passes input to output unchanged
- * **FNC_OR**  
-   bitwise or - logical disjunction/addition of inputs
- * **FNC_AND**  
-   bitwise and - logical conjunction/multiplication of inputs
- * **FNC_CONST**  
-   constant - passes a constant as output
- * **FNC_XOR**  
-   bitwise exclusive or - exclusive logical disjunction/addition of inputs
- * **FNC_NOR**  
-   bitwise Pierce - negation of bitwise or of inputs
- * **FNC_NAND**  
-   bitwise Sheffer - negation of bitwise and of inputs
- * **FNC_ROTL**  
-   rotation left - left bit rotation of the input  
-   TBD: how many inputs are allowed?
- * **FNC_ROTR**  
-   rotation right - right bit rotation of the input  
-   TBD: how many inputs are allowed?
- * **BITSELECTOR**  
-   TBD: description
- * **FNC_SUM**  
-   sum - addition of all the inputs
- * **FNC_SUBS**  
-   substraction - substracts all inputs from the result of the function on the same position one layer above
- * **FNC_ADD**  
-   addition - adds all inputs to the result of the function on the same position one layer above
- * **FNC_MULT**  
-   multiplication - multiplies all the inputs
- * **FNC_DIV**  
-   integral division - divides the result of the function on the same position one layer above by the inputs  
-   TBD: really unlimited number of inputs?
- * **FNC_READX**  
-   input read - return the input on index equal to input (the only way to access input bytes with bigger indexes than selector layer size)  
-   TBD: how many inputs?
- * **FNC_EQUAL**  
-   are inputs equal? (TBD: input processing? output format?)
+The following set of functions is used in circuits. Only a subset may be allowed for particular run, settings are located in [configuration file](State-file-(XML\)). External routines can be used via the **EXT** functions.
+
+* **NOP**
+  * passes input from first connection uncganged, other connections are ignored
+  * default value (if no connections) is 0
+* **CONS**
+  * passes inside-node argument to output
+  * all input connections are ignored
+* **AND, NAND**  
+  * all input connections are processed
+  * default value is 255
+* **OR, XOR, NOR**  
+  * all input connections are processed
+  * default value is 0
+* **NOT, ROTR, ROTL, CYCR, CYCL**
+  * only the first input is processed, others are ignored
+  * bit-shifts and bit-rotations rotate by inside-node argument
+  * default value is 0
+* **EQ, LT, GT, LEQ, GEQ**
+  * compare first input to the second input
+  * other inputs are ignored
+  * false output (default) is 0, true output is 255
+* **BSLC**
+  * bitselector based on the mask saved in inside-node argument
+  * processes first connection input only, others are ignored
+  * default value is 0
+* **READ**
+  * return byte from input layer with index [inside-node argument % sizeInputLayer]
+  * all input connections ae ignored
+* **EXT**
+  * calls external function based on inside-node argument
+  * inputs used and default value are based on external functions
