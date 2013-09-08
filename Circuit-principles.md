@@ -42,7 +42,7 @@ The following set of functions is used in circuits. Only a subset may be allowed
 * **OR, XOR, NOR**  
   * all input connections are processed
   * default value is 0
-* **NOT, ROTR, ROTL, CYCR, CYCL**
+* **NOT, SHIR, SHIL, ROTR, ROTL**
   * only the first input is processed, others are ignored
   * bit-shifts and bit-rotations rotate by inside-node argument
   * default value is 0
