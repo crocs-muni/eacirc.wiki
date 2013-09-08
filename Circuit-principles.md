@@ -7,7 +7,9 @@ Connector and function layers are alternating, starting with connector layer.
 ### Circuit dimensions
 
 Circuit dimensions are calculated based on settings in [configuration file](State-file-(XML\)).
-Each layer is internally as long as the longest one (information accessible from _genomeWidth_ variable in global resources). For exact dimensions see the diagram below. Memory is considered only if enabled (_useMemory_)
+Each layer is internally as long as the longest one (information accessible from _genomeWidth_ variable in global resources). For exact dimensions see the diagram below; parameters displaid in bold are directly set via the configuration, other are calculated automatically.
+
+_Note: Memory is considered only if enabled (via _useMemory_)._
 
 ![circuit dimensions](http://raw.github.com/wiki/petrs/EACirc/circuit-dimensions.png)
 
