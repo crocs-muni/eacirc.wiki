@@ -42,7 +42,7 @@ After including _EACglobals.h_, you have access to following resources:
   * **stats**  
     Statistics of current generation. For more details, see documentation in code.
   * **testVectors**  
-    Arrays of unsigned chars containing current test vector set - inputs, expected outputs, circuit outputs and a boolean indicating nwe set has been generated.
+    Arrays of unsigned chars containing current test vector set - inputs, expected outputs, circuit outputs and a boolean indicating new set has been generated. Also includes pointers to arrays used in circuit execution (located here to prevent multiple reallocations).
   * **evaluator**  
     Evaluator allocated according to settings in configuration file. May point to project-specific evaluator, if such configuration is used.
   * **precompPow**  
