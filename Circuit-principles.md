@@ -32,6 +32,8 @@ Connectors in the first and last layers are relative as well, but the restrictio
 **BEWARE!**  
 Connectors in text outputs are absolute for easier input/output. See output files description for more information.
 
+Relative and absolute connector masks can be easily converted to one another using the functions provided in _CircuitCommonFunctions_ file (see in-code documentation for more info).
+
 ## Function layers
 
 The rightmost byte of unsigned long denotes function used (according to constants in _EACConstants.h_). The remaining 3 bytes are inside-node arguments used if the node needs them (the left-most byte is argument 1, followed by arguments 2 and 3).
