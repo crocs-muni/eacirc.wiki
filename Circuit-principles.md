@@ -32,7 +32,7 @@ Connectors in text outputs are absolute for easier input/output. See output file
 
 ## Function layers
 
-The rightmost byte of unsigned long denotes function used (according to constants in _EACConstants.h_). The leftmost byte is a number used as the first argument of the node, if such is required (if not required, its value is ignored).
+The rightmost byte of unsigned long denotes function used (according to constants in _EACConstants.h_). The remaining 3 bytes are inside-node arguments used if the node needs them (the left-most byte is argument 1, followed by arguments 2 and 3).
 
 ### Functions in the circuits
 
