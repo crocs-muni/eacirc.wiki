@@ -1,5 +1,7 @@
 EACirc can be comfortably build in 3 independent ways: using MS Visual Studio, using QT Creator or using GNU Make. If using other methods, please make sure to add _EACirc/_ _EACirc/galib/_ and _EACirc/tinyXML/_ to includepath.
 
+_Note: EACirc cannot be build as 64-bit application_
+
 The project consists of several parts, most notably the **EACirc** framwork and static **Checher**. These part can be built independently. For more info on supporting tools, see section [Supporting tools, scripts, related works](Home#supporting-tools-scripts-related-works).
 
 EACirc is self-version aware: to ease experiment replication, hash of the current git commit is build in the binary. The commit information is saved in file _Version.h_ and updated in pre-build step. This pre-build script is saved in batch version ( _pre-build.bat_), Linux version described below. To run correctly, pre-build script must have access to command line git in source code directory.
@@ -26,10 +28,12 @@ For running comfortably from within the Qt Creator, separate run folder can be u
 * custom clean step: post-clean.bat (command) in %{sourceDir} (working dir)
 
 ### Linux:  
-* set project build directory to ./build (both debug and release, ignore warning)
-* in project run settings edit the working directory to %{buildDir}/../run  
-* custom buils steps TBD (abbording to batch files)  
-* custom clean step: rm (command) -f *.txt *.dot *.bin *.c *.log *.xml *.2 *.cat (arguments) in %{buildDir}/../run (working dir)
+* set project build directory to ./build/debug (and ./build/release for release version, ignore warning)
+* in project run settings edit the working directory to %{buildDir}/../../run  
+* custom buils steps:  
+  * before qmake: bash (command) pre-build.sh (arguments) in %{sourceDir} (working dir)
+  * after make: cp (command) EACirc ../../EACirc/config.xml ../../run/ (arguments) in %{buildDir}/../../run (working dir)  
+* custom clean step: rm (command) -f *.txt *.dot *.bin *.c *.log *.xml *.2 *.cat (arguments) in %{buildDir}/../../run (working dir)
     
 ## GNU Make
 
