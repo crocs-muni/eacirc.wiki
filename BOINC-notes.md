@@ -14,4 +14,6 @@ Also present C:\boincdata\\!RNG\Random\0.bin ... 99.bin (files) - but should not
 -log2file -c FILE_0
 
 ### Files to retrieve
-config.xml, eacirc.log, scores.log, population_initial.xml, population.xml, state_initial.xml, state.xml, [avgfit_graph.txt], [bestfit_graph.txt], fitness_progress.txt, EAC_circuit.xml, EAC_circuit.dot, EAC_circuit.c, EAC_circuit.txt
+config.xml, eacirc.log, scores.log, population_initial.xml, population.xml, state_initial.xml, state.xml, avgfit_graph.txt, bestfit_graph.txt, fitness_progress.txt, EAC_circuit.xml, EAC_circuit.dot, [EAC_circuit.c], EAC_circuit.txt
+
+_note: Do not forget brackets around EAC_circuit.c!_
