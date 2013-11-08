@@ -1,5 +1,7 @@
 A handful of notes for running EACirc in the lab (LaBAK@BOINC).
 
+http://centaur.fi.muni.cz:8000/boinc/labak_management/
+
 ### Pregenerated random files
 QRNG_PATH: C:\RNG\  
 QRNG_MAX_INDEXR: 192
