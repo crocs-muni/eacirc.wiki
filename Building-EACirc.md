@@ -45,15 +45,13 @@ EACirc makefile can be used on UNIX platforms only (due to shell commands and pa
 EACirc requires G++-4.7 or higher. Before running 'make -f EACirc.makefile <target>' check the settings at the top of the 'EACirc.makefile'.  
 There are several targets for make:
 
-* **all**          (builds libraries, EACirc, static checker)
+* **all**          (builds libraries and EACirc)
 * **libs**         (builds both GAlib and tinyXML libraries)
 * **main**         (builds and links the main EACirc framework - libraries need to be built before!)
-* **checker**      (builds static checker)
 * **cleanall**     (cleans the previous build - run results, libraries, EACirc framework and static checker)
 * **cleanresults** (cleans the results from the previous run)
 * **cleanlibs**    (cleans both GAlib and tinyXML libraries)
 * **cleanmain**    (cleans the previous build, main EACirc framework application only)
-* **cleanchecker** (cleans the previous build, static checker only)
 
 ## Notes on static linking and XP deployment
 
