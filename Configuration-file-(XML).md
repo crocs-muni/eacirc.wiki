@@ -7,10 +7,10 @@ Project-specific settings are added separate subtrees linked to the root element
 * **MAIN**
   * **PROJECT** 
     determines which project will be used to generate test vectors  
-    _note: Particular project constatns can be found in project documentation._
+    *Note: Particular project constatns can be found in project documentation.*
   * **EVALUATOR**  
     determines the algorithm to use when evaluating circuits  
-    _note: Evaluator constants and description can be found in [evaluator description](Evaluators)_
+    *Note: Evaluator constants and description can be found in [evaluator description](Evaluators).*
   * **EVALUATOR_PRECISION**  
     value used by evaluator (typically a precision value, e.g. number of categories)
   * **RECOMMENCE_COMPUTATION**  
@@ -49,7 +49,8 @@ Project-specific settings are added separate subtrees linked to the root element
     1: tries to invoke external commands mapping network share with random data (used on Metacentrum machines)  
     0: do not try to map network share
   * **QRNG_PATH**  
-    path to files with random data, relative from the executed binary or absolute ( _note: path must end with a directory separator_ )  
+    path to files with random data, relative from the executed binary or absolute  
+    *Note: path must end with a directory separator.*  
     only first 10 MB of each file are used (or less if file is smaller)  
     file names follow pattern _Random<num>.bin_ where 0 <= _<num>_ <= maxIndex and <num> has left zeroes up to width of maxIndex  
     more than one path can be entered, separated by semicolon (in this case, they are considered as alternatives)
@@ -81,14 +82,14 @@ Project-specific settings are added separate subtrees linked to the root element
     total number of layers in a circuit (excluding input and output layers)
   * **SIZE_LAYER**  
     number of functions allowed in one circuit layer  
-    _note: current maximum is 32, due to representing objects by unsigned longs (32 bits)_
+    *Note: Current maximum is 32, due to representing objects by unsigned longs (32 bits).*
   * **SIZE_INPUT_LAYER**  
     number of inputs in the selector layer (these serve as inputs to the first function layer)
   * **SIZE_OUTPUT_LAYER**  
     number of outputs in the final layer, must not be greater than common layer size
   * **NUM_CONNECTORS**  
     determines maximal number of connectors to a node  
-    _note: current maximum is 32, due to representing connectors as bits in unsigned longs_
+    *Note: Current maximum is 32, due to representing connectors as bits in unsigned longs.*
   * **USE_MEMORY**  
     1: use part of the output as input (simulating memory)  
     0: do not use output as memory
@@ -102,7 +103,7 @@ Project-specific settings are added separate subtrees linked to the root element
     length of the test vectors in bytes  
   * **OUTPUT_LENGTH**  
     length of the expected outputs in bytes  
-    _note: This may be different than circuit output size._  
+    *Note: This may be different than circuit output size.*  
   * **SET_SIZE**  
     number of test vectors in a test set  
   * **SET_CHANGE_FREQ**  
@@ -110,10 +111,10 @@ Project-specific settings are added separate subtrees linked to the root element
   * **SET_CHANGE_PROGRESSIVE**  
     1: change test vectors progressively, more often in the beginning and less often in the end  
     0: change test vectors periodically as set by TEST_VECTOR_CHANGE_FREQ  
-    _note: Progressive test vector changing does not support state saving._
+    *Note: Progressive test vector changing does not support state saving.*
   * **EVALUATE_BEFORE_TEST_VECTOR_CHANGE**  
     1: fitness data is written to file just before test vector change  
     0: fitness data is written to file after changing test vectors
   * **EVALUATE_EVERY_STEP**  
     evaluate population after every evolution step  
-    _note: By default, population is evaluated only when test vectors are regenerated._
+    *Note: By default, population is evaluated only when test vectors are regenerated.*
