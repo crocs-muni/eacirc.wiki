@@ -9,7 +9,7 @@ Configuration settings for eStream project in EACirc:
     0: ciphers are initialized with IV and key just once, at the beginning of computation  
     1: ciphers are reinitialized with new IV and key for every test set  
     2: ciphers are reinitialized with new IV and key for every test vector  
-    *note: state saving and loading not supported when CIPHER_INIT_FREQ = 0 due to inability to extract internal cipher state*
+    *Note: State saving and loading not supported when CIPHER_INIT_FREQ = 0 due to inability to extract internal cipher state.*
   * **ALGORITHM_1**  
     algorithm to use (see [table of ciphers](eStream-ciphers))  
     99: random input
@@ -43,4 +43,4 @@ Configuration settings for eStream project in EACirc:
   * **STREAM_SIZE**  
     0: generate unlimited stream (is sent to cout instead of file)  
     n: minimal size of generated stream (in bytes, saved to file)  
-    _Note: This directive is considered only if GENERATE_STREAM=1._
+    *Note: This directive is considered only if GENERATE_STREAM=1.*
