@@ -18,7 +18,7 @@ Configuration settings for eStream project in EACirc:
     99: random input
   * **BALANCED_TEST_VECTORS**  
     1: test vectors are balanced (50% algorithm_1, 50% algorithm_2)  
-    0: test vectors may not be balanced (determined randomly)  
+    0: test vectors may not be balanced (ratio of test vector sources determined randomly, changes every test set)  
   * **LIMIT_NUM_OF_ROUNDS**  
     1: algorithms will run only a limited number of rounds  
     0: algorithms will run unrestrained, i.e. as originally designed
