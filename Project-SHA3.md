@@ -2,7 +2,7 @@ This project analyses security of candidate SHA-3 hash functions. Several usage 
 
 ## Project configuration
 * project constant: **200**
-* project-specific configuration: [**SHA3** subtree in configuration](Project-SHA3-(configuration\))
+* project-specific configuration: [**SHA3** subtree in configuration](Project-SHA3-\(configuration\))
 * sub-modules: [SHA-3 candidate functions](SHA3-hash-functions)
 * usage types  
   * **201** (SHA3_DISTINGUISHER)  
