@@ -50,7 +50,7 @@ Project-specific settings are added separate subtrees linked to the root element
     0: do not try to map network share
   * **QRNG_PATH**  
     path to files with random data, relative from the executed binary or absolute  
-    *Note: path must end with a directory separator.*  
+    *Note: Path must end with a directory separator.*  
     only first 10 MB of each file are used (or less if file is smaller)  
     file names follow pattern _Random<num>.bin_ where 0 <= _<num>_ <= maxIndex and <num> has left zeroes up to width of maxIndex  
     more than one path can be entered, separated by semicolon (in this case, they are considered as alternatives)
