@@ -2,7 +2,7 @@ This project analyses security of candidate eStream ciphers. Several usage modes
 
 ## Project configuration
 * project constant: **100**
-* project-specific configuration: [**EASTREAM** subtree in configuration](Project-eStream-(configuration\))
+* project-specific configuration: [**EASTREAM** subtree in configuration](Project-eStream-\(configuration\))
 * sub-modules: [eStream candidate functions](eStream-ciphers)
 * usage types  
   * **101** (ESTREAM_DISTINGUISHER)  
