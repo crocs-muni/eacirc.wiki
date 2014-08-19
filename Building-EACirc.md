@@ -25,9 +25,9 @@ For running comfortably from within the Qt Creator, separate run folder can be u
 * in project run settings edit the working directory to %{buildDir}/../run  
 * in project run settings set arguments to -log  
 * custom buils steps:  
-  * before qmake: pre-build.bat (command) in %{sourceDir} (working dir)  
-  * after make: post-build.bat (command) with "release" or "debug" as argument (according to build) in %{sourceDir} (working dir)  
-* custom clean step: post-clean.bat (command) in %{sourceDir} (working dir)
+  * before qmake: scripts/pre-build.bat (command) in %{sourceDir} (working dir)  
+  * after make: scripts/post-build.bat (command) with "release" or "debug" as argument (according to build) in %{sourceDir} (working dir)  
+* custom clean step: scripts/clean-results.bat (command) in %{sourceDir} (working dir)
 
 ### Linux (tested on Qt Creator 2.8.0):  
 * set project build directory to ./build/debug (and ./build/release for release version, ignore warning)
