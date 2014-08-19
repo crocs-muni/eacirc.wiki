@@ -1,21 +1,21 @@
 EACirc can be comfortably build in 3 independent ways: using MS Visual Studio, using QT Creator or using GNU Make. If using other methods, please make sure to add _EACirc/_ _EACirc/galib/_ and _EACirc/tinyXML/_ to includepath.
 
-_Note: EACirc cannot be build as 64-bit application_
+The project consists of several parts, the **EACirc** framwork and several supporting programs and scripts. For more info on supporting tools, see section [Supporting tools, scripts, related works](Home#supporting-tools-scripts-related-works).
 
-The project consists of several parts, most notably the **EACirc** framwork and static **Checher**. These part can be built independently. For more info on supporting tools, see section [Supporting tools, scripts, related works](Home#supporting-tools-scripts-related-works).
-
-EACirc is self-version aware: to ease experiment replication, hash of the current git commit is build in the binary. The commit information is saved in file _Version.h_ and updated in pre-build step. This pre-build script is saved in batch version ( _pre-build.bat_), Linux version described below. To run correctly, pre-build script must have access to command line git in source code directory.
+EACirc is self-version aware: to ease experiment replication, hash of the current git commit is build in the binary. The commit information is saved in file _Version.h_ and updated in pre-build step. This pre-build script is provided for both linux (bash) and Windows environment (batch). To run correctly, pre-build script must have access to command line git in source code directory.
 
 _Note: EACirc is mixing plain C and C++ source files (C files included by typical extern "C" method). Beware if you are using some other building system, since problems in linking may occur because of this._
 
 ## MS Visual Studio:
 
-Load the solution file -- Visual studio 2012 or higher required. Older versions not tested. Solution contains several projects over the same set of source files, these project can however be build independently of one another.
-3 batch files are run during build: pre-build.bat, post-build.bat and post-clean.bat. These provide convenient running and convey git commit hash to the program.
+Load the solution file -- Visual studio 2012 or higher required. Check custom build steps (batch scripts should be used).
 
 ## QT Creator:
 
-G++-4.7 or higher required (or equivalent, e.g. MinGW-4.7 or higher). Load the QTProject file provided with the code. There are multiple project files - one for each tool. 
+Minimal requirements: gcc-4.7+/MinGW-4.7+/clang-3.4+
+
+Load the QTProject file provided with the code. 
+
 _Note: The "run in terminal" option must be disabled in some configurations (especially when debugging)._
 
 For running comfortably from within the Qt Creator, separate run folder can be used and custom build and clean steps set to handle config.xml, see below for examples.
@@ -31,29 +31,34 @@ For running comfortably from within the Qt Creator, separate run folder can be u
 
 ### Linux (tested on Qt Creator 2.8.0):  
 * set project build directory to ./build/debug (and ./build/release for release version, ignore warning)
-* in project run settings edit the working directory to %{buildDir}/../../run  
-* in project run settings set arguments to -log  
+* in project run settings edit the working directory to '%{buildDir}/../../run'  
+* in project run settings set arguments to '-log'  
 * custom buils steps:  
-  * before qmake: bash (command) pre-build.sh (arguments) in %{sourceDir} (working dir)
-  * after make: cp (command) EACirc ../../EACirc/config.xml ../../run/ (arguments) in %{buildDir}/../../run (working dir)  
-* custom clean step: rm (command) -f *.txt *.dot *.bin *.c *.log *.xml *.2 *.cat (arguments) in %{buildDir}/../../run (working dir)
+  * before qmake: bash (command) scripts/pre-build.sh (arguments) in %{sourceDir} (working dir)
+  * after make: bash (command) scripts/post-build.sh (arguments) in %{sourceDir} (working dir)
+  * after that: cp (command) EACirc ../../run/ (arguments) in %{buildDir}/../../run (working dir)  
+* custom clean step: 
+  * bash (command) scripts/clean-results.sh (arguments) in %{sourceDir} (working dir)
     
 ## GNU Make
 
-EACirc makefile can be used on UNIX platforms only (due to shell commands and paths format), however libraries GAlib and tinyXML can be build on other platforms using equivalent of make (e.g. mingw32-make). Details provided in the makefiles.
+Minimal requirements: gcc-4.7+/MinGW-4.7+/clang-3.4+
 
-**Cutom buils steps are not yet implemented!**
+EACirc makefile can be used on both UNIX and Windows platforms. Variables 'CC' and 'CXX' must be properly set. Multiple targets provided, most notable listed below, see makefile for details.
 
-EACirc requires G++-4.7 or higher. Before running 'make -f EACirc.makefile <target>' check the settings at the top of the 'EACirc.makefile'.  
-There are several targets for make:
+Build process is run using 'make -f EACirc.makefile', testing iniciated by 'make -f EACirc.makefile test'.
 
 * **all**          (builds libraries and EACirc)
-* **libs**         (builds both GAlib and tinyXML libraries)
-* **main**         (builds and links the main EACirc framework - libraries need to be built before!)
-* **cleanall**     (cleans the previous build - run results, libraries, EACirc framework and static checker)
-* **cleanresults** (cleans the results from the previous run)
-* **cleanlibs**    (cleans both GAlib and tinyXML libraries)
-* **cleanmain**    (cleans the previous build, main EACirc framework application only)
+* **cleanall**     (cleans the build and RUN RESULTS)
+* **test**         (runs self tests)
+
+## Build scripts
+
+There are 3 script files used during the build/clean process. All are provided for both UNIX (bash) and Windows (batch) and are located in folder 'scripts'.
+
+* **pre-build**      (checks git availability and updates commit hash in 'Version.h')
+* **post-build**     (copies the linked binary and configuration to run directory)
+* **clean-results**  (removes result files from run folder) 
 
 ## Notes on static linking and XP deployment
 
