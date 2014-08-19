@@ -7,7 +7,7 @@
 [BOINC](BOINC-notes)  
 
 --
-[Frameworks](Framework-components)  
+[Framework](Framework-components)  
 [Back-ends](Circuit-back-emd)  
 [Main loop](Main-computation-loop)  
 [Projects](Projects)  
