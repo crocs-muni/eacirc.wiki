@@ -1,6 +1,6 @@
 Configuration for gate circuit back-end.
 
-* **CIRCUIT**
+* **GATE_CIRCUIT**
   * **NUM_LAYERS**  
     total number of layers in a circuit (excluding input and output layers)
   * **SIZE_LAYER**  
