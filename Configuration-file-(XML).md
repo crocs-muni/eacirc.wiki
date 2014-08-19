@@ -2,6 +2,8 @@ root element: EACIRC
 
 Project-specific settings are added separate subtrees linked to the root element. Their structure is described in [project documentation](Home#project-specific-docementation).
 
+Back-end specific settings are added as separate subtrees linked to the root element (GATE_CIRCUIT, POLYNOMIAL_CIRCUIT). Their structure is described in [back-end documentation](Circuit-back-end).
+
 * **NOTES**
   developer notes (descriptive only)
 * **MAIN**
