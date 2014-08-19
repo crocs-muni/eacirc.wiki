@@ -46,8 +46,6 @@ Minimal requirements: gcc-4.7+/MinGW-4.7+/clang-3.4+
 
 EACirc makefile can be used on both UNIX and Windows platforms. Variables 'CC' and 'CXX' must be properly set. Multiple targets provided, most notable listed below, see makefile for details.
 
-Build process is run using 'make -f EACirc.makefile', testing iniciated by 'make -f EACirc.makefile test'.
-
 * **all**          (builds libraries and EACirc)
 * **cleanall**     (cleans the build and RUN RESULTS)
 * **test**         (runs self tests)
