@@ -28,8 +28,8 @@ The EACirc framework consists of main application and several supporting tools a
 ## Framework development documentation
 * [**Framework components**](wiki/Framework-components)  
   Components of EACirc, globally accessible resources.
-* [**Circuit principles**](wiki/Circuit-principles)  
-  Basic principles of circuits, functions used.
+* [**Circuit back-end**](wiki/Circuit-back-end)  
+  Basic principles of circuits and their representation.
 * [**Main computation loop**](wiki/Main-computation-loop)  
   Description of main program loop, order of actions.
 * [**Projects**](wiki/Projects)  
