@@ -1,11 +1,15 @@
 root element: EACIRC
 
-Project-specific settings are added separate subtrees linked to the root element. Their structure is described in project documentation.
+Project-specific settings are added separate subtrees linked to the root element. Their structure is described in [project documentation](Home#project-specific-docementation).
 
 * **NOTES**
   developer notes (descriptive only)
 * **MAIN**
-  * **PROJECT** 
+  * **CIRCUIT_REPRESENTATION**  
+    determines which back-end will be used
+    1: using gate circuits  
+    2: using polynomially represented circuit
+  * **PROJECT**  
     determines which project will be used to generate test vectors  
     *Note: Particular project constatns can be found in project documentation.*
   * **EVALUATOR**  
@@ -22,7 +26,11 @@ Project-specific settings are added separate subtrees linked to the root element
   * **NUM_GENERATIONS**  
     number of generation to compute in evolution
   * **SAVE_STATE_FREQ**  
-    how often to save state of the computaion (immediately after saving the state, GAlib is reseeded to retain determinism and repeatability)
+    how often to save state of the computaion (immediately after saving the state, GAlib is reseeded to retain determinism and repeatability)  
+  * **CIRCUIT_SIZE_INPUT**  
+    number of circuit input bytes
+  * **CIRCUIT_SIZE_OUTPUT**  
+    number of circuit output bytes
 * **OUTPUTS**
   * **GRAPH_FILES**  
     1: create graph files  
@@ -65,39 +73,20 @@ Project-specific settings are added separate subtrees linked to the root element
   * **EVOLUTION_OFF**  
     1: evolution is off, test vector generation and evolution is done every generation (=> implies load_initial_population)  
     0: evolution on
+  * **POPULATION_SIZE**  
+    number of genomes in a population
+  * **REPLACEMENT_SIZE**  
+    number of individuals to replace each generation (use ~2/3 POPULATION_SIZE)
   * **PROB_MUTATION**  
     probability of genome mutation (number between 0.0 and 1.0)
+  * **PROB_CROSSING**  
+    probability of genome crossing (number between 0.0 and 1.0)
   * **MUTATE_FUNCTIONS**  
     1: allow changing functions when performing mutation  
     0: forbid changing functions
   * **MUTATE_CONNECTORS**  
     1: allow changing connectors when performing mutation  
     0: forbid changing connectors
-  * **PROB_CROSSING**  
-    probability of genome crossing (number between 0.0 and 1.0)
-  * **POPULATION_SIZE**  
-    number of genomes in a population
-* **CIRCUIT**
-  * **NUM_LAYERS**  
-    total number of layers in a circuit (excluding input and output layers)
-  * **SIZE_LAYER**  
-    number of functions allowed in one circuit layer  
-    *Note: Current maximum is 32, due to representing objects by unsigned longs (32 bits).*
-  * **SIZE_INPUT_LAYER**  
-    number of inputs in the selector layer (these serve as inputs to the first function layer)
-  * **SIZE_OUTPUT_LAYER**  
-    number of outputs in the final layer, must not be greater than common layer size
-  * **NUM_CONNECTORS**  
-    determines maximal number of connectors to a node  
-    *Note: Current maximum is 32, due to representing connectors as bits in unsigned longs.*
-  * **USE_MEMORY**  
-    1: use part of the output as input (simulating memory)  
-    0: do not use output as memory
-  * **MEMORY_SIZE**  
-    number of bytes to return from output to input
-  * **ALLOWED_FUNCTIONS**  
-    determines which functions are allowed in the circuits (1 = allowed, 0 = forbidden)  
-    detailed function description can be found in [circuit princuiples](Circuit-principles)
 * **TEST_VECTORS**
   * **INPUT_LENGTH**  
     length of the test vectors in bytes  
