@@ -6,10 +6,6 @@ Configuration for gate circuit back-end.
   * **SIZE_LAYER**  
     number of functions allowed in one circuit layer  
     *Note: Current maximum is 32, due to representing objects by unsigned longs (32 bits).*
-  * **SIZE_INPUT_LAYER**  
-    number of inputs in the selector layer (these serve as inputs to the first function layer)
-  * **SIZE_OUTPUT_LAYER**  
-    number of outputs in the final layer, must not be greater than common layer size
   * **NUM_CONNECTORS**  
     determines maximal number of connectors to a node  
     *Note: Current maximum is 32, due to representing connectors as bits in unsigned longs.*
