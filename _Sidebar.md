@@ -1,23 +1,23 @@
 [EACirc home](Home)  
 
 --
-[Building](Building-EACirc)  
-[Running](Running-EACirc)  
-[Recommencing](Recommencing-computation)  
-[BOINC](BOINC-notes)  
+[Building notes](Building-EACirc)  
+[Running notes](Running-EACirc)  
+[Recommencing cpomputation](Recommencing-computation)  
+[LaBAK@BOINC notes](BOINC-notes)  
 
 --
-[Framework](Framework-components)  
-[Back-ends](Circuit-back-emd)  
-[Main loop](Main-computation-loop)  
+[Framework components](Framework-components)  
+[Circuit back-ends](Circuit-back-emd)  
+[Main computation loop](Main-computation-loop)  
 [Projects](Projects)  
 [Evaluators](Evaluators)  
-[CUDA](CUDA-support)  
+[CUDA support](CUDA-support)  
 [Testing](Testing-EACirc)  
-[Libraries](Third-party-libraries)  
-[I/O-Files](Program-files-structure)  
+[Third party libraries](Third-party-libraries)  
+[I/O-Files structure](Program-files-structure)  
 
 --
-[eStream](Project-eStream)  
-[SHA-3](Project-SHA3)  
-[Files](Project-Files)  
+[Project eStream](Project-eStream)  
+[Project SHA-3](Project-SHA3)  
+[Project Files](Project-Files)  
