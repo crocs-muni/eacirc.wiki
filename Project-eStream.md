@@ -17,6 +17,7 @@ This project analyses security of candidate eStream ciphers. Several usage modes
   * **126** (ESTREAM_EVALUATOR_AVALANCHE)  
     Evaluator for analysing avalanche effect.  
     _Note: This part of eStream project is not working at the moment!_
+* block ciphers can be tested using eStream project. CIPHER_INIT_FREQ should be set on 0 and PLAINTEXT_TYPE on 3 with bias around 95%. For more information look on [project-specific configuration](Project-eStream-\(configuration\))
 
 ## Developer documentation
 
