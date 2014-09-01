@@ -1,12 +1,11 @@
 [[[img/logo-small.png|alt=EACirc home]]](Home)  
-
 --
 [Building notes](Building-EACirc)  
 [Running notes](Running-EACirc)  
 [Recommencing cpomputation](Recommencing-computation)  
 [LaBAK@BOINC notes](BOINC-notes)  
 
---
+--  
 [Framework components](Framework-components)  
 [Circuit back-ends](Circuit-back-emd)  
 [Main computation loop](Main-computation-loop)  
