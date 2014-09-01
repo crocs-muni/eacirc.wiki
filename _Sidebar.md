@@ -1,4 +1,4 @@
-[EACirc home](Home)  
+[[[img/logo-small.png|alt=EACirc home]]](Home)  
 
 --
 [Building notes](Building-EACirc)  

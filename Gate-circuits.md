@@ -11,7 +11,7 @@ Each layer is internally as long as the longest one (information accessible from
 
 _Note: Memory is considered only if enabled (via useMemory)._
 
-![circuit dimensions](https://raw.github.com/wiki/petrs/EACirc/circuit-dimensions.png)
+[[img/circuit-dimensions.png|alt=circuit dimensions)
 
 ## Connector layers
 
