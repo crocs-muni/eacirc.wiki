@@ -11,7 +11,7 @@ Each layer is internally as long as the longest one (information accessible from
 
 _Note: Memory is considered only if enabled (via useMemory)._
 
-[[img/circuit-dimensions.png|alt=circuit dimensions)
+[[img/circuit-dimensions.png|alt=circuit dimensions]]
 
 ## Connector layers
 
