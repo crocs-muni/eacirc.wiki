@@ -66,7 +66,7 @@ The framework is developed at the [Laboratory of Security and Applied Cryptograp
 
 * **Milan Čermák**  
   2012-now (CUDA support)
-* **Karel Kubíček**
+* **Karel Kubíček**  
   2014-now (TEA, CAESAR)
 * **Zdenek Říha**  
   2013-now (bytecode emulator)
