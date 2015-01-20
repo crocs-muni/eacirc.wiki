@@ -1,8 +1,11 @@
 Will be added later...
 
 -Building Oneclick
+
 -Running Oneclick
+
 --Config setup
+
 --Script use
 --running modes
 ---config generation
