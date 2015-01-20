@@ -7,9 +7,15 @@ Will be added later...
 --Config setup
 
 --Script use
+
 --running modes
+
 ---config generation
+
 ---result processing
+
 -Output files and logs
+
 -Adding new EACirc project
+
 -Third party libraries
