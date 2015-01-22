@@ -1,10 +1,10 @@
 When you have Oneclick built to your liking you can proceed to creating work using it.
 
-Oneclick run composes of four steps.
-  1. Generation of configuration files for EACirc
-  2. Creation of workunits on BOINC server
-  3. Downloading results from BOINC
-  4. Result processing
+Oneclick run composes of four steps.  
+  * 1. Generation of configuration files for EACirc  
+  * 2. Creation of workunits on BOINC server  
+  * 3. Downloading results from BOINC  
+  * 4. Result processing  
 
 To start it you will need configuration file or directory with results to be processed.
 
