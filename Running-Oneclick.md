@@ -49,5 +49,12 @@ Oneclick will generate configs based on the config you provide. In **EACIRC** ta
 
 The rest of the config will propagate into resulting configs. Specify your preferences before using Oneclick.  
 
-##Script usage  
+##Script usage
+### Upload script (workunit creation)  
+Default name of generated script is upload_script.pl. For creation of workunits with default values (such as delay bound or clone limit) run the script, you will be prompted for your BOINC username and password and then workunits will be created. If you want to run script on Windows you will need some Perl distribution. You can get it [here](https://www.perl.org/get.html).
+
+In case that names of workunits are already running on BOINC, you can either run Oneclick again with unique <WU_IDENTIFIER> tag in config set (new scripts and configs with prefixes will be created) or you can modify script itself. In second case modify "create_wu" calls of colliding workunits by changing first argument to unused name. Then you have to modify also the download_script.pl, otherwise 
+
+
+
 Scripts (upload_script.pl and download_script.pl) will be generated together with config files. They are written in Perl. For default use, just run upload script, you will be prompted for your BOINC username and password and then generated configs will be uploaded to BOINC. Wait for completion (waiting time depends on number of jobs you created) and then download results using download script. You will be again prompted for username and password. Directory results will be created and for every single batch will be created another directory with batch results in it. Process with Oneclick again and you get file with results. to be continued...
