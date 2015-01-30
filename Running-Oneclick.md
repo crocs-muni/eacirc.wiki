@@ -49,10 +49,16 @@ Oneclick will generate configs based on the config you provide. In **EACIRC** ta
 
 The rest of the config will propagate into resulting configs. Specify your preferences before using Oneclick.  
 
-##Script usage
-### Upload script (workunit creation)  
-Default name of generated script is upload_script.pl. For creation of workunits with default values (such as delay bound or clone limit) run the script, you will be prompted for your BOINC username and password and then workunits will be created. If you want to run script on Windows you will need some Perl distribution. You can get it [here](https://www.perl.org/get.html).
+#Script usage
+## Upload script (workunit creation)  
+Default name of generated script is upload_script.pl. For creation of workunits with default values (such as delay bound or clone limit) run the script, you will be prompted for your BOINC username and password and then workunits will be created. If you want to run script on Windows you will need some Perl distribution. You can get it [here](https://www.perl.org/get.html).  
+###Changing default values
+You can change default values on BOINC by modifying upload script (sample). Locate value you need to set differently in "create_wu" subroutine, uncomment it and change the value to the one you desire.  
+_Example: You want generated wus to have delay bound at 100000 and default value is 288000.  
+Locate line #$mech->field('delay_bound' , '288000'); in script and transform it into  
+$mech->field('delay_bound' , '100000');_
 
+###Possible errors
 In case that names of workunits are already running on BOINC, you can either run Oneclick again with unique <WU_IDENTIFIER> tag in config set (new scripts and configs with prefixes will be created) or you can modify script itself. In second case modify "create_wu" calls of colliding workunits by changing first argument to unused name. Then you have to modify also the download_script.pl, otherwise 
 
 
