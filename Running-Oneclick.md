@@ -59,7 +59,10 @@ Locate line #$mech->field('delay_bound' , '288000'); in script and transform it 
 $mech->field('delay_bound' , '100000');_
 
 ###Possible errors
-In case that names of workunits are already running on BOINC, you can either run Oneclick again with unique <WU_IDENTIFIER> tag in config set (new scripts and configs with prefixes will be created) or you can modify script itself. In second case modify "create_wu" calls of colliding workunits by changing first argument to unused name. Then you have to modify also the download_script.pl, otherwise 
+* **Invalid name/password combination**  
+  Check username/password.  
+* **WU name already in use. Try manual renaming or deleting old WU.**  
+  You can solve this by deleting old workunit on BOINC, renaming conflicting workunit in upload script - find conflicting "create_wu" function call and modify first argument (you will need to change function call in download script also) or run Oneclick again, set with unique WU_IDENTIFIER tag.
 
 
 
