@@ -1,4 +1,3 @@
-##Config setup (XML)
 Root element = **ONECLICK**. Must contains tags **OC_OPTIONS** and **EACIRC**.  
 Oneclick uses EACirc constants for algorithms and projects. Project and algorithm constants can be found in project documentation ([EACirc wiki](https://github.com/crocs-muni/EACirc/wiki)), described options of **EACIRC** tag are [here](https://github.com/crocs-muni/EACirc/wiki/Configuration-file-(XML)).  
 
