@@ -1,7 +1,7 @@
 Root element = **ONECLICK**. Must contains tags **OC_OPTIONS** and **EACIRC**.  
 Oneclick uses EACirc constants for algorithms and projects. Project and algorithm constants can be found in project documentation ([EACirc wiki](https://github.com/crocs-muni/EACirc/wiki)), described options of **EACIRC** tag are [here](https://github.com/crocs-muni/EACirc/wiki/Configuration-file-(XML)).  
 
-You can find sample configuration file for Oneclick in it's directory (Oneclick/config_0_1.xml). Tag **OC_OPTIONS** has these tags:  
+You can find sample configuration file for Oneclick in *Oneclick/sample_configs* directory. Tag **OC_OPTIONS** has these tags:  
 * **ALGORITHMS**  
   Sets for which algorithms configuration files will be created. For each algorithm will be created configs with rounds specified in next tag. This tag can be left empty and doesn't have to exist.  
 _Note: In this tag you can use dash to denote range. 10-12 will be interpreted as 10 11 12. You can combine dash with single digits: 1-3 5-8 10 15 is valid, will be interpreted as 1 2 3 5 6 7 8 10 15_.  
