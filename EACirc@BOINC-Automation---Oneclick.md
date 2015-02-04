@@ -9,7 +9,7 @@ Will be added later...
 
 --Config setup [here](Config-Setup)
 
---Script use
+--Script use [here](Script-usage-and-description)
 
 --running modes
 
