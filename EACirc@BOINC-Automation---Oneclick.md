@@ -7,7 +7,7 @@ Will be added later...
 
 -Running Oneclick
 
---Config setup
+--Config setup [here](Config-Setup)
 
 --Script use
 
