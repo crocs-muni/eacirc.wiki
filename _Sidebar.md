@@ -4,6 +4,7 @@
 [Running notes](Running-EACirc)  
 [Recommencing cpomputation](Recommencing-computation)  
 [LaBAK@BOINC notes](BOINC-notes)  
+[EACirc@BOINC Automation](EACirc@BOINC-Automation---Oneclick)
 
 --  
 [Framework components](Framework-components)  
