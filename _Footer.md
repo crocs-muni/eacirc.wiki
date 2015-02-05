@@ -1,1 +1,1 @@
-[EACirc home](Home)
+[Oneclick home](EACirc@BOINC-Automation)
