@@ -10,7 +10,7 @@ _Note: In this tag you can use dash to denote range. 10-12 will be interpreted a
 _Note: Range can be used same as in ALGORITHMS_.  
 * **SPECIFIC_ROUNDS**  
    * **ROUNDS algorithm=""**  
-       Use this tag if you want to create configs for specific algorithm with other counts of rounds than in **ROUNDS**. For each desired algorithm create new **ROUNDS algorithm=""** tag. You can use dashes here as well. If you have no need for these tags, they don't have to exist. However if you use tag **ROUNDS** you have to also define attribute algortihm, otherwise program will end. If you define algorithm in this tag as well as in **ALGORITHMS**, program will act as if the algorithm was defined only here.  
+       Use this tag if you want to create configs for specific algorithm with other number of rounds than in **ROUNDS**. For each desired algorithm create new **ROUNDS algorithm=""** tag. You can use dashes here as well. If you have no need for these tags, they don't have to exist. However if you use tag **ROUNDS** you have to also define attribute algortihm, otherwise program will end. If you define algorithm in this tag as well as in **ALGORITHMS**, program will act as if the algorithm was defined only here.  
 * **NUM_GENERATION**  
   You can recreate configs for different number of generations. You can specify just single number here. You can also use dashes, but is recommended not to (1000-10000 will create vast amount of configs). Tag can be empty or nonexistent, but then, no configs will be created.  
 * **WU_IDENTIFIER**  
