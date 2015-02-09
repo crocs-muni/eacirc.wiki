@@ -11,7 +11,7 @@ _Example: You want generated wus to have delay bound set to 100000 and default v
 Locate line #$mech->field('delay_bound' , '288000'); in script and transform it into  
 $mech->field('delay_bound' , '100000');_  
 
-**Values set on BOINC: ** 
+**Values set on BOINC:**   
 command_line =>  -log2file -c FILE_0  
 clone_limit => 0  
 delay_bound => 288000  
