@@ -1,24 +1,23 @@
+_This is a very useful tool. Very useful tool indeed._  
+[cutishly (is that a word?) typing](http://i.imgur.com/H9WIR.gif)  
 
-***
-Will be added later...  
-[*furiously typing*](http://i.imgur.com/lAri5Ny.gif)
-
--Building Oneclick [here](Building-Oneclick)
-
--Running Oneclick [here](Running-Oneclick)
-
---Config setup [here](Config-Setup)
-
---Script use [here](Script-usage-and-description)
-
---running modes
-
----config generation
-
----result processing
-
--Output files and logs [here](Output-files-and-logs)
-
--Adding new EACirc project
-
--Third party libraries
+* **[Building Oneclick](Building-Oneclick)**  
+Notes for building project under Windows and Linux.
+* **[Running Oneclick](Running-Oneclick)**  
+Notes for running application from configuration files generation to result processing.  
+  * **[Configuration files and scripts generation]( Configuration-files-and-scripts-generation)**  
+How to generate configuration files and where to find them.  
+     * **[Configuration file options](Configuration-file-options)**  
+Setting up config for workunit generation.
+  * **[Creating workunits on BOINC]( Creating-workunits-on-BOINC)**  
+Using and modifying upload script, possible errors  reviewed.
+  * **[Downloading results from BOINC]( Downloading-results-from-BOINC)**  
+Using and modifying download script, possible errors  reviewed.
+  * **[Results processing]( Results-processing)**  
+How to process results and interpret them.
+* **[Output files and logs](Output-files-and-logs)**  
+Described output files and their location and how to change default directories.
+* **[Adding new EACirc project]( Adding-new-EACirc-project)**  
+How to implement new project for config generation and result processing. Currently implemented: SHA3, eStream. 
+* **[Third party libraries](Third party libraries)**  
+Third party libraries used in project.
