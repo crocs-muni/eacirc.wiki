@@ -26,3 +26,8 @@ Page for work creation:
 http://centaur.fi.muni.cz:8000/boinc/labak_management/work/create  
 Project ID: 11 _Note: 11 is default constant for EACirc project._  
 
+###Possible errors
+* **Invalid name/password combination**  
+  Check username/password.  
+* **WU name already in use. Try manual renaming or deleting old WU.**  
+  You can solve this by deleting old workunit on BOINC, renaming conflicting workunit in upload script - find conflicting "create_wu" function call and modify first argument (you will need to change function call in download script also) or run Oneclick again and set unique WU_IDENTIFIER tag (this will add prefix to all generated workunits name).  
