@@ -1,4 +1,4 @@
-_This is a very useful tool. Very useful tool indeed._  
+_This is a very useful tool. Yes, yes, very useful tool indeed._  
 [cutishly (is that a word?) typing](http://i.imgur.com/H9WIR.gif)  
 
 * **[Building Oneclick](Building-Oneclick)**  
@@ -20,4 +20,4 @@ Described output files and their location and how to change default directories.
 * **[Adding new EACirc project](Adding-new-EACirc-project)**  
 How to implement new project for config generation and result processing. Currently implemented: SHA3, eStream. 
 * **[Additional libraries and dependencies](Additional-libraries-and-dependencies)**  
-Third party libraries used in project, dependency on EACirc project
+Third party libraries used in project, dependency on EACirc project.
