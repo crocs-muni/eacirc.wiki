@@ -12,7 +12,7 @@ Setting up config for workunit generation.
   * **[Creating workunits on BOINC]( Creating-workunits-on-BOINC)**  
 Using and modifying upload script, possible errors  reviewed.
   * **[Downloading results from BOINC]( Downloading-results-from-BOINC)**  
-Using and modifying download script, possible errors  reviewed.
+Description of download script, PHP script and assimilator.
   * **[Results processing]( Results-processing)**  
 How to process results and interpret them.
 * **[Output files and logs](Output-files-and-logs)**  
