@@ -42,7 +42,7 @@ First **count** files of result files of workunit will be downloaded. Download s
 **_IMPORTANT: If there are big amount of workunits in batch (1000+) and you set "count" argument too high, download will fail. Result directory with 1000 workunits can have up to 3GB and PHP script will fail in creating archive so big._**  
 
 ##Assimilator
-BOINC server keeps results of single workunit in multiple directories. In order to change this behaviour, assimilator had to be set for EACirc project. In BOINC, there is source code of sample assimilator that puts results of one workunit into single directory. Minor change was made in this assimilator, so that all results from one batch are stored in single directory. Additionaly, parent folder for results can be changed by changing config file for assimilator.   
+BOINC server keeps results of single workunit in multiple directories. In order to change this behaviour, assimilator had to be set for EACirc project. In BOINC, there is source code of sample assimilator that puts results of one workunit into single directory. Minor change was made in this assimilator, so that all results from one batch are stored in single directory. Additionaly, parent folder for results can be changed by changing config file for assimilator. Directory with batch results has same name as batch.   
 
 **Locations on BOINC server**
 * **Result directory**  
