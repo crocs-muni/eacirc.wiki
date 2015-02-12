@@ -36,7 +36,7 @@ PHP script can be accessed on adress http://centaur.fi.muni.cz:8000/boinc/labak/
 *  **dir**   
 Specifies directory on server. Typically, the name of directory is same as name of workunit batch.
 *  **count**  
-First **count** files of result files of workunit will be downloaded. Download script sets this value to 2 (only config and log files are needed) by default.  
+First **count** files of result files of workunit will be downloaded. If you don't set this argument, it will be set to 2 by default. Therefore is ommited in generated download script (only configs and logs are needed for result processing).
 
 **Example: http://centaur.fi.muni.cz:8000/boinc/labak/dirZip.php?dir=BATCH_NAME&count=2**  
 
