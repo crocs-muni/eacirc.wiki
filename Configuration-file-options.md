@@ -13,6 +13,7 @@ _Note: Range can be used same as in ALGORITHMS_.
        Use this tag if you want to create configs for specific algorithm with other number of rounds than in **ROUNDS**. For each desired algorithm create new **ROUNDS algorithm=""** tag. Only one number can be used in attribute, in tag you can specify multiple rounds as in **ROUNDS** tag. If you have no need for these tags, they don't have to exist. However if you use tag **ROUNDS** you have to also define attribute algorithm, otherwise program will end with error. If you define algorithm in this tag as well as in **ALGORITHMS**, program will act as if the algorithm was defined only here.  
 * **NUM_GENERATION**  
   You can recreate configs for different number of generations. You can specify just single number here or you can use dashes, but is recommended not to (1000-10000 will create vast amount of configs). Tag can be empty or nonexistent, but then, no configs will be created.  
+_Note: Specify number of generations in this tag even if you use only single number of generations. Number of generations specified in EACirc part of the config will be always overwritten and not taken into account._
 * **WU_IDENTIFIER**  
   You can specify workunit name prefix here. Can be left empty or nonexistent.  
 _Note: Keep in mind that workunit name cannot exceed 63 characters._  
