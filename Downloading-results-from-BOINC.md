@@ -23,10 +23,10 @@ results
 ###Possible errors
 * **Invalid name/password combination**  
 Check username/password.
-* **Directory _dir_ is not on BOINC server. Try again later or check directory name.**  
-Directory given in argument doesn't exist on server. Either directory name is invalid (no batch is named like that) or no results for batch are available.  
-* **Error when extracting file: Error description**  
-Library error, refer to documentation of Perl's Archive::Extract module.
+* **Error on server occurred when downloading directory _dir_**  
+PHP script on server ended with error. For more information about error try to download directory via your Internet browser. You will get this error mostly when you try to download directory that doesn't exist.  
+* **Error when extracting file: _error description_**  
+Library error, refer to documentation of Perl's Archive::Extract module. This is common error when script on server timeouts (too many files to zip), Perl script then downloads empty page and tries to unzip it.
 
 ##PHP script
 This script is used by _download_script.pl_ for downloading files from server. It's purpose is to avoid downloading large number of small files one at a time. Script will zip given directory on server and return page with created zip (so it can be downloaded). 
@@ -40,7 +40,7 @@ First **count** files of result files of workunit will be downloaded. If you don
 
 **Example: http://centaur.fi.muni.cz:8000/boinc/labak/dirZip.php?dir=BATCH_NAME&count=2**  
 
-**_IMPORTANT: If there are big amount of workunits in batch (1000+) and you set "count" argument too high, download will fail. Result directory with 1000 workunits can have up to 3GB and PHP script will fail in creating archive so big._**  
+**_IMPORTANT: If there are big amount of workunits in batch (1000+) and you set "count" argument too high, download may fail. Result directory with 1000 workunits can have up to 3GB and PHP script will fail in creating archive so big._**  
 
 ##Assimilator
 BOINC server keeps results of single workunit in multiple directories. In order to change this behaviour, assimilator had to be set for EACirc project. In BOINC, there is source code of sample assimilator that puts results of one workunit into single directory. Minor change was made in this assimilator, so that all results from one batch are stored in single directory. Additionaly, parent folder for results can be changed by changing config file for assimilator. Directory with batch results has same name as batch.   
