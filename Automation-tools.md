@@ -1,9 +1,7 @@
-## OneClick runner
+There is a supporting project called OneClick runner that handles generation and management of multiple workunits. The full user documentation is to be found below.
 
 _This is a very useful tool. Yes, yes, very useful tool indeed._  
 [cutishly (is that a word?) typing](http://i.imgur.com/H9WIR.gif)  
-
-There is a supporting project that handles generation and management of multiple workunits. 
 
 * **[Building Oneclick](Building-Oneclick)**  
 Notes for building project under Windows and Linux.
@@ -25,7 +23,3 @@ Described output files and their location and how to change default directories.
 How to implement new project for config generation and result processing. Currently implemented: SHA3, eStream. 
 * **[Additional libraries and dependencies](Additional-libraries-and-dependencies)**  
 Third party libraries used in project, dependency on EACirc project.
-
-## BOINC jobs at CRoCS laboratory
-
-[boinc notes](BOINC-notes)
