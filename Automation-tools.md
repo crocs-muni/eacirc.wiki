@@ -28,4 +28,4 @@ Third party libraries used in project, dependency on EACirc project.
 
 ## BOINC jobs at CRoCS laboratory
 
-[boinc notes](wiki/BOINC-notes)
+[boinc notes](BOINC-notes)
