@@ -3,8 +3,6 @@
 [Building notes](Building-EACirc)  
 [Running notes](Running-EACirc)  
 [Recommencing cpomputation](Recommencing-computation)  
-[LaBAK@BOINC notes](BOINC-notes)  
-[EACirc@BOINC Automation](EACirc@BOINC-Automation)
 
 --  
 [Framework components](Framework-components)  
@@ -21,3 +19,7 @@
 [Project eStream](Project-eStream)  
 [Project SHA-3](Project-SHA3)  
 [Project Files](Project-Files)  
+
+--
+[Automation tools](Automation-tools)
+[Related work](http://crcs.cz/wiki/doku.php?id=public:research:main#crypto_primitives_eacirc)
