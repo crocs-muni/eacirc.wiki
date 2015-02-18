@@ -21,5 +21,5 @@
 [Project Files](Project-Files)  
 
 --
-[Automation tools](Automation-tools)
+[Automation tools](Automation-tools)  
 [Related work](http://crcs.cz/wiki/doku.php?id=public:research:main#crypto_primitives_eacirc)
