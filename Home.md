@@ -24,8 +24,6 @@ The EACirc framework consists of main application and several supporting tools a
   Basic run requirements, command line arguments.
 * [**Recommencing computation**](wiki/Recommencing-computation)  
   It is possible to continue the computation wron the save state without the loss of determinism and reproducibility.
-* [**LaBAK@BOINC**](wiki/BOINC-notes)  
-  Notes for running the project on LaBAK's BOINC server.
 
 ## Framework development documentation
 * [**Framework components**](wiki/Framework-components)  
@@ -58,16 +56,20 @@ The EACirc framework consists of main application and several supporting tools a
 ## Supporting tools, scripts, related works
 * **Scripts**  
   Supporting script: downloading and processing results.
-* **Related work**  
+* [**Automation tools**](wiki/Automation-tools)  
+  Notes for running the project on LaBAK's BOINC server.
+* [**Related work**](http://crcs.cz/wiki/doku.php?id=public:research:main#crypto_primitives_eacirc)  
   Related work to be added.
 
 ## Authors
 The framework is developed at the [Laboratory of Security and Applied Cryptography](http://www.fi.muni.cz/research/laboratories/labak/), [Masaryk University](http://www.muni.cz/), Brno, Czech Republic.
 
-* **Milan Čermák**  
-  2012-now (CUDA support)
 * **Karel Kubíček**  
   2014-now (TEA, CAESAR)
+* **Jiří Novotný**  
+  2014-now (build system, CUDA core implementation)
+* **Ľubomír Obrátil**  
+  2014-now (automation tools)
 * **Zdenek Říha**  
   2013-now (bytecode emulator)
 * **Marek Sýs**  
@@ -75,11 +77,15 @@ The framework is developed at the [Laboratory of Security and Applied Cryptograp
 * **Petr Švenda**  
   2008-now (project lead, initial implementation)
 * **Martin Ukrop**  
-  2012-now (framework model, refactoring, SHA-3 candidates testing, supporting tools)
+  2012-now (framework, CAESAR, polynomial backend)
 
 Former:
+* **Milan Čermák**  
+  2012-now (initial CUDA implementation)
 * **Ondrej Dubovec**  
   2011-2012 (SHA-3 candidates testing)
+* **Dušan Klinec**  
+  2014-2014 (polynomial backend)
 * **Matěj Prišťák**  
   2011-2012 (object model and refactoring, batch mode for BOINC via XML, eStream candidates testing)
 * **Tobiáš Smolka**  
