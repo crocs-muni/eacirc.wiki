@@ -1,7 +1,6 @@
-There is a supporting project called OneClick runner that handles generation and management of multiple workunits. The full user documentation is to be found below.
+There is a supporting project called Oneclick runner that handles generation and management of multiple workunits. The full user documentation is to be found below.
 
-_This is a very useful tool. Yes, yes, very useful tool indeed._  
-[cutishly (is that a word?) typing](http://i.imgur.com/H9WIR.gif)  
+Oneclick allows user to create multiple workunits, upload them to a BOINC server and post-process results after succesfull computation, all with minimal user's assistence.
 
 * **[Building Oneclick](Building-Oneclick)**  
 Notes for building project under Windows and Linux.
