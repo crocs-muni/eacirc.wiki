@@ -12,6 +12,6 @@ For details on implementation of new post-processor see comments in source code 
 Only logs are processed. File with p-values extracted from logs is created for each batch. File is stored in directory with batch results (_pValues.txt_). Another file is created for all batches, on each line is stored ratio of uniform workunits in single batch (_processed_results.txt_).  
 _Note: This is default post-processor, will be used if not specified otherwise in command-line arguments. Is compatible with EACirc Categories Evaluator (26)._
 
-### Averages post-processor  
+### Averages post-processor (2)  
 Only logs are processed. File with averages extracted from logs is created for each batch. File is stored in directory with batch results (_averages.txt_). Another file is created for all batches, on each line is stored average of all averages in single batch (_processed_results.txt_).  
 _Note: This is post-processor for old EACirc Top Bit evaluator (25). Implemented for backwards compatibility_
