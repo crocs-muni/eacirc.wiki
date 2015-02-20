@@ -15,7 +15,7 @@ _Note: Range can be used same as in ALGORITHMS_.
   You can recreate configs for different number of generations. You can specify just single number here or you can use dashes, but is recommended not to (1000-10000 will create vast amount of configs). Tag can be empty or nonexistent, but then, no configs will be created.  
 _Note: Specify number of generations in this tag even if you use only single number of generations. Number of generations specified in EACirc part of the config will be always overwritten and not taken into account._
 * **WU_IDENTIFIER**  
-  You can specify workunit name prefix here. Can be left empty or nonexistent.  
+  You can specify workunit name suffix here. Can be left empty or nonexistent.  
 _Note: Keep in mind that workunit name cannot exceed 63 characters._  
 * **CLONES**  
   Sets how many runs of EACirc will be created in single batch. All runs in batch have one config. Use only single number here, otherwise program will terminate. Also, this tag must exist and must be set. Maximum value is limited by C++ _int_ range.
