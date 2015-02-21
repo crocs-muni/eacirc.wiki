@@ -25,19 +25,7 @@ Other teams with lower results with later date are skipped.
 * TEA is limited in range 1 -- 32 rounds (32 rounds is full TEA)
 * plaintext type is 3, because TEA is now implemented in ECB mode, so we input biased (95%) data to circuit. Random data as input means, that cipher have to insert some pattern into the data, which is not probable. We have to try input sequence of increasing counter and also random input is tried. But results without comment on plaintext uses plaintext type 3.
 * key type is 2
+* TODO: think about other possible settings
 
 ### Results
-First results with new evaluator used just 100 runs, goal was to find limits of EACirc.
-
-Rounds | Pop | Rejected  | Notes
---- | --- | --- | ---
-1 | 1 | 100 | everything OK
-2 | 1 | 100 | few (<10) bad configs
-3 | 1 | 87  | everything OK
-4 | 1 | 23  | everything OK
-4 | 20 | 40  | few (<10) bad configs
-5 | 1 | 26  | everything OK
-5 | 20 | 41  | everything OK
-6 | 1 | 15  | everything OK
-6 | 20 | 33  | few (<10) bad configs
-7 | 1 | 23  | few (<10) bad configs
+On crcs internal page.
