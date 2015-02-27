@@ -13,7 +13,7 @@ _Note: Range can be used same as in ALGORITHMS_.
        Use this tag if you want to create configs for specific algorithm with other number of rounds than in **ROUNDS**. For each desired algorithm create new **ROUNDS algorithm=""** tag. Only one number can be used in attribute, in tag you can specify multiple rounds as in **ROUNDS** tag. If you have no need for these tags, they don't have to exist. However if you use tag **ROUNDS** you have to also define attribute **algorithm**, otherwise program will end with error. If you define algorithm in this tag as well as in **ALGORITHMS**, program will act as if the algorithm was defined only here.  
 * **ADDITIONAL_SETTINGS**
   * **VALUES path=""**  
-Will be added detailed description. If you need configs with different settings use this tag.
+In case you are in need of generated configs with specific options different, you can set it in this tag. In attribute **path** set path to option in **EACIRC** tag and inside tag list values that will be inserted into the tag. You can use this option zero or more time, if two **VALUES** tags are created, then all combinations of options will be generated.
 * **NUM_GENERATION**  
 _Note: This tag is not used in current version and will be ignored._  
 * **WU_IDENTIFIER**  
