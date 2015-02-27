@@ -29,5 +29,6 @@ Oneclick will generate configs based on the config you provide. In **EACIRC** ta
 * **SPECIFIC_PROJECT**
   * **ALGORITHM_1**
   * **ROUNDS_ALG_1**  
-
+* **Tags specified in ADDITIONAL_SETTINGS**
+All tags you specify in this tag will be ovewritten with new value.  
 The rest of the config will propagate into resulting configs. Specify your preferences accordingly before using Oneclick.
