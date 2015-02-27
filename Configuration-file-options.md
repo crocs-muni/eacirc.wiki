@@ -25,11 +25,10 @@ _Note: Keep in mind that workunit name cannot exceed 63 characters._
 Oneclick will generate configs based on the config you provide. In **EACIRC** tag, modified values will be:
 * **NOTES**  
   Human-readable description of config. This value will be used in result processing as algorithm indicator.
-* **NUM_GENERATIONS**
 * **SPECIFIC_PROJECT**
   * **ALGORITHM_1**
   * **ROUNDS_ALG_1**  
-* **Tags specified in ADDITIONAL_SETTINGS**
+* **ADDITIONAL_SETTINGS**
 All tags you specify in this tag will be ovewritten with new value.  
 
 The rest of the config will propagate into resulting configs. Specify your preferences accordingly before using Oneclick.
