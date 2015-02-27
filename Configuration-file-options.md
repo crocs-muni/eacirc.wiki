@@ -11,7 +11,7 @@ _Note: Range can be used same as in ALGORITHMS_.
 * **SPECIFIC_ROUNDS**  
   * **ROUNDS algorithm=""**  
        Use this tag if you want to create configs for specific algorithm with other number of rounds than in **ROUNDS**. For each desired algorithm create new **ROUNDS algorithm=""** tag. Only one number can be used in attribute, in tag you can specify multiple rounds as in **ROUNDS** tag. If you have no need for these tags, they don't have to exist. However if you use tag **ROUNDS** you have to also define attribute algorithm, otherwise program will end with error. If you define algorithm in this tag as well as in **ALGORITHMS**, program will act as if the algorithm was defined only here.  
-* **ADDITIONAL_SETTINGS**  
+* **ADDITIONAL_SETTINGS**
   * **VALUES path=""**  
 
 * **NUM_GENERATION**  
