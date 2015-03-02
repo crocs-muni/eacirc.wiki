@@ -20,11 +20,12 @@ _Note: This is post-processor for old EACirc Top Bit evaluator (25). Implemented
 Detailed interface documentation can be found in file _PostProcessor.h_.  
 If you implement new post-processor (later just PP), add it's constant into file _OneclickConstants.h_ into section **Constants of post processors**. After that, add case for this constant to method initPProcessor (file _ResultProcessor.h_).  
 
-Here is overview of how are methods of interface called from ResultProcessor.  
+ By default, results from each workunit are stored in one directory (named after workunit's index in batch) and all directories with results from workunits from single batch are stored in batch directory. ResultProcessor processes batch directory, find all logs and configs within it and then each log is checked for errors. If any errors are found, directory won't be processed. Also, if inconsistencies are found in configs in batch (e.g. all configs are not the same), this batch directory won't be processed at all.    
+
+_Here is overview of how are methods of interface called from ResultProcessor._  
 * **bool process(std::string path)**  
 This method is called once for every log that is found inside batch directory (if there are errors in log, this method is not called). Path argument is path to the directory in which the log is located. In this method, you can iterate over files inside this directory and use/store results from them. Typically, for every WU that is in batch this method is called. Return value is bool and should indicate if results of WU are valid. If _false_ is returned, directory is logged as invalid and results from it should not be taken into global results.  
 
- By default, results from each workunit are stored in one directory (named after workunit's index in batch) and all directories with results from workunits from single batch are stored in batch directory. ResultProcessor processes batch directory, find all logs and configs within it and then each log is checked for errors. If any errors are found, directory won't be processed. Also, if inconsistencies are found in configs in batch (e.g. all configs are not the same), this batch directory won't be processed at all.    
 * **void calculateBatchResults()**  
 This method is called at the end of every batch directory. You should store results from batch you processed and clear attributes of PP. New _process_ calls will be made, but for another batch.  
 * **saveResults()**  
