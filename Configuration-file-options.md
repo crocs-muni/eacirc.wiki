@@ -17,7 +17,7 @@ In case you are in need of generated configs with specific options different, yo
 * **NUM_GENERATION**  
 _Note: This tag is not used in current version and will be ignored._  
 * **WU_IDENTIFIER**  
-  You can specify workunit name suffix here. Can be left empty or nonexistent.  
+  You can specify workunit name suffix here. Can be left empty or nonexistent. If specified, generated upload and download script will have this prefix too.    
 _Note: Keep in mind that workunit name cannot exceed 63 characters._  
 * **CLONES**  
   Sets how many runs of EACirc will be created in single batch. All runs in batch have one config. Use only single number here, otherwise program will terminate. Also, this tag must exist and must be set. Maximum value is limited by C++ _int_ range.
