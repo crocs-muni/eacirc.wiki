@@ -6,4 +6,4 @@
 
 _Notes:  
 You should change your working directory to Oneclick/exec for debugging otherwise application will look for files in wrong directories.  
-If you plan to do result processing, build application in Release mode, otherwise <regex> library is horibly slow._
+If you plan to use application for result processing, build application in Release mode, otherwise std::regex library is horibly slow (at least in Visual Studio)._
