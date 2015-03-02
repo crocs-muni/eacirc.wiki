@@ -1,4 +1,4 @@
-Assimilated results are downloaded from server using generated _download_script.pl_. Perl script uses PHP script on server for zipping entire directory given in argument (so instead of thousands small files only one large is download). Perl script then unzips downloaded archive into _results_ folder and results are ready for processing.
+Assimilated results are downloaded from server using generated _download_script.pl_. Perl script uses PHP script on server for zipping entire directory given in argument (so instead of thousands small files only one large is downloaded). Perl script then unzips downloaded archive into _results_ folder and results are ready for processing.
 
 ##Download script  
 ###Usage
@@ -24,12 +24,12 @@ results
 * **Invalid name/password combination**  
 Check username/password.
 * **Error on server occurred when downloading directory _dir_**  
-PHP script on server ended with error. For more information about error try to download directory via your Internet browser. You will get this error mostly when you try to download directory that doesn't exist.  
+PHP script on server ended with error. For more information about error try to download directory via your Internet browser. You will get this error mostly when you try to download directory that doesn't exist. Additionally, it's possible that PHP script timeouted before completion => you tried to download too many files. You can either lower number of files or download them manually from server.      
 * **Error when extracting file: _error description_**  
 Library error, refer to documentation of Perl's Archive::Extract module. This is common error when script on server timeouts (too many files to zip), Perl script then downloads empty page and tries to unzip it.
 
 ##PHP script
-This script is used by _download_script.pl_ for downloading files from server. It's purpose is to avoid downloading large number of small files one at a time. Script will zip given directory on server and return page with created zip (so it can be downloaded). 
+This script is used by _download_script.pl_ for downloading files from server. It's purpose is to avoid downloading large number of small files one at a time. Script will pack given directory on server and return page with created zip archive (so it can be downloaded). After downloading, archive is removed from server. Don't try to use direct link to access previously created archive.    
 
 
 PHP script can be accessed on adress http://centaur.fi.muni.cz:8000/boinc/labak/dirZip.php and takes two arguments:
@@ -40,7 +40,7 @@ First **count** files of result files of workunit will be downloaded. If you don
 
 **Example: http://centaur.fi.muni.cz:8000/boinc/labak/dirZip.php?dir=BATCH_NAME&count=2**  
 
-**_IMPORTANT: If there are big amount of workunits in batch (1000+) and you set "count" argument too high, download may fail. Result directory with 1000 workunits can have up to 3GB and PHP script will fail in creating archive so big._**  
+**_IMPORTANT: If there are big amount of workunits in batch (over 1000) and you set "count" argument too high, download may fail. Result directory with 1000 workunits can have up to 3GB and PHP script can fail in creating archive so big. Timeout of script is turned off, so script shouldn't end before completion, but it will take some time for big batches. Use with caution._**  
 
 ##Assimilator
 BOINC server keeps results of single workunit in multiple directories. In order to change this behaviour, assimilator had to be set for EACirc project. In BOINC, there is source code of sample assimilator that puts results of one workunit into single directory. Minor change was made in this assimilator, so that all results from one batch are stored in single directory. Additionaly, parent folder for results can be changed by changing config file for assimilator. Directory with batch results has same name as batch.   
