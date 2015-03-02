@@ -15,7 +15,7 @@ Using and modifying upload script, possible errors  reviewed.
   * **[Downloading results from BOINC]( Downloading-results-from-BOINC)**  
 Description of download script, PHP script and assimilator.
   * **[Results processing]( Results-processing)**  
-How to process results and interpret them.
+How to process results and interpret them, described post-processors.  
 * **[Output files and logs](Output-files-and-logs)**  
 Described output files and their location and how to change default directories.
 * **[Adding new EACirc project](Adding-new-EACirc-project)**  
