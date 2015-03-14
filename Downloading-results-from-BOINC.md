@@ -2,7 +2,7 @@ Assimilated results are downloaded from server using generated _download_script.
 
 ##Download script  
 ###Usage
-After execution results will be downloaded from server and stored in default directory. This script will create directory _results_ in directory where script is located. Into this directory, results will be unzipped. For each batch, there is separate directory in _results_ directory.  For running script under Windows, you need some Perl distribution. You can get it [here](https://www.perl.org/get.html)(I recommend Strawberry Perl but ActiveState works just as well).  
+After execution results will be downloaded from server and stored in default directory. This script will create directory _results_ in directory where script is located. Into this directory, results will be unzipped. For each batch, there is separate directory in _results_ directory.  For running script under Windows, you need some Perl distribution. You can get it [here](https://www.perl.org/get.html) (I recommend Strawberry Perl but ActiveState works just as well).  
 
 Before using this script, make sure all workunits have succeeded/failed on the server. Otherwise, all results won't be downloaded and you can oversee this fact (in logs is noted how many files were processed, check this number!).  
 ###Modifying script 
