@@ -21,11 +21,13 @@ The `test` target runs EACirc binary in run directory as `./eacirc -log -test`.
 ## Building example (cmake)
 
 You can build EACirc on Linux using cmake with the following sequence in the root project directory:
-> mkdir build && cd build  
-> cmake -DCMAKE_BUILD_TYPE=Debug -DBUILD_ONECLICK=OFF ..  
-> make
+> $ mkdir build && cd build  
+> $ cmake -DCMAKE_BUILD_TYPE=Debug -DBUILD_ONECLICK=OFF ..  
+> $ make
 
-You can use Cmake GUI (or CLI version called ccmake) to configure the project before the build.
+You can use Cmake GUI (or CLI version called ccmake) to configure the project before the build if you feel uncomfortable with the command line. 
+
+For development in Visual Studio, use Cmake GUI to configure the project (select your IDE version). Cmake then automatically generates appropriate project files for you.
 
 ## Supported compilers
 * gcc-4.9+
