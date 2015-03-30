@@ -18,7 +18,7 @@ The `install` target copies all executables and config files into `<build_dir>/r
 
 The `test` target runs EACirc binary in run directory as `./eacirc -log -test`.
 
-## Building example (cmake)
+## Building example
 
 You can build EACirc on Linux using cmake with the following sequence in the root project directory:
 > $ mkdir build && cd build  
