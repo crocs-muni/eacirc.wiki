@@ -8,7 +8,7 @@ _Note: EACirc is mixing plain C and C++ source files (C files included by typica
 
 ## CMake:
 
-If you are not familiar with basic workflow and usage of CMake please read a [CMake Wiki](http://www.cmake.org/Wiki/CMake).
+If you are not familiar with basic workflow and usage of CMake please read the [CMake Wiki](http://www.cmake.org/Wiki/CMake).
 
 To set debug or release mode for build please use standard CMake macro for it, ie. in terminal use `cmake -DCMAKE_BUILD_TYPE=Release <source_dir>` or `cmake -DCMAKE_BUILD_TYPE=Debug <source_dir>`.
 
@@ -18,11 +18,20 @@ The `install` target copies all executables and config files into `<build_dir>/r
 
 The `test` target runs EACirc binary in run directory as `./eacirc -log -test`.
 
+## Building example (cmake)
+
+You can build EACirc on Linux using cmake with the following sequence in the root project directory:
+> mkdir build && cd build  
+> cmake -DCMAKE_BUILD_TYPE=Debug -DBUILD_ONECLICK=OFF ..  
+> make
+
+You can use Cmake GUI (or CLI version called ccmake) to configure the project before the build.
+
 ## Supported compilers
 * gcc-4.9+
-* cmake-3.4+ (cmake-3.5+ for building Oneclick)
+* clang-3.4+ (clang-3.5+ for building Oneclick)
 * msvc12 (Microsoft Visual Studio 2013)
-* almost any with c++11 support
+* almost any with good c++11 support
 
 ## Dependency graph
 TODO: add graphviz
