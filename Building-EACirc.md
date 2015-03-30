@@ -1,4 +1,4 @@
-EACirc can be comfortably build using CMake ([cmake.org](http://www.cmake.org)). The minimal supported version of CMake is 3.0.2.
+EACirc can be comfortably build using CMake ([cmake.org](http://www.cmake.org)) on Linux and Windows. The minimal supported version of CMake is 3.0.2.
 
 The EACirc framework consists of core files, [projects](Home#Project-specific-docementation), [3rd party libs](Third-party-libraries) and a supporting program called oneclick. For more info on supporting tools, see section [Supporting tools, scripts, related works](Home#supporting-tools-scripts-related-works).
 
@@ -6,7 +6,7 @@ EACirc is self-version aware: to ease experiment replication, hash of the curren
 
 _Note: EACirc is mixing plain C and C++ source files (C files included by typical extern "C" method). Beware if you are using some other building system, since problems in linking may occur because of this._
 
-## CMake:
+## CMake
 
 If you are not familiar with basic workflow and usage of CMake please read the [CMake Wiki](http://www.cmake.org/Wiki/CMake).
 
