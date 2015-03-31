@@ -36,4 +36,4 @@ For development in Visual Studio, use Cmake GUI to configure the project (select
 * almost any with good c++11 support
 
 ## Dependency graph
-TODO: add graphviz
+![Dependencies](https://github.com/crocs-muni/EACirc/wiki/img/build-dependency.png)
