@@ -2,7 +2,7 @@ EACirc can be comfortably build using CMake ([cmake.org](http://www.cmake.org)) 
 
 The EACirc framework consists of core files, [projects](Home#Project-specific-docementation), [3rd party libs](Third-party-libraries) and a supporting program called oneclick. For more info on supporting tools, see section [Supporting tools, scripts, related works](Home#supporting-tools-scripts-related-works).
 
-EACirc is self-version aware: to ease experiment replication, hash of the current git commit is build in the binary. The commit information is saved in file _Version.h_ and updated during generation of CMake files. To successfully configure, generate and build the EACirc project the git tools are required and git must be found by CMake.
+EACirc is self-version aware: to ease experiment replication, hash of the current git commit is build in the binary. The commit information is saved in file _Version.h_ and updated during generation of CMake files. To successfully configure, generate and build the EACirc project the git tools are required and git must be found by CMake (on Windows, this means having git in the system PATH!).
 
 _Note: EACirc is mixing plain C and C++ source files (C files included by typical extern "C" method). Beware if you are using some other building system, since problems in linking may occur because of this._
 
