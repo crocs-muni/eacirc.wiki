@@ -38,5 +38,5 @@ For development in QtCreator, select generator for CodeBlocks IDE in GUI. When p
 * msvc12 (Microsoft Visual Studio 2013)
 * almost any with good c++11 support
 
-## Dependency graph
+## Target dependency graph
 ![Dependencies](https://github.com/crocs-muni/EACirc/wiki/img/build-dependency.png)
