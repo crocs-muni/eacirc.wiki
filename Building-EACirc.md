@@ -23,7 +23,7 @@ The `test` target runs EACirc binary in run directory as `./eacirc -log -test`.
 You can build EACirc on Linux using cmake with the following sequence in the root project directory:
 > $ mkdir build && cd build  
 > $ ccmake ..
->   (configure, alter settings as desired, generate)
+>   (configure, alter settings as desired, generate)  
 > $ make
 
 You can use Cmake GUI (or CLI version called ccmake) to configure the project before the build if you feel uncomfortable with the command line. 
