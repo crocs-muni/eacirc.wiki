@@ -22,12 +22,15 @@ The `test` target runs EACirc binary in run directory as `./eacirc -log -test`.
 
 You can build EACirc on Linux using cmake with the following sequence in the root project directory:
 > $ mkdir build && cd build  
-> $ cmake -DCMAKE_BUILD_TYPE=Debug -DBUILD_ONECLICK=OFF ..  
+> $ ccmake ..
+>   (configure, alter settings as desired, generate)
 > $ make
 
 You can use Cmake GUI (or CLI version called ccmake) to configure the project before the build if you feel uncomfortable with the command line. 
 
 For development in Visual Studio, use Cmake GUI to configure the project (select your IDE version). Cmake then automatically generates appropriate project files for you.
+
+For development in QtCreator, select generator for CodeBlocks IDE in GUI. When pre-generating using ccmake, run the CodeBlocks generator by calling `ccmake .. -G "CodeBlocks - Unix Makefiles"` (see available generators in `man cmake-generators`). Then, open the main `CMakeLists.txt` In QtCreator and select the build subdirectory (QtCreator should recognize the `.cbp` file).
 
 ## Supported compilers
 * gcc-4.9+
