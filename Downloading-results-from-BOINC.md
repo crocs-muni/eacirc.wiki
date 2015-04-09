@@ -2,7 +2,7 @@ Assimilated results are downloaded from server using generated _download_script.
 
 ##Download script  
 ###Usage
-After execution results will be downloaded from server and stored in default directory. This script will create directory _results_ in directory where script is located. Into this directory, results will be unzipped. For each batch, there is separate directory in _results_ directory.  For running script under Windows, you need some Perl distribution. You can get it [here](https://www.perl.org/get.html) (tested on ActiveState Perl and Strawberry Perl, ActiveState downloads results faster). On Linux you can use stock Perl on machine, but you might need to install additional libraries. Use these commands:
+After execution results will be downloaded from server and stored in default directory. This script will create directory _results_ in directory where script is located. Into this directory, results will be unzipped. For each batch, there is separate directory in _results_ directory.  For running script under Windows, you need some Perl distribution. You can get it [here](https://www.perl.org/get.html) (tested on ActiveState Perl and Strawberry Perl, ActiveState downloads results faster). On Linux you can use stock Perl on machine, but you might need to install additional libraries. Use these commands (tested on Ubuntu 14.04):
 
     sudo apt-get libwww-mechanize-perl
     sudo apt-get libterm-readkey-perl
