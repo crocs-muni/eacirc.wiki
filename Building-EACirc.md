@@ -28,9 +28,11 @@ You can build EACirc on Linux using cmake with the following sequence in the roo
 
 You can use Cmake GUI (or CLI version called ccmake) to configure the project before the build if you feel uncomfortable with the command line. 
 
-For development in Visual Studio, use Cmake GUI to configure the project (select your IDE version). Cmake then automatically generates appropriate project files for you.
+For development in some IDE (e.g. MS Visual Studio, Qt Creator, ...), use Cmake GUI to configure the project (select your IDE version). Cmake then automatically generates appropriate project files for you.
 
-For development in QtCreator, select generator for CodeBlocks IDE in GUI. When pre-generating using ccmake, run the CodeBlocks generator by calling `ccmake .. -G "CodeBlocks - Unix Makefiles"` (see available generators in `man cmake-generators`). Then, open the main `CMakeLists.txt` In QtCreator and select the build subdirectory (QtCreator should recognize the `.cbp` file).
+_Note: Qt Creator on CMake uses CodeBlocks project files (.cbp). You can generate it when loading the CMake to Qt Creator and reconfigure it by ccmake later, as desired._
+
+_Note 2: MS Visual Studio supports multiple build types (e.g. Debug+Release), while in other IDEs (e.g. Qt Creator) you need to have a separate build folder for each type._
 
 ## Supported compilers
 * gcc-4.9+
