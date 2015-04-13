@@ -14,9 +14,9 @@ To set debug or release mode for build please use standard CMake macro for it, i
 
 By default all targets builds (3rd party libs, EACirc, all projects, Oneclick). If you don't want or don't need to build any project or Oneclick there is a CMake option for it called `BUILD_<TARGET>`, ie. `BUILD_CAESAR`, `BUILD_SHA3`, `BUILD_ESTREAM`, `BUILD_ONECLICK`. You can turn on/off this option in cmake-gui or ccmake during configuration.
 
-The `install` target copies all executables and config files into `<build_dir>/run` directory (further referenced as run directory).
+The output files are build to the `run directory` along with their configuration files.
 
-The `test` target runs EACirc binary in run directory as `./eacirc -log -test`.
+The `test` target runs EACirc binary in the run directory as `./eacirc -log -test`.
 
 ## Building example
 
