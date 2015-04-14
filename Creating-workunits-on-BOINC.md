@@ -2,7 +2,9 @@ Workunits on BOINC are created using generated _upload_script.pl_. To create wor
 
 ##Upload script
 ###Usage
-Default name of generated script is _upload_script.pl_. This can be changed in constants of Oneclick source code (in file _OneclickConstants.h_). For creation of workunits with default values (such as delay bound or clone limit) run the script without any changes. You will be prompted for BOINC username and password. For running script under Windows, you need some Perl distribution. You can get it [here](https://www.perl.org/get.html) (tested on ActiveState Perl and Strawberry Perl, both work well). On Linux you can use stock Perl on machine, but you might need to install additional libraries. Use these commands (tested on Ubuntu 14.04):  
+Default name of generated script is _upload_script.pl_. This can be changed in constants of Oneclick source code (in file _OneclickConstants.h_). For creation of workunits with default values (such as delay bound or clone limit) run the script without any changes. You will be prompted for BOINC username and password. For running script under Windows, you need some Perl distribution. You can get it [here](https://www.perl.org/get.html) (use ActiveState 5.18, newer versions don't have required packages, Strawberry perl works too but it's noticeably slower).  
+
+On Linux you can use stock Perl on machine, but you might need to install additional libraries. Use these commands (tested on Ubuntu 14.04):  
 
     sudo apt-get libwww-mechanize-perl
 
