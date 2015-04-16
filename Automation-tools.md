@@ -4,7 +4,7 @@ Oneclick allows user to create multiple workunits, upload them to a BOINC server
 
 * **[Building Oneclick](Building-Oneclick)**  
 Notes for building project under Windows and Linux.
-* **[Running scripts](Running-script)**
+* **[Running scripts](Running-script)**  
 Notes to running generated scripts.
 * **[Running Oneclick](Running-Oneclick)**  
 Notes for running application from configuration files generation to result processing.  
