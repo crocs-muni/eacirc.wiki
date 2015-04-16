@@ -2,12 +2,7 @@ Assimilated results are downloaded from server using generated _download_script.
 
 ##Download script  
 ###Usage
-After execution results will be downloaded from server and stored in default directory. This script will create directory _results_ in directory where script is located. Into this directory, results will be unzipped. For each batch, there is separate directory in _results_ directory.  For running script under Windows, you need some Perl distribution. You can get it [here](https://www.perl.org/get.html) (use ActiveState 5.18, newer versions don't have required package and Strawberry Perl is noticeably slower).  
-
-On Linux you can use stock Perl on machine, but you might need to install additional libraries. Use these commands (tested on Ubuntu 14.04):
-
-    sudo apt-get libwww-mechanize-perl
-    sudo apt-get libterm-readkey-perl
+After execution results will be downloaded from server and stored in default directory. This script will create directory _results_ in directory where script is located. Into this directory, results will be unzipped. For each batch, there is separate directory in _results_ directory. 
 
 Before using this script, make sure all workunits have succeeded/failed on the server. Otherwise, all results won't be downloaded and you can oversee this fact (in logs is noted how many files were processed, check this number!).  
 ###Modifying script 
@@ -29,9 +24,9 @@ results
 * **Invalid name/password combination**  
 Check username/password.
 * **Error on server occurred when downloading directory _dir_**  
-PHP script on server ended with error. For more information about error try to download directory via your Internet browser. You will get this error mostly when you try to download directory that doesn't exist. Additionally, it's possible that PHP script timeouted before completion => you tried to download too many files. You can either lower number of files or download them manually from server.      
-* **Error when extracting file: _error description_**  
-Library error, refer to documentation of Perl's Archive::Extract module. This is common error when script on server timeouts (too many files to zip), Perl script then downloads empty page and tries to unzip it.
+PHP script on server ended with error. For more information about error try to download directory via your Internet browser. You will get this error mostly when you try to download directory that doesn't exist. Additionally, it's possible that PHP script timeouted before completion => you tried to download too many files. You can either set lower number of files or download them manually from server.      
+* **Archive::Zip error**  
+Library error, refer to documentation of Perl's Archive::Zip module. This is common error when script on server timeouts (too many files to zip), Perl script then downloads empty page and tries to unzip it.
 
 ##PHP script
 This script is used by _download_script.pl_ for downloading files from server. It's purpose is to avoid downloading large number of small files one at a time. Script will pack given directory on server and return page with created zip archive (so it can be downloaded). After downloading, archive is removed from server. Don't try to use direct link to access previously created archive.    
