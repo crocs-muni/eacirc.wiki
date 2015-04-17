@@ -1,14 +1,11 @@
 To run EACirc, place the configuration file in the same directory as the linked binary and run the binary. Name of the configuration file is specified in the EACirc constants for files (currently _config.xml_). For available command line arguments, see below. 
 
-Results are generated into separate files into this directory. For details see [program files description](Program-files-structure).
+The program logs notable events, warnings and errors to console and logfile. Results are generated into separate files into this directory. For details see [program files description](Program-files-structure).
 
 ### Command-line arguments
-Supported command line parameters for EACirc. They may not all be available in all code branches yet.
-* **-log**  
-  Enables logging during computation; logging output is send to terminal (clog).
-* **-log2file**  
-  Enables logging during computation; logging output is send to external file (currently _eacirc.log_).  
-  _Note: It is not possible to log to both terminal and file._
+Supported command line parameters for EACirc.
+* **-log2file <filename>**  
+  Saves log to a file with given name. If not provided, default name is used (_eacirc.log_). Regardless of the setting, logs are sent also to console (_clog_).
 * **-c \<filename>**  
   Load configuration from file provided instead of default config filename (_config.xml_).
 * **-test**  
