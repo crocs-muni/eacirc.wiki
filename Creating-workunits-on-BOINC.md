@@ -35,7 +35,11 @@ http://centaur.fi.muni.cz:8000/boinc/labak_management
 * **Page for work creation**    
 http://centaur.fi.muni.cz:8000/boinc/labak_management/work/create  
 * **Project ID**  
-11 _Note: 11 is default constant for EACirc project. 3 was used for application testing and debugging._  
+11  
+_EACirc applications:_  
+_3 = EACirc\_cuda, used for testing and debugging cuda implementation._  
+_11 = Main EACirc application used for computations._  
+_14 = EACirc\_dev, general testing and debugging._  
 
 ###Possible errors
 * **Invalid name/password combination**  
