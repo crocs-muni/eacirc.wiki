@@ -24,7 +24,7 @@ results
 * **Invalid name/password combination**  
 Check username/password.
 * **Error on server occurred when downloading directory _dir_**  
-PHP script on server ended with error. For more information about error try to download directory via your Internet browser. You will get this error mostly when you try to download directory that doesn't exist. Additionally, it's possible that PHP script timeouted before completion => you tried to download too many files. You can either set lower number of files or download them manually from server.      
+PHP script on server ended with error. For more information about error try to download directory via your Internet browser. You will get this error mostly when you try to download directory that doesn't exist or you entered invalid arguments. Additionally, it's possible that PHP script timeouted before completion => you tried to download too many files. You can either set lower number of files or download them manually from server. If you repeatedly get internal server error, contact server admin.     
 * **Archive::Zip error**  
 Library error, refer to documentation of Perl's Archive::Zip module. This is common error when script on server timeouts (too many files to zip), Perl script then downloads empty page and tries to unzip it.
 
@@ -32,25 +32,36 @@ Library error, refer to documentation of Perl's Archive::Zip module. This is com
 This script is used by _download_script.pl_ for downloading files from server. It's purpose is to avoid downloading large number of small files one at a time. Script will pack given directory on server and return page with created zip archive (so it can be downloaded). After downloading, archive is removed from server. Don't try to use direct link to access previously created archive.    
 
 
-PHP script can be accessed on adress http://centaur.fi.muni.cz:8000/boinc/labak/dirZip.php and takes two arguments:
+PHP script can be accessed on adress http://centaur.fi.muni.cz:8000/boinc/labak/dirZip.php and takes three arguments:
 *  **dir**   
 Specifies directory on server. Typically, the name of directory is same as name of workunit batch.
 *  **count**  
 First **count** files of result files of workunit will be downloaded. In download script is set to 2, only configs and logs are needed for postprocessing. Can be changed by changing constant **FILE_COUNT**.
+* **appid**  
+Specifies BOINC project that produced results you want to download (results from different applications are in separate folders). You have to enter ID of BOINC application. They are described [here](Creating-workunits-on-BOINC).  
 
-**Example: http://centaur.fi.muni.cz:8000/boinc/labak/dirZip.php?dir=BATCH_NAME&count=2**  
+**Example:**  
+http://centaur.fi.muni.cz:8000/boinc/labak/dirZip.php?dir=BATCH_NAME&count=2&appid=11  
 
 **_IMPORTANT: If there are big amount of workunits in batch (over 1000) and you set "count" argument too high, download may fail. Result directory with 1000 workunits can have up to 3GB and PHP script can fail in creating archive so big. Timeout of script is turned off, so script shouldn't end before completion, but it will take some time for big batches. Use with caution._**  
 
 ##Assimilator
 BOINC server keeps results of single workunit in multiple directories. In order to change this behaviour, assimilator had to be set for EACirc project. In BOINC, there is source code of sample assimilator that puts results of one workunit into single directory. Minor change was made in this assimilator, so that all results from one batch are stored in single directory. Additionaly, parent folder for results can be changed by changing config file for assimilator. Directory with batch results has same name as batch.   
 
-**Locations on BOINC server**
-* **Result directory**  
-/home/eacirc/boinc/results/
-* **Assimilator configuration file**  
-/home/eacirc/boinc/assimilator_cfg
-* **Assimilator source code**  
-/home/xobrati1/server-stable/eacirc/eacirc_assimilator.cpp
+Separate assimilators run for three EACirc projects (EACirc, EACirc_cuda, EACirc_dev). Each assimilator puts results into different folder and have separate configuration file.
 
-For more information about assimilators read [BOINC]( http://boinc.berkeley.edu/trac/wiki/AssimilateIntro) or [LABAK]( http://crcs.cz/wiki/doku.php?id=public:research:boinc:own_assimilator) wiki.
+**Locations on BOINC server**
+* **Result directories**  
+/home/eacirc/boinc/EACirc/  
+/home/eacirc/boinc/EACirc_cuda/  
+/home/eacirc/boinc/EACirc_dev/  
+* **Assimilator configuration file**  
+/home/eacirc/boinc/assimilator_cfg.txt  
+/home/eacirc/boinc/assimilator_cfg_eac_cuda.txt  
+/home/eacirc/boinc/assimilator_cfg_eac_dev.txt  
+* **Assimilator source code**  
+/home/xobrati1/server-stable/eacirc/eacirc_assimilator.cpp  
+/home/xobrati1/server-stable/eac_cuda/eac_cuda_assimilator.cpp  
+/home/xobrati1/server-stable/eac_dev/eac_dev_assimilator.cpp  
+
+For more information about assimilators read [BOINC]( http://boinc.berkeley.edu/trac/wiki/AssimilateIntro) or [CRoCS]( http://crcs.cz/wiki/doku.php?id=public:research:boinc:own_assimilator) wiki.
