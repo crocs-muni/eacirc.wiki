@@ -20,7 +20,13 @@ _Note: This tag is not used in current version and will be ignored._
   You can specify workunit name suffix here. Can be left empty or nonexistent. If specified, generated upload and download script will have this prefix too.    
 _Note: Keep in mind that workunit name cannot exceed 63 characters._  
 * **CLONES**  
-  Sets how many runs of EACirc will be created in single batch. All runs in batch have one config. Use only single number here, otherwise program will terminate. Also, this tag must exist and must be set. Maximum value is limited by C++ _int_ range.
+  Sets how many runs of EACirc will be created in single batch. All runs in batch have one config. Use only single number here, otherwise program will terminate. Also, this tag must exist and must be set. Maximum value is limited by C++ _int_ range.  
+* **BOINC_APPLICATION**  
+  Sets EACirc application on BOINC, for which jobs will be created. At the moment, three possible values can be entered, any other value will fail. Also this tag must exist and can't be empty.  
+    * **Possible values:**  
+_EACirc_ => Main application used for computations.  
+_EACirc_dev_ => EACirc application for testing and debugging.  
+_EACirc_cuda_ => EACirc application used for cuda implementation.  
 
 Oneclick will generate configs based on the config you provide. In **EACIRC** tag, modified values will be:
 * **NOTES**  
