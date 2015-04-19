@@ -19,6 +19,8 @@ http://centaur.fi.muni.cz:8000/boinc/labak/dirZip?dir=
 results
 * **Number of files downloaded**  
 2 _Note: 2 is set because only log and config is needed for result processing. Set higher number if you need additional files._  
+* **Timeout**  
+Timeout is set to 600 seconds, set higher should you get timeout recovery error.
 
 ###Possible errors
 * **Invalid name/password combination**  
