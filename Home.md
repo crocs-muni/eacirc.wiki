@@ -67,13 +67,13 @@ The framework is developed at the [Centre for Research on Cryptography and Secur
 * **Michal Hajas**  
   2015-now (Java bytecode simulator)
 * **Karel Kubíček**  
-  2014-now (TEA, CAESAR)
+  2014-now (TEA)
 * **Jiří Novotný**  
   2014-now (build system, CUDA core implementation)
 * **Ľubomír Obrátil**  
   2014-now (automation tools)
 * **Zdenek Říha**  
-  2013-now (bytecode emulator)
+  2013-now (Java bytecode emulator)
 * **Marek Sýs**  
   2013-now (project concept, results interpretation)
 * **Petr Švenda**  
