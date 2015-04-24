@@ -53,13 +53,13 @@ The EACirc framework consists of main application and several supporting tools a
 * [**Project Files**](wiki/Project-Files)  
   Creating test vectors from external files.
 
-## Supporting tools, scripts, related works
+## Supporting tools, scripts, published work
 * **Scripts**  
   Supporting script: downloading and processing results.
 * [**Automation tools**](wiki/Automation-tools)  
   Notes for running the project on LaBAK's BOINC server.
-* [**Related work**](http://crcs.cz/wiki/doku.php?id=public:research:main#crypto_primitives_eacirc)  
-  Research wiki at the laboratory website.
+* [**Published work**](http://crcs.cz/wiki/doku.php?id=public:research:eacirc:papers)  
+  Published papers and presentations about EACirc.
 
 ## Authors and licence
 The framework is developed at the [Centre for Research on Cryptography and Security](http://www.fi.muni.cz/research/crocs/), [Masaryk University](http://www.muni.cz/), Brno, Czech Republic. It's licensed under MIT licence, see the file in the repository root. The project uses some third party code, licence details for these parts can be found in the LicenceReadMe file in the repository root.
