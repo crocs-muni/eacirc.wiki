@@ -1,1 +1,1 @@
-No no, no text here
+Oneclick is dependent on TinyXML library for parsing input configuration files.
