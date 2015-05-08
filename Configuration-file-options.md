@@ -14,8 +14,6 @@ _Note: Range can be used same as in ALGORITHMS_.
 * **ADDITIONAL_SETTINGS**
   * **VALUES path=""**  
 In case you are in need of generated configs with specific options different, you can set it in this tag. In attribute **path** set path to option in **EACIRC** tag and inside tag list values that will be inserted into the tag. You can use this option zero or more times, if two or more **VALUES** tags are created, then all combinations of options will be generated.
-* **NUM_GENERATION**  
-_Note: This tag is not used in current version and will be ignored._  
 * **WU_IDENTIFIER**  
   You can specify workunit name suffix here. Can be left empty or nonexistent. If specified, generated upload and download script will have this prefix too.    
 _Note: Keep in mind that workunit name cannot exceed 63 characters._  
@@ -38,3 +36,39 @@ Oneclick will generate configs based on the config you provide. In **EACIRC** ta
 All tags you specify in this tag will be ovewritten with new value.  
 
 The rest of the config will propagate into resulting configs. Specify your preferences accordingly before using Oneclick.
+
+_**EXAMPLE CONFIGURATION FILE**_
+
+    <?xml version="1.0" ?>
+    <ONECLICK>
+        <OC_OPTIONS>
+            <!-- Files for algorithms from 1 to 5 
+                 and rounds from 1 to 10 will be created -->
+            <ALGORITHMS>1-5</ALGORITHMS>
+            <ROUNDS>1-10</ROUNDS>
+            <SPECIFIC_ROUNDS>
+                <!-- Files for algorithm 6 with rounds 
+                     from 11 to 15 will be created -->
+                <ROUNDS algorithm="6">11-15</ROUNDS>
+                <!-- Files for algorithm 7 with rounds 1,3,5,6,7 and 9
+                     will be created-->
+                <ROUNDS algorithm="7">1 3 5-7 9</ROUNDS>
+            </SPECIFIC_ROUNDS>
+            <ADDITIONAL_SETTINGS>
+                <!-- All files will have variants 
+                     with 10000 and 20000 generations -->
+                <VALUES path="EACIRC/MAIN/NUM_GENERATIONS">
+                    10000 20000
+                </VALUES>
+            </ADDITIONAL_SETTINGS>
+            <!-- Names of created workunit will have suffix example -->
+            <WU_IDENTIFIER>example</WU_IDENTIFIER>
+            <!-- Each created batch will contain 100 jobs -->
+            <CLONES>100</CLONES>
+            <!-- Jobs will be created for main application -->
+            <BOINC_PROJECT>EACirc</BOINC_PROJECT>
+        </OC_OPTIONS>
+        <EACIRC>
+            <!-- Settings common for all jobs -->
+        </EACIRC>
+    </ONECLICK>
