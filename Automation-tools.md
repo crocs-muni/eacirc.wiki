@@ -11,7 +11,7 @@ Notes for running application from configuration files generation to result proc
   * **[Configuration files and scripts generation]( Configuration-files-and-scripts-generation)**  
 How to generate configuration files and where to find them.  
      * **[Configuration file options](Configuration-file-options)**  
-Setting up config for workunit generation.
+Setting up config for workunit generation, example configuration included and described.
   * **[Creating workunits on BOINC]( Creating-workunits-on-BOINC)**  
 Using and modifying upload script, possible errors  reviewed.
   * **[Downloading results from BOINC]( Downloading-results-from-BOINC)**  
