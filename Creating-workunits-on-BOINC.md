@@ -1,4 +1,4 @@
-Workunits on BOINC are created using generated _upload_script.pl_. To create workunits, script repeatedly fills out form on [BOINC management page](http://centaur.fi.muni.cz:8000/boinc/labak_management/work/create). For each workunit, form is filled out once. Time for creating one workunit depends on number of workunits in batch (for 1000 WUs it can take up to 2 minutes). If you want to create a lot of work, it can take some time.
+Workunits on BOINC are created using generated _upload_script.pl_. To create workunits, script repeatedly fills out form on [BOINC management page](http://centaur.fi.muni.cz:8000/boinc/labak_management/work/create). For each workunit, form is filled out once. Time needed for creation solely depends on number of batches you are creating (not dependent on number of jobs in batch). One batch can take up to 5 seconds (usually around 3 seconds).  
 
 ##Upload script
 ###Usage
