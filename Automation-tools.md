@@ -8,7 +8,7 @@ Notes for building project under Windows and Linux.
 Notes to running generated scripts.
 * **[Running Oneclick](Running-Oneclick)**  
 Notes for running application from configuration files generation to result processing.  
-  * **[Configuration files and scripts generation]( Configuration-files-and-scripts-generation)**  
+  * **[Configuration files and scripts generation](Configuration-files-and-scripts-generation)**  
 How to generate configuration files and where to find them.  
      * **[Configuration file options](Configuration-file-options)**  
 Setting up config for workunit generation, example configuration included and described.
@@ -20,7 +20,7 @@ Description of download script, PHP script and assimilator.
 How to process results and interpret them, described post-processors.  
 * **[Output files and logs](Output-files-and-logs)**  
 Described output files and their location and how to change default directories.
-* **[Adding new EACirc project](Adding-Oneclick-components)**  
-How to implement new project for config generation and result processing. Currently implemented: SHA3, eStream. 
+* **[Adding Oneclick compoments](Adding-Oneclick-compoments)**  
+How to add or modify Oneclick code.
 * **[Additional libraries and dependencies](Additional-libraries-and-dependencies)**  
 Third party libraries used in project, dependency on EACirc project.
