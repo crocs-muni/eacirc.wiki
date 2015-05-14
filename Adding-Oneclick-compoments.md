@@ -34,4 +34,5 @@ Short name of application. This will be used in workunit names so it has to be a
 ### Methods  
 You'll need to add IF clause into method getBoincProjectID and case into method getBoincProjectShort. Both methods are in _OneclickConstants.cpp_. Further instructions are in documentation of methods. Three applications are defined at the moment, make your changes analogically.
 
-
+# Adding custom post-processor  
+See page [result processing](Results-processing) and documentation in code.
