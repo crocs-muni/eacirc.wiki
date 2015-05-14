@@ -20,7 +20,7 @@ Description of download script, PHP script and assimilator.
 How to process results and interpret them, described post-processors.  
 * **[Output files and logs](Output-files-and-logs)**  
 Described output files and their location and how to change default directories.
-* **[Adding new EACirc project](Adding-new-EACirc-project)**  
+* **[Adding new EACirc project](Adding-Oneclick-components)**  
 How to implement new project for config generation and result processing. Currently implemented: SHA3, eStream. 
 * **[Additional libraries and dependencies](Additional-libraries-and-dependencies)**  
 Third party libraries used in project, dependency on EACirc project.
