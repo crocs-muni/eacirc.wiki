@@ -6,7 +6,7 @@
 
 --  
 [Framework components](Framework-components)  
-[Circuit back-ends](Circuit-back-emd)  
+[Circuit back-ends](Circuit-back-end)  
 [Main computation loop](Main-computation-loop)  
 [Projects](Projects)  
 [Evaluators](Evaluators)  
