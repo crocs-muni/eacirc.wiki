@@ -33,11 +33,6 @@ Statistics of the selected populations (subset of the GAlib score file contents)
 
 Each line corresponds to a single generation. Numbers in the line are: generation number, average fitness, maximum fitness, minimum fitness.
 
-### Graph files
-Statistics of the population best and average fitness, saved according to directives in [configuration file](Configuration-file). Exact file names can be found in EACirc constants for files (currently *bestfitgraph.txt* and *avgfitgraph.txt*).
-
-Formatted as comma-separated-values, the files contain generation number and maximum (average) fitness value in generations just after (before) test vector change.
-
 ## Circuit files
 Generated circuits, ideal for static testing or other use. Prunned best individual at the end of computation is saved under the name 'EAC_circuit'. Intermediate circuits (best individual after/before test vector change) are saved if set so in the configuration file. These circuits are named 'circuit\_g\<generation>\_\<fitness>[\_prunned]'.
 
