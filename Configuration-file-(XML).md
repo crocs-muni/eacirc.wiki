@@ -8,7 +8,7 @@ Back-end specific settings are added as separate subtrees linked to the root ele
   developer notes (descriptive only)
 * **MAIN**
   * **CIRCUIT_REPRESENTATION**  
-    determines which back-end will be used
+    determines which back-end will be used  
     1: using gate circuits  
     2: using polynomially represented circuit
   * **PROJECT**  
@@ -30,13 +30,12 @@ Back-end specific settings are added as separate subtrees linked to the root ele
   * **SAVE_STATE_FREQ**  
     how often to save state of the computaion (immediately after saving the state, GAlib is reseeded to retain determinism and repeatability)  
   * **CIRCUIT_SIZE_INPUT**  
-    number of circuit input bytes
+    number of circuit input bytes (for all backend representations)
   * **CIRCUIT_SIZE_OUTPUT**  
-    number of circuit output bytes
+    number of circuit output bytes (for all backend representations)
 * **OUTPUTS**
-  * **GRAPH_FILES**  
-    1: create graph files  
-    0: do not create graph files
+  * **VERBOSITY**  
+    0-10: How detailed should the debugging info be (logs, output files, ...). Detailed information about verbosity levels in [outputs specification](Running-EACirc#outputs)
   * **INTERMEDIATE_CIRCUITS**  
     1: save best circuits from intermediate generations  
     0: do not save intermediate circuits
