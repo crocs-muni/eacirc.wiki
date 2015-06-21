@@ -11,3 +11,7 @@ Supported command line parameters for EACirc.
 * **-test**  
   Run the set of internal self-tests. All following arguments are passed to the testing framework. More details to be found on [page about testing](Testing-EACirc).
   _Note: Enabling logging during testing might be helpful._
+
+### Outputs
+
+TBA
