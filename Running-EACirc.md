@@ -5,9 +5,16 @@ To run EACirc, place the configuration file in the same directory as the linked 
 The program logs notable events, warnings and errors to console and logfile. Results are generated into separate files into this directory. For details see [program files description](Program-files-structure).
 
 The amount of detail and debug info is determined by _EACIRC/OUTPUTS_ directives in the main config file [details here](Configuration-file-\(XML\)). The verbosity levels are described below:
-* **1**: TBA
-* **1**: TBA
-Things to output: more detailed log, more detailed test vectors (default only binary, with rising verbosity level also human readable, histograms, fitness progress, galib scores, ?)
+* **Level 0 (Minimal)**
+  Produce as few outputs as reasonably possible, intended only for basic tests. Created files: main log, BOINC fraction file, saved state and population, fitness progress
+* **Level 1 (Production)**
+  Level for most experiments, produces files we want to keep. Created files: level 0 files, exported final circuits
+* **Level 2 (Development)**
+  Used during most development phases. Created files: level 1 files, more details in main log, GAlib score file
+* **Level 3 (Test vector debugging)**
+  Outputs handy for basic test vector debugging. Created files: level 2 files, final test vector sets (human readable), evaluator histograms
+* **Level 4 (Deep debugging)**
+  All outputs suitable for more complex debugging. Created files: level 3 files, more details from test vector creation
 
 ## Command-line arguments
 Supported command line parameters for EACirc.
