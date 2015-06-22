@@ -62,7 +62,7 @@ Holds run logs, if available. Exact file name can be found in EACirc constants f
 
 ### Test vector files
 
-Used test vectors, if their logging was enabled. Saved in both binary and human readable forms. Exact file names can be found in EACirc constants for files (currently *test_vectors.bin* and *test_vectors_hr.txt*). 
+Used test vectors, if their logging was enabled. Saved in both binary and human readable forms. Exact file names can be found in EACirc constants for files (currently *test_vectors.bin* and *test_vectors_debug.txt*). 
 
 Contents details to be added.
 
