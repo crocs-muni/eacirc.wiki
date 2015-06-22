@@ -35,7 +35,7 @@ Back-end specific settings are added as separate subtrees linked to the root ele
     number of circuit output bytes (for all backend representations)
 * **OUTPUTS**
   * **VERBOSITY**  
-    0-10: How detailed should the debugging info be (logs, output files, ...). Detailed information about verbosity levels in [outputs specification](Running-EACirc#outputs)
+    0-4: How detailed should the debugging info be (logs, output files, ...). Detailed information about verbosity levels in [outputs specification](Running-EACirc#outputs)
   * **INTERMEDIATE_CIRCUITS**  
     1: save best circuits from intermediate generations  
     0: do not save intermediate circuits
@@ -43,7 +43,7 @@ Back-end specific settings are added as separate subtrees linked to the root ele
     1: when saving circuits, save also prunned version of each (version without useless functions and connectors)  
     0: only save full circuits, do not prune
   * **SAVE_TEST_VECTORS**  
-    1: save all the generated test vectors to file  
+    1: save all the generated test vectors to a binary file for further processing  
     0: do not save test vectors to file
 * **RANDOM**
   * **USE_FIXED_SEED**  
