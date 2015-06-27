@@ -8,87 +8,87 @@ Licence?
 
 Num | Candidate | Key length | Max tag length | Status | Notes
 ----|----|----|----|----|----
-1 | **ACORN** | 128 | 128 | Not processed | 
-2 | **++AE** | 128 | 128 | Not processed | 
-3 | **++AE** | 128 | 64 | Not processed | 
-4 | **++AE** | 128 | 96 | Not processed | 
-5 | **++AE** | 192 | 128 | Not processed | 
-6 | **++AE** | 192 | 64 | Not processed | 
-7 | **++AE** | 192 | 96 | Not processed | 
-8 | **++AE** | 256 | 128 | Not processed | 
-9 | **++AE** | 256 | 64 | Not processed | 
-10 | **++AE** | 256 | 96 | Not processed | 
-11 | **AEGIS** | 128 | 128 | Not processed | 
-12 | **AEGIS** | 1024 | 128 | Not processed | 
-13 | **AEGIS** | 256 | 128 | Not processed | 
-14 | **AVALANCHE** | 384 | 384 | Not processed | 
-15 | **AES-CPFB** | 128 | 128 | Not processed | 
-16 | **AES-GCM** | 128 | 128 | Not processed | 
-17 | **Marble** | 128 | 128 | Not processed | 
-18 | **CLOC** | 128 | 64 | Not processed | 
-19 | **SILC** | 128 | 64 | Not processed | 
-20 | **CLOC** | 128 | 64 | Not processed | 
-21 | **SILC** | 128 | 64 | Not processed | 
-22 | **AES-OTR** | 128 | 128 | Not processed | 
-23 | **AES-OTR** | 128 | 128 | Not processed | 
-24 | **POET** | 128 | 128 | Not processed | 
-25 | **POET** | 128 | 128 | Not processed | 
-26 | **AVALANCHE** | 448 | 384 | Not processed | 
-27 | **AVALANCHE** | 518 | 384 | Not processed | 
-28 | **AES-CPFB** | 256 | 128 | Not processed | 
-29 | **AES-GCM** | 256| 128 | Not processed | 
-30 | **AES-OTR** | 256 | 128 | Not processed | 
-31 | **AES-OTR** | 256 | 128 | Not processed | 
-32 | **AES-COPA** | 128 | 128 | Not processed | 
-33 | **AES-JAMBU** | 128 | 64 | Not processed | 
-34 | **AEZ** | 128 | 128 | Not processed | v1
-35 | **AEZ** | 128 | 128 | Not processed | v3
-36 | **Artemia** | 128 | 352 | Not processed | 
-37 | **Artemia** | 256 | 608 | Not processed | 
-38 | **Ascon** | 128 | 128 | Not processed | 
-39 | **Ascon** | 96 | 96 | Not processed | 
-40 | **Calico** | 384 | 64 | Not processed | 
-41 | **CBA** | 128 | 32 | Not processed | 
-42 | **CBA** | 256 | 96 | Not processed | 
-43 | **CBA** | 128 | 32 | Not processed | 
-44 | **CBA** | 128 | 64 | Not processed | 
-45 | **CBA** | 128 | 64 | Not processed | 
-46 | **CBA** | 128 | 64 | Not processed | 
-47 | **CBA** | 128 | 96 | Not processed | 
-48 | **CBA** | 128 | 96 | Not processed | 
-49 | **CBA** | 128 | 96 | Not processed | 
-50 | **CBA** | 192 | 64 | Not processed | 
-51 | **AES-CMCC** | 640 | 16 | Not processed | 
-52 | **AES-CMCC** | 640 | 16 | Not processed | 
-53 | **AES-CMCC** | 640 | 32 | Not processed | 
-54 | **AES-CMCC** | 640 | 32 | Not processed | 
-55 | **AES-CMCC** | 640 | 64 | Not processed | 
-57 | **Deoxys** | 128 | 128 | Not processed | 
-58 | **Deoxys** | 256 | 128 | Not processed | 
-59 | **Deoxys** | 128 | 128 | Not processed | 
-60 | **Deoxys** | 256 | 128 | Not processed | 
-61 | **ELmD** | 128 | 320 | Not processed | 
-62 | **ELmD** | 128 | 192 | Not processed | 
-63 | **ELmD** | 128 | 4416 | Not processed | 
-64 | **ELmD** | 128 | 4288 | Not processed | 
-65 | **ELmD** | 128 | 320 | Not processed | 
-66 | **ELmD** | 128 | 192 | Not processed | 
-67 | **ELmD** | 128 | 4416 | Not processed | 
-68 | **ELmD** | 128 | 4288 | Not processed | 
-69 | **Enchilada** | 256 | 256 | Not processed | 
-70 | **Enchilada** | 256 | 128 | Not processed | 
-71 | **HS1-SIV** | 256 | 256 | Not processed | 
-72 | **HS1-SIV** | 128 | 64 | Not processed | 
-73 | **HS1-SIV** | 128 | 128 | Not processed | 
-74 | **ICEPOLE** | 128 | 128 | Not processed | 
-75 | **ICEPOLE** | 128 | 256 | Not processed | 
-76 | **ICEPOLE** | 256 | 128 | Not processed | 
-77 | **iFeed[AES]** | 128 | 128 | Not processed | 
-78 | **iFeed[AES]** | 128 | 128 | Not processed | 
-79 | **SCREAM** | 128 | 128 | Not processed | 
-80 | **SCREAM** | 128 | 128 | Not processed | 
-81 | **SCREAM** | 128 | 128 | Not processed | 
-82 | **SCREAM** | 128 | 128 | Not processed | 
+1 | **ACORN** | 128 | 128 | Ok | 
+2 | **++AE** | 128 | 128 | Ok, needs OpenSSL | 
+3 | **++AE** | 128 | 64 | Ok, needs OpenSSL | 
+4 | **++AE** | 128 | 96 | Ok, needs OpenSSL | 
+5 | **++AE** | 192 | 128 | Ok, needs OpenSSL | 
+6 | **++AE** | 192 | 64 | Ok, needs OpenSSL | 
+7 | **++AE** | 192 | 96 | Ok, needs OpenSSL | 
+8 | **++AE** | 256 | 128 | Ok, needs OpenSSL | 
+9 | **++AE** | 256 | 64 | Ok, needs OpenSSL | 
+10 | **++AE** | 256 | 96 | Ok, needs OpenSSL | 
+11 | **AEGIS** | 128 | 128 | Ok | 
+12 | **AEGIS** | 1024 | 128 | Ok | 
+13 | **AEGIS** | 256 | 128 | Ok | 
+14 | **AVALANCHE** | 384 | 384 | Not compiling | 
+15 | **AES-CPFB** | 128 | 128 | Not compiling | 
+16 | **AES-GCM** | 128 | 128 | Ok | 
+17 | **Marble** | 128 | 128 | Ok | 
+18 | **CLOC** | 128 | 64 | Ok | 
+19 | **SILC** | 128 | 64 | Not compiling | 
+20 | **CLOC** | 128 | 64 | Ok | 
+21 | **SILC** | 128 | 64 | Not compiling | 
+22 | **AES-OTR** | 128 | 128 | Ok | 
+23 | **AES-OTR** | 128 | 128 | Ok | 
+24 | **POET** | 128 | 128 | Ok | 
+25 | **POET** | 128 | 128 | Ok | 
+26 | **AVALANCHE** | 448 | 384 | Not compiling | 
+27 | **AVALANCHE** | 518 | 384 | Not compiling | 
+28 | **AES-CPFB** | 256 | 128 | Ok | 
+29 | **AES-GCM** | 256| 128 | Ok | 
+30 | **AES-OTR** | 256 | 128 | Ok | 
+31 | **AES-OTR** | 256 | 128 | Ok | 
+32 | **AES-COPA** | 128 | 128 | Ok | 
+33 | **AES-JAMBU** | 128 | 64 | Ok | 
+34 | **AEZ** | 128 | 128 | Ok | v1
+35 | **AEZ** | 128 | 128 | Ok | v3
+36 | **Artemia** | 128 | 352 | Ok | 
+37 | **Artemia** | 256 | 608 | Ok | 
+38 | **Ascon** | 128 | 128 | Ok | 
+39 | **Ascon** | 96 | 96 | Ok | 
+40 | **Calico** | 384 | 64 | Ok | 
+41 | **CBA** | 128 | 32 | Ok | 
+42 | **CBA** | 256 | 96 | Ok | 
+43 | **CBA** | 128 | 32 | Ok | 
+44 | **CBA** | 128 | 64 | Ok | 
+45 | **CBA** | 128 | 64 | Ok | 
+46 | **CBA** | 128 | 64 | Ok | 
+47 | **CBA** | 128 | 96 | Ok | 
+48 | **CBA** | 128 | 96 | Ok | 
+49 | **CBA** | 128 | 96 | Ok | 
+50 | **CBA** | 192 | 64 | Ok | 
+51 | **AES-CMCC** | 640 | 16 | Ok | 
+52 | **AES-CMCC** | 640 | 16 | Ok | 
+53 | **AES-CMCC** | 640 | 32 | Ok | 
+54 | **AES-CMCC** | 640 | 32 | Ok | 
+55 | **AES-CMCC** | 640 | 64 | Ok | 
+57 | **Deoxys** | 128 | 128 | Ok | 
+58 | **Deoxys** | 256 | 128 | Ok | 
+59 | **Deoxys** | 128 | 128 | Ok | 
+60 | **Deoxys** | 256 | 128 | Ok | 
+61 | **ELmD** | 128 | 320 | Ok | 
+62 | **ELmD** | 128 | 192 | Ok | 
+63 | **ELmD** | 128 | 4416 | Ok | 
+64 | **ELmD** | 128 | 4288 | Ok | 
+65 | **ELmD** | 128 | 320 | Ok | 
+66 | **ELmD** | 128 | 192 | Ok | 
+67 | **ELmD** | 128 | 4416 | Ok | 
+68 | **ELmD** | 128 | 4288 | Ok | 
+69 | **Enchilada** | 256 | 256 | Ok | 
+70 | **Enchilada** | 256 | 128 | Not compiling | 
+71 | **HS1-SIV** | 256 | 256 | Ok | 
+72 | **HS1-SIV** | 128 | 64 | Ok | 
+73 | **HS1-SIV** | 128 | 128 | Ok | 
+74 | **ICEPOLE** | 128 | 128 | Ok | 
+75 | **ICEPOLE** | 128 | 256 | Ok | 
+76 | **ICEPOLE** | 256 | 128 | Ok | 
+77 | **iFeed[AES]** | 128 | 128 | Ok | 
+78 | **iFeed[AES]** | 128 | 128 | Ok | 
+79 | **SCREAM** | 128 | 128 | Ok | 
+80 | **SCREAM** | 128 | 128 | Ok | 
+81 | **SCREAM** | 128 | 128 | Ok | 
+82 | **SCREAM** | 128 | 128 | Ok | 
 83 | **Joltik** | 128 | 64 | Not processed | 
 84 | **Joltik** | 64 | 64 | Not processed | 
 85 | **Joltik** | 80 | 64 | Not processed | 
