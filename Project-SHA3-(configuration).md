@@ -9,7 +9,7 @@ Configuration settings for SHA-3 project in EACirc:
     0: begin counters from random value  
     1: begin counters from the value set by SEED directive
   * **SEED**  
-    initial value for couters - taken only if USE_FIXED_SEED=1
+    initial value for counters - taken only if USE_FIXED_SEED=1
   * **ALGORITHM_1**  
     algorithm to use (see [table of hash functions](SHA3-hash-functions))  
     99: random input
@@ -33,7 +33,7 @@ Configuration settings for SHA-3 project in EACirc:
 
   * **GENERATE_STREAM**  
     0: normal mode  
-    1: datastream generation mode - generate stream of hashes according to settings (used for statistical testig, e.g. Dieharder) Data will be saved to file.  
+    1: data stream generation mode - generate stream of hashes according to settings (used for statistical testing, e.g. Dieharder) Data will be saved to file.  
     _Note: This mode breaks the consistency of generators and therefore prevents the evolution from starting after finishing stream generation._
   * **STREAM_SIZE**  
     0: generate unlimited stream (is sent to cout instead of file)  
