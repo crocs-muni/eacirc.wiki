@@ -10,7 +10,7 @@ This project analyses security of candidate SHA-3 hash functions. Several usage 
     _Note: Test vector is never created from 2 different hash outputs. If there is not enough data in already generated digest, warning of trashed data is issued and new hash is computed._
 * plaintext types  
   * **210** (SHA3_COUNTER)  
-    Hashed plaintext is one 4-byte counter ( _unsigned long_), incremeted by 1 for each test vector. Initial counter value is generted randomly.
+    Hashed plaintext is one 4-byte counter ( _unsigned long_), incremented by 1 for each test vector. Initial counter value is generated randomly.
 
 ## Developer documentation
 
@@ -18,7 +18,7 @@ According to SHA-3 competition specification, all candidate algorithms must supp
 
 The project functionality is separated into several files:
   * **Sha3Project**  
-    Main project file, implenets public IProject interface and several usage types.
+    Main project file, implements public IProject interface and several usage types.
   * **Sha3Constants**  
     This file contains all the SHA-3 specific constants and declares public pointer to SHA-3-specific settings ( _pSha3Settings_). Should be included by all project files.
   * **Hasher**  
