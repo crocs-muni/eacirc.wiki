@@ -49,7 +49,9 @@ The EACirc framework consists of main application and several supporting tools a
 * [**Project eStream**](wiki/Project-eStream)  
   Security of eStream ciphers.
 * [**Project SHA-3**](wiki/Project-SHA3)  
-  Security of SHA-3 hash candidates. Project yet to be added.
+  Security of SHA-3 hash candidates.
+* [**Project CAESAR**](wiki/Project-CAESAR)  
+  Security of authenticated encryption candidates.
 * [**Project Files**](wiki/Project-Files)  
   Creating test vectors from external files.
 
