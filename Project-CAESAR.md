@@ -1,20 +1,5 @@
 This project analyses the security of authenticated encryption candidates from the CAESAR competition (Competition for Authenticated Encryption: Security, Applicability, and Robustness). For more information on CAESAR candidates and competition background, see the [official CAESAR competition webpage](http://competitions.cr.yp.to/caesar.html).
 
-	
-CAESAR call for submissions, final (2014.01.27)
-
-2014.04.26 update: The software deadline is moved to 2014.05.15 23:59 GMT.
-
-2014.04.11 update: The software deadline is moved to 2014.04.30 23:59 GMT.
-
-CAESAR (Competition for Authenticated Encryption: Security, Applicability, and Robustness) will identify a portfolio of authenticated ciphers that (1) offer advantages over AES-GCM and (2) are suitable for widespread adoption. Cryptographic algorithm designers are invited to submit proposals of authenticated ciphers to CAESAR. All proposals will be made public for evaluation.
-
-Deadlines
-
-First-round submission PDF files must be received by caesar-submissions at competitions.cr.yp.to between 2014.02.01 and 2014.03.15 23:59 GMT. This email must have subject line precisely round 1 submission: NAME where NAME is replaced by the cipher name. After 2014.03.15 the CAESAR secretary will publish all first-round submissions received, except that the CAESAR secretary may eliminate submissions that do not meet requirements stated in this call.
-
-Reference software implementations must be received by caesar-submissions at competitions.cr.yp.to between 2014.02.01 and 2014.04.15 23:59 GMT. This email must have subject line precisely round 1 software: NAME where NAME is replaced by the cipher name. The CAESAR secretary may eliminate any submission that does not comply with the reference implementation requirements or other requirements stated in this call.
-
 An authenticated cipher is a function with five byte-string inputs and one byte-string output. The five inputs are a variable-length plaintext, variable-length associated data, a fixed-length secret message number, a fixed-length public message number, and a fixed-length key. The output is a variable-length ciphertext.
 
 ## Project configuration
