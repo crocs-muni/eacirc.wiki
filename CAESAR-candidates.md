@@ -179,4 +179,4 @@ Num | Candidate | Key length | Max tag length | Status | Notes | Folder
 172 | **Wheesht** | 512 | 256 | Not processed | | wheeshtv1mr3fr1t256
 173 | **Wheesht** | 512 | 256 | Not processed | | wheeshtv1mr3fr3t256
 174 | **Wheesht** | 512 | 256 | Not processed | | wheeshtv1mr5fr7t256
-175 | **YAES** | 128 | 128 | Not processed | yaes128v2
+175 | **YAES** | 128 | 128 | Not processed | | yaes128v2
