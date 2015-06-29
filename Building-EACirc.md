@@ -14,9 +14,9 @@ To set debug or release mode for build please use standard CMake macro for it, i
 
 By default all targets builds (3rd party libs, EACirc, all projects, Oneclick). If you don't want or don't need to build any project or Oneclick there is a CMake option for it called `BUILD_<TARGET>`, ie. `BUILD_CAESAR`, `BUILD_SHA3`, `BUILD_ESTREAM`, `BUILD_ONECLICK`. You can turn on/off this option in cmake-gui or ccmake during configuration.
 
-The output files are build to the `run directory` along with their configuration files.
+The EACirc output files are build to the `run directory` along with their configuration files, ie `<build_dir>/run`. Oneclick is build into `oneclick run directory`, ie `<build_dir>/oneclick/run`.
 
-The `test` target runs EACirc binary in the run directory as `./eacirc -log -test`.
+The `test` target runs EACirc binary in the run directory as `./eacirc -test` but does not preserve output. To view and preserve output from tests run `check` target instead.
 
 ## Building example
 
@@ -40,6 +40,10 @@ Some useful notes:
 * clang-3.4+ (clang-3.5+ for building Oneclick)
 * msvc12 (Microsoft Visual Studio 2013)
 * almost any with good c++11 support
+
+## Microsoft Visual Studio notes
+Change working directory of eacirc and oneclick targets to target directory for all configurations
+Select eacirc target. Go to `Project->Properties->Debugging`, change `Configuration` to `All Configurations`. Set `Working Directory` to `$(TargetDir)`. For oneclick target do the same.
 
 ## Target dependency graph
 ![Dependencies](https://github.com/crocs-muni/EACirc/wiki/img/build-dependency.png)
