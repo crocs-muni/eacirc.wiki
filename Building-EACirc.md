@@ -41,6 +41,9 @@ Some useful notes:
 * msvc12 (Microsoft Visual Studio 2013)
 * almost any with good c++11 support
 
+## Building CUDA
+See [[CUDA-support]].
+
 ## Microsoft Visual Studio notes
 Change working directory of eacirc and oneclick targets to target directory for all configurations
 Select eacirc target. Go to `Project->Properties->Debugging`, change `Configuration` to `All Configurations`. Set `Working Directory` to `$(TargetDir)`. For oneclick target do the same.
