@@ -48,5 +48,7 @@ See [[CUDA-support]].
 Change working directory of eacirc and oneclick targets to target directory for all configurations
 Select eacirc target. Go to `Project->Properties->Debugging`, change `Configuration` to `All Configurations`. Set `Working Directory` to `$(TargetDir)`. For oneclick target do the same.
 
+Getting the OpenSSL to link can be quite involved, check the tutorials at [P-NAND-Q](http://p-nand-q.com/programming/windows/building_openssl_with_visual_studio_2013.html)
+
 ## Target dependency graph
 ![Dependencies](https://github.com/crocs-muni/EACirc/wiki/img/build-dependency.png)
