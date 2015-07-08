@@ -46,16 +46,16 @@ Num | Candidate | Key length | Max tag length | Status | Notes | Folder
 38 | **Ascon** | 128 | 128 | Ok | | ascon128v1
 39 | **Ascon** | 96 | 96 | Ok | | ascon96v1
 40 | **Calico** | 384 | 64 | Ok | | calicov8
-41 | **CBA** | 128 | 32 | Ok | | cba1
-42 | **CBA** | 256 | 96 | Ok | | cba10
-43 | **CBA** | 128 | 32 | Ok | | cba2
-44 | **CBA** | 128 | 64 | Ok | | cba3
-45 | **CBA** | 128 | 64 | Ok | | cba4
-46 | **CBA** | 128 | 64 | Ok | | cba5
-47 | **CBA** | 128 | 96 | Ok | | cba6
-48 | **CBA** | 128 | 96 | Ok | | cba7
-49 | **CBA** | 128 | 96 | Ok | | cba8
-50 | **CBA** | 192 | 64 | Ok | | cba9
+41 | **CBA** | 128 | 32 | Ok, needs OpenSSL | | cba1
+42 | **CBA** | 256 | 96 | Ok, needs OpenSSL | | cba10
+43 | **CBA** | 128 | 32 | Ok, needs OpenSSL | | cba2
+44 | **CBA** | 128 | 64 | Ok, needs OpenSSL | | cba3
+45 | **CBA** | 128 | 64 | Ok, needs OpenSSL | | cba4
+46 | **CBA** | 128 | 64 | Ok, needs OpenSSL | | cba5
+47 | **CBA** | 128 | 96 | Ok, needs OpenSSL | | cba6
+48 | **CBA** | 128 | 96 | Ok, needs OpenSSL | | cba7
+49 | **CBA** | 128 | 96 | Ok, needs OpenSSL | | cba8
+50 | **CBA** | 192 | 64 | Ok, needs OpenSSL | | cba9
 51 | **AES-CMCC** | 640 | 16 | Ok | | cmcc22v1
 52 | **AES-CMCC** | 640 | 16 | Ok | | cmcc24v1
 53 | **AES-CMCC** | 640 | 32 | Ok | | cmcc42v1
@@ -65,14 +65,14 @@ Num | Candidate | Key length | Max tag length | Status | Notes | Folder
 58 | **Deoxys** | 256 | 128 | Ok | | deoxyseq256128v1
 59 | **Deoxys** | 128 | 128 | Ok | | deoxysneq128128v1
 60 | **Deoxys** | 256 | 128 | Ok | | deoxysneq256128v1
-61 | **ELmD** | 128 | 320 | Ok | | elmd1000v1
-62 | **ELmD** | 128 | 192 | Ok | | elmd1001v1
-63 | **ELmD** | 128 | 4416 | Ok | | elmd101270v1
-64 | **ELmD** | 128 | 4288 | Ok | | elmd101271v1
-65 | **ELmD** | 128 | 320 | Ok | | elmd500v1
-66 | **ELmD** | 128 | 192 | Ok | | elmd501v1
-67 | **ELmD** | 128 | 4416 | Ok | | elmd51270v1
-68 | **ELmD** | 128 | 4288 | Ok | | elmd51271v1
+61 | **ELmD** | 128 | 320 | Ok, needs OpenSSL | | elmd1000v1
+62 | **ELmD** | 128 | 192 | Ok, needs OpenSSL | | elmd1001v1
+63 | **ELmD** | 128 | 4416 | Ok, needs OpenSSL | | elmd101270v1
+64 | **ELmD** | 128 | 4288 | Ok, needs OpenSSL | | elmd101271v1
+65 | **ELmD** | 128 | 320 | Ok, needs OpenSSL | | elmd500v1
+66 | **ELmD** | 128 | 192 | Ok, needs OpenSSL | | elmd501v1
+67 | **ELmD** | 128 | 4416 | Ok, needs OpenSSL | | elmd51270v1
+68 | **ELmD** | 128 | 4288 | Ok, needs OpenSSL | | elmd51271v1
 69 | **Enchilada** | 256 | 256 | Ok | | enchilada128v1
 70 | **Enchilada** | 256 | 128 | Not compiling | | enchilada256v1
 71 | **HS1-SIV** | 256 | 256 | Ok | | hs1sivhiv1
