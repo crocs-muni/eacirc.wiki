@@ -1,4 +1,4 @@
-EACirc provides a version of gate circuit that is capable of running on CUDA devices. EACirc must be compiled with special settings to enable CUDA support. The CUDA-enabled binary can run considerably faster. To run the accelerated computation you need s special GPU supporting CUDA (basically any modern nVIDIA GPU). The minimal supported GPU architecture is Fermi.
+EACirc provides a version of gate circuit that is capable of running on CUDA devices. EACirc must be compiled with special settings to enable CUDA support. The CUDA-enabled binary can run considerably faster. To run the accelerated computation you need s special GPU supporting CUDA (basically any modern nVIDIA GPU). The minimal supported GPU architecture is Fermi. Note that CUDA is capable of running **only on x64 machines**.
 
 ## Building
 * Prerequisites: Properly installed CUDA version 7 or newer, directory `<CUDA>/bin` must be added in PATH environment variable. To download the CUDA SDK visit https://developer.nvidia.com/cuda-downloads
