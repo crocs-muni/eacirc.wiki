@@ -33,7 +33,7 @@ Num | Candidate | Key length | Max tag length | Status | Notes | Folder
 25 | **POET** | 128 | 128 | Ok | | aes128poetv1aes4
 26 | **AVALANCHE** | 448 | 384 | Not compiling | | aes192avalanchev1
 27 | **AVALANCHE** | 518 | 384 | Not compiling | | aes256avalanchev1
-28 | **AES-CPFB** | 256 | 128 | Ok | | aes256cpfbv1
+28 | **AES-CPFB** | 256 | 128 | Not compiling | | aes256cpfbv1
 29 | **AES-GCM** | 256| 128 | Ok | | aes256gcmv1
 30 | **AES-OTR** | 256 | 128 | Ok | | aes256otrpv1
 31 | **AES-OTR** | 256 | 128 | Ok | | aes256otrsv1
