@@ -12,7 +12,7 @@
 [Evaluators](Evaluators)  
 [CUDA support](CUDA-support)  
 [Testing](Testing-EACirc)  
-[Known Bugs](Known-Bugs)  
+[Known bugs](Known-bugs)  
 [Third party libraries](Third-party-libraries)  
 [I/O-Files structure](Program-files-structure)  
 
