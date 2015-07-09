@@ -40,6 +40,8 @@ The EACirc framework consists of main application and several supporting tools a
   Details of CUDA support for evaluating circuits.
 * [**Testing EACirc**](wiki/Testing-EACirc)  
   Build-in self-tests using Catch testing framework.
+* [**Known bugs**](wiki/Known-bugs)
+  Bugs we know about but will not fix in foreseeable future.
 * [**Third party libraries**](wiki/Third-party-libraries)  
   Description, licence and credits of used third-party libraries.
 * [**Input/Output files structure**](wiki/Program-files-structure)  
