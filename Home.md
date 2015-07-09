@@ -61,7 +61,7 @@ The EACirc framework consists of main application and several supporting tools a
 * **Scripts**  
   Supporting script: downloading and processing results.
 * [**Automation tools**](wiki/Automation-tools)  
-  Notes for running the project on LaBAK's BOINC server.
+  Oneclick documentation easing running multiple computations on CRoCS BOINC server.
 * [**Published work**](http://crcs.cz/wiki/doku.php?id=public:research:eacirc:papers)  
   Published papers and presentations about EACirc.
 
