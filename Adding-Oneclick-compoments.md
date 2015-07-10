@@ -4,6 +4,7 @@ Follow instructions bellow if you wish to add support for new EACirc project.
 ## Currently implemented projects
 *  **eStream**  
 *  **SHA-3**  
+*  **CAESAR**
 
 _Note: Add project name here if you implement support for it. Thank you._
 
