@@ -16,7 +16,7 @@ $mech->field('delay_bound' , '100000');_
 
 **Values set on BOINC:** 
 * **command_line**  
--log2file -c FILE_0  
+-c FILE_0  
 * **clone_limit**  
 0  
 * **delay_bound**  
