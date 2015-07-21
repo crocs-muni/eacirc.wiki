@@ -36,9 +36,9 @@ Configuration settings for eStream project in EACirc:
     5: five bits flipped for each vector  
     6: first half is random, second is identical to the first but for one bitflip
   * **KEY_TYPE**  
-    key content for ciphers (see plaintext types)
+    key content for ciphers (see plaintext types 0-3)
   * **IV_TYPE**  
-    initialization vector content for ciphers (see plaintext types)
+    initialization vector content for ciphers (see plaintext types 0-3)
   * **GENERATE_STREAM**  
     0: normal mode  
     1: datastream generation mode - generate stream of ciphertexts according to settings (used for statistical testig, e.g. Dieharder) Data will be saved to file.  
