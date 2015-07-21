@@ -33,7 +33,7 @@ Configuration settings for eStream project in EACirc:
     2: stream of random data  
     3: stream of biased random data  
     4: counter incremented by one for each vector  
-    5: five bits flipped for each vector  
+    5: five bits flipped for each vector - input is vector of one's, with 5 bits flipped to zero on random positions.
     6: first half is random, second is identical to the first but for one bitflip
   * **KEY_TYPE**  
     key content for ciphers (see plaintext types 0-3)
