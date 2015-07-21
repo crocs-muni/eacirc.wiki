@@ -18,7 +18,9 @@ When you need implement support for new project in Oneclick you will need to add
 ### Changes in code
 Into file _OneclickConstants.h_, in section Project specific constants, add project related constants. Namely you need to add constant with human-readable name of the project, path to project's algorithm setting in EACirc configuration file and path to project's rounds setting in EACirc configuration file.  
 
-Then you need to add case for project into method setAlgorithmSpecifics located in _OneclickConstants.cpp_. Added part of the code should set given variables: projectName and algorithmName. Then should set values in given DOM object: algorithmConstant and rounds at correct paths in configuration file. See comments and documentation in source code for further instructions. There are already two implemented projects, let yourself be inspired by them :)
+Then you need to add case for project into method setAlgorithmSpecifics located in _OneclickConstants.cpp_. Added part of the code should set given variables: projectName and algorithmName. Code after CASE clause sets algorithm constant and rounds in given DOM object. Algorithm and rounds settings are specific for every project, paths to these settings are obtained through methods getProjectAlgorithmPath and getProjectRoundPath in _OneclickConstants.cpp_. When adding new project, modify these methods too. 
+
+See comments and documentation in source code for further instructions. There are already three implemented projects, let yourself be inspired by them :)
 
 # Adding BOINC application constant
 Change this if BOINC application constants change, or more applications are needed.
