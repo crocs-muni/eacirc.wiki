@@ -87,17 +87,17 @@ Num | Candidate | Key length | Max tag length | Status | Notes | Folder
 80 | **SCREAM** | 128 | 128 | Ok | | iscream12v2
 81 | **SCREAM** | 128 | 128 | Ok | | iscream14v1
 82 | **SCREAM** | 128 | 128 | Ok | | iscream14v2
-83 | **Joltik** | 128 | 64 | Not processed | | joltikeq12864v1
-84 | **Joltik** | 64 | 64 | Not processed | | joltikeq6464v1
-85 | **Joltik** | 80 | 64 | Not processed | | joltikeq8048v1
-86 | **Joltik** | 96 | 64 | Not processed | | joltikeq9696v1
-87 | **Joltik** | 128 | 64 | Not processed | | joltikneq12864v1
-88 | **Joltik** | 64 | 64 | Not processed | | joltikneq6464v1
-89 | **Joltik** | 80 | 64 | Not processed | | joltikneq8048v1
-90 | **Joltik** | 96 | 64 | Not processed | | joltikneq9696v1
-91 | **Julius** | 128 | 256 | Not processed | | juliusv1draft
-92 | **Ketje** | 96 | 96 | Not processed | | ketjejrv1
-93 | **Ketje** | 128 | 128 | Not processed | | ketjesrv1
+83 | **Joltik** | 128 | 64 | Ok | | joltikeq12864v1
+84 | **Joltik** | 64 | 64 | Ok | | joltikeq6464v1
+85 | **Joltik** | 80 | 64 | Ok | | joltikeq8048v1
+86 | **Joltik** | 96 | 64 | Ok | | joltikeq9696v1
+87 | **Joltik** | 128 | 64 | Ok | | joltikneq12864v1
+88 | **Joltik** | 64 | 64 | Ok | | joltikneq6464v1
+89 | **Joltik** | 80 | 64 | Ok | | joltikneq8048v1
+90 | **Joltik** | 96 | 64 | Ok | | joltikneq9696v1
+91 | **Julius** | 128 | 256 | Not compiling, AES inclusion problems | | juliusv1draft
+92 | **Ketje** | 96 | 96 | Ok | | ketjejrv1
+93 | **Ketje** | 128 | 128 | Ok | | ketjesrv1
 94 | **KIASU** | 128 | 128 | Not processed | | kiasueq128v1
 95 | **KIASU** | 128 | 128 | Not processed | | kiasuneq128v1
 96 | **LAC** | 80 | 64 | Not processed | | lacv1
@@ -154,10 +154,10 @@ Num | Candidate | Key length | Max tag length | Status | Notes | Folder
 147 | **Raviyoyla** | 256 | 512 | Not processed | | raviyoylav1
 148 | **Keyak** | 128 | 128 | Not processed | | riverkeyakv1
 149 | **Sablier** | 80 | 32 | Not processed | | sablierv1
-150 | **SCREAM** | 128 | 128 | Not processed | | scream10v1
-151 | **SCREAM** | 128 | 128 | Not processed | | scream10v2
-152 | **SCREAM** | 128 | 128 | Not processed | | scream12v1
-153 | **SCREAM** | 128 | 128 | Not processed | | scream12v2
+150 | **SCREAM** | 128 | 128 | Ok | | scream10v1
+151 | **SCREAM** | 128 | 128 | Ok | | scream10v2
+152 | **SCREAM** | 128 | 128 | Ok | | scream12v1
+153 | **SCREAM** | 128 | 128 | Ok | | scream12v2
 154 | **Keyak** | 128 | 128 | Not processed | | seakeyakv1
 155 | **SHELL** | 128 | 128 | Not processed | | shellaes128v1d4n64
 156 | **SHELL** | 128 | 128 | Not processed | | shellaes128v1d4n80
