@@ -2,7 +2,7 @@
 --
 [Building notes](Building-EACirc)  
 [Running notes](Running-EACirc)  
-[Recommencing cpomputation](Recommencing-computation)  
+[Recommencing computation](Recommencing-computation)  
 
 --  
 [Framework components](Framework-components)  
