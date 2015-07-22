@@ -15,7 +15,7 @@ Configuration settings for CAESAR project in EACirc:
   * **AD_LENGTH**  
     number of bytes used as associated data
   * **PLAINTEXT_TYPE**  
-    structure of the plaintext used
+    structure of the plaintext used  
     0: zeroes - binary zeroes  
     1: random - random stream  
     2: counter - zero-initialized counter incremented by 1
