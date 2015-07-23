@@ -24,4 +24,5 @@
 
 --
 [Automation tools](Automation-tools)  
+[Statistical batteries](Statistical-baterries)
 [Related work](http://crcs.cz/wiki/doku.php?id=public:research:main#crypto_primitives_eacirc)
