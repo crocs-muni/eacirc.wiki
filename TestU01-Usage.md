@@ -48,4 +48,5 @@ Results of computations will be saved in **OUTPUT_DIRECTORY** and for each binar
     OUTPUT_DIRECTORY=./TestU01_results/
     OUTPUT_LOG_SUFFIX=_testu01.log    
 
-
+### Notes
+_For additional information see documentation and comments inside source codes._
