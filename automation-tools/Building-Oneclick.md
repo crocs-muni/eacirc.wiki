@@ -1,4 +1,4 @@
-Note: It is recommended to build Oneclick using EACirc build system based on CMake. For more details, see [EACirc building notes](../Building-EACirc)
+Note: It is recommended to build Oneclick using EACirc build system based on CMake. For more details, see [EACirc building notes](Building-EACirc)
 
 _Note: instructions bellow are no longer in use, project files are no longer part of the repo. Use cmake._
 
