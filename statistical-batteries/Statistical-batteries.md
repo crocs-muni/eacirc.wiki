@@ -2,10 +2,10 @@
 
 * **NIST Statistical Test Suite**  
   * [Overview](NIST-Statistical-Test-Suite)
-  * [Usage on Centaur](nist-sts-usage)
+  * [Usage on Centaur](NIST-STS-Usage)
 * **Dieharder**  
-  * [Overview](dieharder)
-  * [Usage on Centaur](dieharder-usage)
+  * [Overview](Dieharder)
+  * [Usage on Centaur](Dieharder-Usage)
 * **TestU01**  
-  * [Overview](testu01)
-  * [Usage on Centaur](testu01-usage)
+  * [Overview](TestU01)
+  * [Usage on Centaur](TestU01-Usage)
