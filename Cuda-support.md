@@ -1,8 +1,8 @@
 EACirc provides a version of gate circuit that is capable of running on CUDA devices. EACirc must be compiled with special settings to enable CUDA support. The CUDA-enabled binary can run considerably faster. To run the accelerated computation you need s special GPU supporting CUDA (basically any modern nVIDIA GPU). The minimal supported GPU architecture is Fermi. Note that CUDA is capable of running **only on x64 machines**.
 
 ## Building
-* Prerequisites: Properly installed CUDA version 7 or newer, directory `<CUDA>/bin` must be added in PATH environment variable. To download the CUDA SDK visit https://developer.nvidia.com/cuda-downloads
-* Enable CUDA support: When CMake detects CUDA (usually done automatically when CUDA is in PATH), a CMake option `BUILD_CUDA` becomes available. If this option is chosen then the compiled binary will be capable of running on CUDA devices.
+* Prerequisites: Properly installed CUDA version 7 or newer. To download the CUDA SDK visit https://developer.nvidia.com/cuda-downloads
+* Enable CUDA support: When CMake detects CUDA (usually done automatically when CUDA is properly installed), a CMake option `BUILD_CUDA` becomes available. If this option is chosen then the compiled binary will be capable of running on CUDA devices.
 
 ## Running
 ### Prerequisites
@@ -11,7 +11,7 @@ EACirc provides a version of gate circuit that is capable of running on CUDA dev
 
 ### Configuration
 * Enable CUDA (option `EACIRC/CUDA/ENABLED` is set to `1`).
-* Use gate circuit backend (option `EACIRC/MAIN/CIRCUIT_REPRESENTATION` is set to `1`).
+* Use [[Gate 2]] circuit backend (option `EACIRC/MAIN/CIRCUIT_REPRESENTATION` is set to `3`).
 * Disable circuit memory (option `EACIRC/GATE_CIRCUIT/USE_MEMORY` is set to `0`).
 * Disable JVMSim functionality (option `EACIRC/GA_CIRCUIT/ALLOWED_FUNCTIONS/FNC_JVM` is set to `0`).
 * Parameter `EACIRC/TEST_VECTORS/SET_SIZE` should be at least `32000` (any other number will do, but a multiple of cuda block size is the most effective).
