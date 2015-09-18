@@ -27,9 +27,11 @@ Supported command line parameters for EACirc.
   _Note: Enabling logging during testing might be helpful._
 
 ## EACirc performance
-If you use EACirc, you can expect these runtimes for experiments.
+If you use EACirc, you can expect these runtimes for experiments (measured on laboratory's Core2Duo processors).
 
 * 1 execution on CPU with 1k test vectors and 30k generations: **0.5-1 minute**.
 * 1 execution on GPU with 32k test vectors and 30k generations: **1 minute**.
 
 Running time is linearly dependent on generations count (so change from 30k to 300k means 10 times more time). But GPU version is not linearly dependent on test vectors count (128k TV is just 3 times slower than 32k TV). Also GPU version is not much affected to individuals count (10 individuals needs just 10 % more time than 1 individual). CPU version is linearly dependent on each settings.
+
+Our laboratory computers can execute 600 to 1000 CPU minutes in hour.
