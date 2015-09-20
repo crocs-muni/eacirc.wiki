@@ -22,5 +22,7 @@ How to process results and interpret them, described post-processors.
 Described output files and their location and how to change default directories.
 * **[Adding Oneclick compoments](Adding-Oneclick-compoments)**  
 How to add or modify Oneclick code.
+* **[Oneclick@Centaur](Oneclick@Centaur)**  
+Result processing directly at server. No need for downloading.
 * **[Additional libraries and dependencies](Additional-libraries-and-dependencies)**  
 Third party libraries used in project, dependency on EACirc project.
