@@ -98,67 +98,67 @@ Num | Candidate | Key length | Max tag length | Status | Notes | Folder
 91 | **Julius** | 128 | 256 | Not compiling, AES inclusion problems | | juliusv1draft
 92 | **Ketje** | 96 | 96 | Ok | | ketjejrv1
 93 | **Ketje** | 128 | 128 | Ok | | ketjesrv1
-94 | **KIASU** | 128 | 128 | Not processed | | kiasueq128v1
-95 | **KIASU** | 128 | 128 | Not processed | | kiasuneq128v1
-96 | **LAC** | 80 | 64 | Not processed | | lacv1
-97 | **Keyak** | 128 | 128 | Not processed | | lakekeyakv1
+94 | **KIASU** | 128 | 128 | Ok | | kiasueq128v1
+95 | **KIASU** | 128 | 128 | Ok | | kiasuneq128v1
+96 | **LAC** | 80 | 64 | Ok | | lacv1
+97 | **Keyak** | 128 | 128 | Ok | | lakekeyakv1
 98 | **SILC** | 80 | 32 | Not processed | | led80n6silcv1
-99 | **Minalpher** | 128 | 384 | Not processed | | minalpherv1
-100 | **MORUS** | 128 | 128 | Not processed | | morus1280128v1
-101 | **MORUS** | 256 | 128 | Not processed | | morus1280256v1
-102 | **MORUS** | 128 | 128 | Not processed | | morus640128v1
-103 | **NORX** | 128 | 128 | Not processed | | norx3241v1
-104 | **NORX** | 128 | 128 | Not processed | | norx3261v1
-105 | **NORX** | 256 | 256 | Not processed | | norx6441v1
-106 | **NORX** | 256 | 256 | Not processed | | norx6444v1
-107 | **NORX** | 256 | 256 | Not processed | | norx6461v1
-108 | **Keyak** | 128 | 128 | Not processed | | oceankeyakv1
-109 | **OMD** | 128 | 128 | Not processed | | omdsha256k128n96tau128v1
-110 | **OMD** | 128 | 64 | Not processed | | omdsha256k128n96tau64v1
-111 | **OMD** | 128 | 96 | Not processed | | omdsha256k128n96tau96v1
-112 | **OMD** | 128 | 64 | Not processed | | omdsha256k192n104tau128v1
-113 | **OMD** | 256 | 160 | Not processed | | omdsha256k256n104tau160v1
-114 | **OMD** | 256 | 256 | Not processed | | omdsha256k256n248tau256v1
-115 | **OMD** | 256 | 256 | Not processed | | omdsha512k128n128tau128v1
-116 | **OMD** | 256 | 256 | Not processed | | omdsha512k256n256tau256v1
-117 | **OMD** | 512 | 256 | Not processed | | omdsha512k512n256tau256v1
-118 | **PAEQ** | 128 | 128 | Not processed | | paeq128
-119 | **PAEQ** | 128 | 512 | Not processed | | paeq128t
-120 | **PAEQ** | 128 | 512 | Not processed | | paeq128tnm
-121 | **PAEQ** | 160 | 160 | Not processed | | paeq160
-122 | **PAEQ** | 64 | 64 | Not processed | | paeq64
-123 | **PAEQ** | 80 | 80 | Not processed | | paeq80
-124 | **π-Cipher** | 96 | 256 | Not processed | | pi16cipher096v1
-125 | **π-Cipher** | 128 | 256 | Not processed | | pi16cipher128v1
-126 | **π-Cipher** | 128 | 512 | Not processed | | pi32cipher128v1
-127 | **π-Cipher** | 256 | 512 | Not processed | | pi32cipher256v1
-128 | **π-Cipher** | 128 | 1024 | Not processed | | pi64cipher128v1
-129 | **π-Cipher** | 256 | 1024 | Not processed | | pi64cipher256v1
-130 | **π-Cipher** | 256 | 512 | Not processed | | pi64cipher256v1oneround
-131 | **π-Cipher** | 256 | 512 | Not processed | | pi64cipher256v1tworounds
-132 | **POLAWIS** | ? | ? | Not processed | | polawisv1
-133 | **PAES** | 128 | 128 | Not processed | | ppaev11
+99 | **Minalpher** | 128 | 384 | Ok | | minalpherv1
+100 | **MORUS** | 128 | 128 | Ok | | morus1280128v1
+101 | **MORUS** | 256 | 128 | Ok | | morus1280256v1
+102 | **MORUS** | 128 | 128 | Ok | | morus640128v1
+103 | **NORX** | 128 | 128 | Ok | | norx3241v1
+104 | **NORX** | 128 | 128 | Ok | | norx3261v1
+105 | **NORX** | 256 | 256 | Ok | | norx6441v1
+106 | **NORX** | 256 | 256 | Ok | | norx6444v1
+107 | **NORX** | 256 | 256 | Ok | | norx6461v1
+108 | **Keyak** | 128 | 128 | Ok | | oceankeyakv1
+109 | **OMD** | 128 | 128 | Ok | | omdsha256k128n96tau128v1
+110 | **OMD** | 128 | 64 | Ok | | omdsha256k128n96tau64v1
+111 | **OMD** | 128 | 96 | Ok | | omdsha256k128n96tau96v1
+112 | **OMD** | 128 | 64 | Ok | | omdsha256k192n104tau128v1
+113 | **OMD** | 256 | 160 | Ok | | omdsha256k256n104tau160v1
+114 | **OMD** | 256 | 256 | Ok | | omdsha256k256n248tau256v1
+115 | **OMD** | 256 | 256 | Ok | | omdsha512k128n128tau128v1
+116 | **OMD** | 256 | 256 | Ok | | omdsha512k256n256tau256v1
+117 | **OMD** | 512 | 256 | Ok | | omdsha512k512n256tau256v1
+118 | **PAEQ** | 128 | 128 | Ok | | paeq128
+119 | **PAEQ** | 128 | 512 | Ok | | paeq128t
+120 | **PAEQ** | 128 | 512 | Ok | | paeq128tnm
+121 | **PAEQ** | 160 | 160 | Ok | | paeq160
+122 | **PAEQ** | 64 | 64 | Ok | | paeq64
+123 | **PAEQ** | 80 | 80 | Ok | | paeq80
+124 | **π-Cipher** | 96 | 256 | Ok | | pi16cipher096v1
+125 | **π-Cipher** | 128 | 256 | Ok | | pi16cipher128v1
+126 | **π-Cipher** | 128 | 512 | Ok | | pi32cipher128v1
+127 | **π-Cipher** | 256 | 512 | Ok | | pi32cipher256v1
+128 | **π-Cipher** | 128 | 1024 | Ok | | pi64cipher128v1
+129 | **π-Cipher** | 256 | 1024 | Ok | | pi64cipher256v1
+130 | **π-Cipher** | 256 | 512 | Ok | | pi64cipher256v1oneround
+131 | **π-Cipher** | 256 | 512 | Ok | | pi64cipher256v1tworounds
+132 | **POLAWIS** | ? | ? | Not compiling | does not follow API | polawisv1
+133 | **PAES** | 128 | 128 | Decryption fail | | ppaev11
 134 | **SILC** | 80 | 32 | Not processed | | present80n6silcv1
-135 | **PRIMATEs** | 240 | 352 | Not processed | | primatesv1ape120
-136 | **PRIMATEs** | 160 | 232 | Not processed | | primatesv1ape80
-137 | **PRIMATEs** | 120 | 120 | Not processed | | primatesv1gibbon120
-138 | **PRIMATEs** | 80 | 80 | Not processed | | primatesv1gibbon80
-139 | **PRIMATEs** | 120 | 120 | Not processed | | primatesv1hanuman120
-140 | **PRIMATEs** | 80 | 80 | Not processed | | primatesv1hanuman80
-141 | **Prøst** | 128 | 256 | Not processed | | proest128apev1
-142 | **Prøst** | 256 | 384 | Not processed | | proest128copav1
-143 | **Prøst** | 256 | 384 | Not processed | | proest128otrv1
-144 | **Prøst** | 256 | 512 | Not processed | | proest256apev1
-145 | **Prøst** | 512 | 768 | Not processed | | proest256copav1
-146 | **Prøst** | 512 | 768 | Not processed | | proest256otrv1
-147 | **Raviyoyla** | 256 | 512 | Not processed | | raviyoylav1
-148 | **Keyak** | 128 | 128 | Not processed | | riverkeyakv1
-149 | **Sablier** | 80 | 32 | Not processed | | sablierv1
+135 | **PRIMATEs** | 240 | 352 | Ok | | primatesv1ape120
+136 | **PRIMATEs** | 160 | 232 | Ok | | primatesv1ape80
+137 | **PRIMATEs** | 120 | 120 | Ok | | primatesv1gibbon120
+138 | **PRIMATEs** | 80 | 80 | Ok | | primatesv1gibbon80
+139 | **PRIMATEs** | 120 | 120 | Ok | | primatesv1hanuman120
+140 | **PRIMATEs** | 80 | 80 | Ok | | primatesv1hanuman80
+141 | **Prøst** | 128 | 256 | Ok | | proest128apev1
+142 | **Prøst** | 256 | 384 | Ok | | proest128copav1
+143 | **Prøst** | 256 | 384 | Ok | | proest128otrv1
+144 | **Prøst** | 256 | 512 | Ok | | proest256apev1
+145 | **Prøst** | 512 | 768 | Ok | | proest256copav1
+146 | **Prøst** | 512 | 768 | Ok | | proest256otrv1
+147 | **Raviyoyla** | 256 | 512 | Ok | | raviyoylav1
+148 | **Keyak** | 128 | 128 | Ok | | riverkeyakv1
+149 | **Sablier** | 80 | 32 | Ok | | sablierv1
 150 | **SCREAM** | 128 | 128 | Ok | | scream10v1
 151 | **SCREAM** | 128 | 128 | Ok | | scream10v2
 152 | **SCREAM** | 128 | 128 | Ok | | scream12v1
 153 | **SCREAM** | 128 | 128 | Ok | | scream12v2
-154 | **Keyak** | 128 | 128 | Not processed | | seakeyakv1
+154 | **Keyak** | 128 | 128 | Ok | | seakeyakv1
 155 | **SHELL** | 128 | 128 | Not processed | | shellaes128v1d4n64
 156 | **SHELL** | 128 | 128 | Not processed | | shellaes128v1d4n80
 157 | **SHELL** | 128 | 128 | Not processed | | shellaes128v1d5n64
