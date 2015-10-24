@@ -20,20 +20,20 @@ Num | Candidate | Key length | Max tag length | Status | Notes | Folder
 12 | **AEGIS** | 1024 | 128 | Ok | | aegis128l
 13 | **AEGIS** | 256 | 128 | Ok | | aegis256
 14 | **AVALANCHE** | 384 | 384 | Not compiling | | aes128avalanchev1
-15 | **AES-CPFB** | 128 | 128 | Not compiling | | aes128cpfbv1
+15 | **AES-CPFB** | 128 | 128 | Ok | | aes128cpfbv1
 16 | **AES-GCM** | 128 | 128 | Ok | | aes128gcmv1
 17 | **Marble** | 128 | 128 | Ok | | aes128marble4rv1
 18 | **CLOC** | 128 | 64 | Ok | | aes128n12clocv1
-19 | **SILC** | 128 | 64 | Not compiling | | aes128n12silcv1
+19 | **SILC** | 128 | 64 | Ok | | aes128n12silcv1
 20 | **CLOC** | 128 | 64 | Ok | | aes128n8clocv1
-21 | **SILC** | 128 | 64 | Not compiling | | aes128n8silcv1
+21 | **SILC** | 128 | 64 | Ok | | aes128n8silcv1
 22 | **AES-OTR** | 128 | 128 | Ok | | aes128otrpv1
 23 | **AES-OTR** | 128 | 128 | Ok | | aes128otrsv1
 24 | **POET** | 128 | 128 | Ok | | aes128poetv1aes128
 25 | **POET** | 128 | 128 | Ok | | aes128poetv1aes4
 26 | **AVALANCHE** | 448 | 384 | Not compiling | | aes192avalanchev1
 27 | **AVALANCHE** | 518 | 384 | Not compiling | | aes256avalanchev1
-28 | **AES-CPFB** | 256 | 128 | Not compiling | | aes256cpfbv1
+28 | **AES-CPFB** | 256 | 128 | Ok | | aes256cpfbv1
 29 | **AES-GCM** | 256| 128 | Ok | | aes256gcmv1
 30 | **AES-OTR** | 256 | 128 | Ok | | aes256otrpv1
 31 | **AES-OTR** | 256 | 128 | Ok | | aes256otrsv1
@@ -136,7 +136,7 @@ Num | Candidate | Key length | Max tag length | Status | Notes | Folder
 129 | **π-Cipher** | 256 | 1024 | Ok | | pi64cipher256v1
 130 | **π-Cipher** | 256 | 512 | Ok | | pi64cipher256v1oneround
 131 | **π-Cipher** | 256 | 512 | Ok | | pi64cipher256v1tworounds
-132 | **POLAWIS** | ? | ? | Not compiling | does not follow API | polawisv1
+132 | **POLAWIS** | ? | ? | Not compiling, does not follow API | | polawisv1
 133 | **PAES** | 128 | 128 | Decryption fail | | ppaev11
 134 | **SILC** | 80 | 32 | Ok | | present80n6silcv1
 135 | **PRIMATEs** | 240 | 352 | Ok | | primatesv1ape120
