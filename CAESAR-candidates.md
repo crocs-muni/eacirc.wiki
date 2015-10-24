@@ -39,8 +39,8 @@ Num | Candidate | Key length | Max tag length | Status | Notes | Folder
 31 | **AES-OTR** | 256 | 128 | Ok | | aes256otrsv1
 32 | **AES-COPA** | 128 | 128 | Ok | | aescopav1
 33 | **AES-JAMBU** | 128 | 64 | Ok | | aesjambuv1
-34 | **AEZ** | 128 | 128 | Ok | v1| aezv1
-35 | **AEZ** | 128 | 128 | Ok | v3| aezv3
+34 | **AEZ** | 128 | 128 | Ok | | aezv1
+35 | **AEZ** | 128 | 128 | Ok | | aezv3
 36 | **Artemia** | 128 | 352 | Ok | | artemia128v1
 37 | **Artemia** | 256 | 608 | Ok | | artemia256v1
 38 | **Ascon** | 128 | 128 | Ok | | ascon128v1
