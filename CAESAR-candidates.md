@@ -74,7 +74,7 @@ Num | Candidate | Key length | Max tag length | Status | Notes | Folder
 67 | **ELmD** | 128 | 4416 | Ok, needs OpenSSL | | elmd51270v1
 68 | **ELmD** | 128 | 4288 | Ok, needs OpenSSL | | elmd51271v1
 69 | **Enchilada** | 256 | 256 | Ok | | enchilada128v1
-70 | **Enchilada** | 256 | 128 | Not compiling | | enchilada256v1
+70 | **Enchilada** | 256 | 128 | Ok | | enchilada256v1
 71 | **HS1-SIV** | 256 | 256 | Ok | | hs1sivhiv1
 72 | **HS1-SIV** | 128 | 64 | Ok | | hs1sivlov1
 73 | **HS1-SIV** | 128 | 128 | Ok | | hs1sivv1
