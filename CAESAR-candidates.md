@@ -102,7 +102,7 @@ Num | Candidate | Key length | Max tag length | Status | Notes | Folder
 95 | **KIASU** | 128 | 128 | Ok | | kiasuneq128v1
 96 | **LAC** | 80 | 64 | Ok | | lacv1
 97 | **Keyak** | 128 | 128 | Ok | | lakekeyakv1
-98 | **SILC** | 80 | 32 | Not processed | | led80n6silcv1
+98 | **SILC** | 80 | 32 | Ok | | led80n6silcv1
 99 | **Minalpher** | 128 | 384 | Ok | | minalpherv1
 100 | **MORUS** | 128 | 128 | Ok | | morus1280128v1
 101 | **MORUS** | 256 | 128 | Ok | | morus1280256v1
@@ -138,7 +138,7 @@ Num | Candidate | Key length | Max tag length | Status | Notes | Folder
 131 | **π-Cipher** | 256 | 512 | Ok | | pi64cipher256v1tworounds
 132 | **POLAWIS** | ? | ? | Not compiling | does not follow API | polawisv1
 133 | **PAES** | 128 | 128 | Decryption fail | | ppaev11
-134 | **SILC** | 80 | 32 | Not processed | | present80n6silcv1
+134 | **SILC** | 80 | 32 | Ok | | present80n6silcv1
 135 | **PRIMATEs** | 240 | 352 | Ok | | primatesv1ape120
 136 | **PRIMATEs** | 160 | 232 | Ok | | primatesv1ape80
 137 | **PRIMATEs** | 120 | 120 | Ok | | primatesv1gibbon120
@@ -159,24 +159,24 @@ Num | Candidate | Key length | Max tag length | Status | Notes | Folder
 152 | **SCREAM** | 128 | 128 | Ok | | scream12v1
 153 | **SCREAM** | 128 | 128 | Ok | | scream12v2
 154 | **Keyak** | 128 | 128 | Ok | | seakeyakv1
-155 | **SHELL** | 128 | 128 | Not processed | | shellaes128v1d4n64
-156 | **SHELL** | 128 | 128 | Not processed | | shellaes128v1d4n80
-157 | **SHELL** | 128 | 128 | Not processed | | shellaes128v1d5n64
-158 | **SHELL** | 128 | 128 | Not processed | | shellaes128v1d5n80
-159 | **SHELL** | 128 | 128 | Not processed | | shellaes128v1d6n64
-160 | **SHELL** | 128 | 128 | Not processed | | shellaes128v1d6n80
-161 | **SHELL** | 128 | 128 | Not processed | | shellaes128v1d7n64
-162 | **SHELL** | 128 | 128 | Not processed | | shellaes128v1d7n80
-163 | **SHELL** | 128 | 128 | Not processed | | shellaes128v1d8n64
-164 | **SHELL** | 128 | 128 | Not processed | | shellaes128v1d8n80
-165 | **Silver** | 128 | 128 | Not processed | | silverv1
-166 | **STRIBOB** | 192 | 128 | Not processed | | stribob192r1
-167 | **Tiaoxin** | 128 | 128 | Not processed | | tiaoxinv1
-168 | **TriviA-ck** | 128 | 128 | Not processed | | trivia0v1
-169 | **TriviA-ck** | 128 | 4194432 | Not processed | | trivia128v1
-170 | **CLOC** | 80 | 32 | Not processed | | twine80n6clocv1
-171 | **Wheesht** | 512 | 256 | Not processed | | wheeshtv1mr3fr1t128
-172 | **Wheesht** | 512 | 256 | Not processed | | wheeshtv1mr3fr1t256
-173 | **Wheesht** | 512 | 256 | Not processed | | wheeshtv1mr3fr3t256
-174 | **Wheesht** | 512 | 256 | Not processed | | wheeshtv1mr5fr7t256
-175 | **YAES** | 128 | 128 | Not processed | | yaes128v2
+155 | **SHELL** | 128 | 128 | Ok | | shellaes128v1d4n64
+156 | **SHELL** | 128 | 128 | Ok | | shellaes128v1d4n80
+157 | **SHELL** | 128 | 128 | Ok | | shellaes128v1d5n64
+158 | **SHELL** | 128 | 128 | Ok | | shellaes128v1d5n80
+159 | **SHELL** | 128 | 128 | Ok | | shellaes128v1d6n64
+160 | **SHELL** | 128 | 128 | Ok | | shellaes128v1d6n80
+161 | **SHELL** | 128 | 128 | Ok | | shellaes128v1d7n64
+162 | **SHELL** | 128 | 128 | Ok | | shellaes128v1d7n80
+163 | **SHELL** | 128 | 128 | Ok | | shellaes128v1d8n64
+164 | **SHELL** | 128 | 128 | Ok | | shellaes128v1d8n80
+165 | **Silver** | 128 | 128 | Ok | | silverv1
+166 | **STRIBOB** | 192 | 128 | Ok | | stribob192r1
+167 | **Tiaoxin** | 128 | 128 | Ok | | tiaoxinv1
+168 | **TriviA-ck** | 128 | 128 | Ok | | trivia0v1
+169 | **TriviA-ck** | 128 | 4194432 | Ok | | trivia128v1
+170 | **CLOC** | 80 | 32 | Ok | | twine80n6clocv1
+171 | **Wheesht** | 512 | 256 | Ok | | wheeshtv1mr3fr1t128
+172 | **Wheesht** | 512 | 256 | Ok | | wheeshtv1mr3fr1t256
+173 | **Wheesht** | 512 | 256 | Ok | | wheeshtv1mr3fr3t256
+174 | **Wheesht** | 512 | 256 | Ok | | wheeshtv1mr5fr7t256
+175 | **YAES** | 128 | 128 | Ok | | yaes128v2
