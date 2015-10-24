@@ -19,7 +19,7 @@ Num | Candidate | Key length | Max tag length | Status | Folder
 11 | **AEGIS** | 128 | 128 | Ok | aegis128
 12 | **AEGIS** | 1024 | 128 | Ok | aegis128l
 13 | **AEGIS** | 256 | 128 | Ok | aegis256
-14 | **AVALANCHE** | 384 | 384 | Not compiling | aes128avalanchev1
+14 | **AVALANCHE** | 384 | 384 | Nok, sigsegv while running | aes128avalanchev1
 15 | **AES-CPFB** | 128 | 128 | Ok | aes128cpfbv1
 16 | **AES-GCM** | 128 | 128 | Ok | aes128gcmv1
 17 | **Marble** | 128 | 128 | Ok | aes128marble4rv1
@@ -31,8 +31,8 @@ Num | Candidate | Key length | Max tag length | Status | Folder
 23 | **AES-OTR** | 128 | 128 | Ok | aes128otrsv1
 24 | **POET** | 128 | 128 | Ok | aes128poetv1aes128
 25 | **POET** | 128 | 128 | Ok | aes128poetv1aes4
-26 | **AVALANCHE** | 448 | 384 | Not compiling | aes192avalanchev1
-27 | **AVALANCHE** | 518 | 384 | Not compiling | aes256avalanchev1
+26 | **AVALANCHE** | 448 | 384 | Nok, sigsegv while running | aes192avalanchev1
+27 | **AVALANCHE** | 518 | 384 | Nok, sigsegv while running | aes256avalanchev1
 28 | **AES-CPFB** | 256 | 128 | Ok | aes256cpfbv1
 29 | **AES-GCM** | 256| 128 | Ok | aes256gcmv1
 30 | **AES-OTR** | 256 | 128 | Ok | aes256otrpv1
@@ -95,7 +95,7 @@ Num | Candidate | Key length | Max tag length | Status | Folder
 88 | **Joltik** | 64 | 64 | Ok | joltikneq6464v1
 89 | **Joltik** | 80 | 64 | Ok | joltikneq8048v1
 90 | **Joltik** | 96 | 64 | Ok | joltikneq9696v1
-91 | **Julius** | 128 | 256 | Not compiling, AES inclusion problems | juliusv1draft
+91 | **Julius** | 128 | 256 | Nok, AES inclusion compilation problems | juliusv1draft
 92 | **Ketje** | 96 | 96 | Ok | ketjejrv1
 93 | **Ketje** | 128 | 128 | Ok | ketjesrv1
 94 | **KIASU** | 128 | 128 | Ok | kiasueq128v1
@@ -136,8 +136,8 @@ Num | Candidate | Key length | Max tag length | Status | Folder
 129 | **π-Cipher** | 256 | 1024 | Ok | pi64cipher256v1
 130 | **π-Cipher** | 256 | 512 | Ok | pi64cipher256v1oneround
 131 | **π-Cipher** | 256 | 512 | Ok | pi64cipher256v1tworounds
-132 | **POLAWIS** | ? | ? | Not compiling, does not follow API | polawisv1
-133 | **PAES** | 128 | 128 | Decryption fail | ppaev11
+132 | **POLAWIS** | ? | ? | Nok, does not follow API, does not compile | polawisv1
+133 | **PAES** | 128 | 128 | Nok, decryption fail | ppaev11
 134 | **SILC** | 80 | 32 | Ok | present80n6silcv1
 135 | **PRIMATEs** | 240 | 352 | Ok | primatesv1ape120
 136 | **PRIMATEs** | 160 | 232 | Ok | primatesv1ape80
