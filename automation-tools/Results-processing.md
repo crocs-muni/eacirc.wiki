@@ -8,7 +8,7 @@ Application will look for errors and warnings in logs. If error is found, this i
 
 ## Implemented post-processors  
 For more information about EACirc Evaluators, refer [here](Evaluators).  
-### p - values post-processor (1)  
+### p-values post-processor (1)  
 Implemented in file _PValuePostPr.h_. Only logs are processed. File with p-values extracted from logs is created for each batch. File is stored in directory with batch results (_pValues.txt_). Another file is created for all batches, on each line is stored ratio of uniform workunits in single batch (_processed_results.txt_).  
 _Note: This is default post-processor, will be used if not specified otherwise in command-line arguments. Is compatible with EACirc Categories Evaluator (26)._
 
