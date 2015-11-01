@@ -46,4 +46,13 @@ Mutation is done both on polynomials and on terms.
 2. Remove of term is similar to add new term, depends on MUTATE_RM_TERM_STRATEGY_ONCE.
 
 ## Crossover
-TBA
+
+Current implementation allows 2 types of crossover. The basic is polynomials crossover, the second, extending the polynomials crossover is terms crossover.
+
+### Crossover of polynomials
+
+Input of crossover is pair of parent individuals, output is pair of children (because of this, we cannot use crossover to create odd count of children). The order of polynomials in parents is shuffled and then for each position in children, we get polynomial from random parent (because of the shuffled order, we take random polynomial). The another parent is used for the second child. In conclusion, the children together contains each of polynomials of parents, but distribution of polynomials source is random (e. g. child can be just shuffled parent).
+
+### Crossover of terms
+
+It is part of crossover of polynomials. For each polynomial, crossover of terms is done with probability CROSSOVER_TERM_P. We take random index inside range of both terms and we swap the parts of terms after this crossover place index.
