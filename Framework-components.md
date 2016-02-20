@@ -28,7 +28,7 @@ After including _EACglobals.h_, you have access to following resources:
     All-purpose UNBIASED random generator. Initialized at state initialization of EACirc.
   * **biasRndGen**  
     All-purpose BIASED random generator. Initialized at state initialization of EACirc.
-  * **LUTRndGen**  
+  * **lutRndGen**  
     All-purpose BIASED/UNBIASED random generator. Initialized at state initialization of EACirc.
     Randomness controled by number of ones (LUT_HW: 0 -worst, 262144 - best).  
 * **mainLogger**  
