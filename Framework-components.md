@@ -28,6 +28,9 @@ After including _EACglobals.h_, you have access to following resources:
     All-purpose UNBIASED random generator. Initialized at state initialization of EACirc.
   * **biasRndGen**  
     All-purpose BIASED random generator. Initialized at state initialization of EACirc.
+  * **LUTRndGen**  
+    All-purpose BIASED/UNBIASED random generator. Initialized at state initialization of EACirc.
+    Randomness controled by number of ones (LUT_HW: 0 -worst, 262144 - best).  
 * **mainLogger**  
   Main EACirc logging service. Logging stream can be accessed via _mainLogger.out()_ (use output operator _<<_). Flushing the stream causes written data to be prefixed by current time and then flushed. In EACirc, four main types of logs are distinguished by parameter for the _out()_ method:  
   * _LOGGER_INFO_ (operation successfull, just informing the user)
