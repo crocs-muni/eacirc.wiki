@@ -53,7 +53,7 @@ Configuration settings for eStream project in EACirc:
     2: Biased RNG
     4: LUT RNG
   * **LUT_HW**  
-    defines number of ones in LUT RNG (more ones = better RNG) 
+    defines number of ones in LUT RNG (more ones => better RNG) 
     0: constant stream   
     262144: best LUT RNG 
  
