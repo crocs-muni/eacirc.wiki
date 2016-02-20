@@ -48,7 +48,7 @@ Configuration settings for eStream project in EACirc:
     n: minimal size of generated stream (in bytes, saved to file)  
     *Note: This directive is considered only if GENERATE_STREAM=1.*
   * **GENERATOR**  
-    which generator is used to generate test vectors
+    which generator is used to generate test vectors  
     1: Quantum RNG  
     2: Biased RNG  
     4: LUT RNG
