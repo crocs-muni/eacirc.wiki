@@ -24,5 +24,5 @@
 [Project Files](Project-Files)  
 
 --
-[Automation tools](Automation-tools)  
+[Automation tools](https://github.com/crocs-muni/oneclick/wiki)  
 [Related work](http://crcs.cz/wiki/doku.php?id=public:research:main#crypto_primitives_eacirc)
