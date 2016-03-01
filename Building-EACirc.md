@@ -1,6 +1,6 @@
-EACirc can be comfortably build using CMake ([cmake.org](http://www.cmake.org)) on Linux and Windows. The minimal supported version of CMake is 3.0.2.
+EACirc can be comfortably build using CMake ([cmake.org](http://www.cmake.org)) on Linux and Windows. The minimal supported version of CMake is 3.4.
 
-The EACirc framework consists of core files, [projects](Home#Project-specific-docementation), [3rd party libs](Third-party-libraries) and a supporting program called oneclick. For more info on supporting tools, see section [Supporting tools, scripts, related works](Home#supporting-tools-scripts-related-works).
+The EACirc framework consists of core files, [projects](Home#Project-specific-docementation), and [3rd party libs](Third-party-libraries).
 
 EACirc is self-version aware: to ease experiment replication, hash of the current git commit is build in the binary. The commit information is saved in file _Version.h_ and updated during generation of CMake files. To successfully configure, generate and build the EACirc project the git tools are required and git must be found by CMake (on Windows, this means having git in the system PATH!).
 
@@ -12,9 +12,9 @@ If you are not familiar with basic workflow and usage of CMake please read the [
 
 To set debug or release mode for build please use standard CMake macro for it, ie. in terminal use `cmake -DCMAKE_BUILD_TYPE=Release <source_dir>` or `cmake -DCMAKE_BUILD_TYPE=Debug <source_dir>`.
 
-By default all targets builds (3rd party libs, EACirc, all projects, Oneclick). If you don't want or don't need to build any project or Oneclick there is a CMake option for it called `BUILD_<TARGET>`, ie. `BUILD_CAESAR`, `BUILD_SHA3`, `BUILD_ESTREAM`, `BUILD_ONECLICK`. You can turn on/off this option in cmake-gui or ccmake during configuration.
+By default all targets builds (3rd party libs, EACirc, and all projects). If you don't want or don't need to build any project there is a CMake option for it called `BUILD_<TARGET>`, ie. `BUILD_CAESAR`, `BUILD_SHA3`, `BUILD_ESTREAM`. You can turn on/off this option in cmake-gui or ccmake during configuration.
 
-The EACirc output files are build to the `run directory` along with their configuration files, ie `<build_dir>/run`. Oneclick is build into `oneclick run directory`, ie `<build_dir>/oneclick/run`.
+The EACirc output files are build to the `run directory` along with their configuration files, ie `<build_dir>/run`.
 
 The `test` target runs EACirc binary in the run directory as `./eacirc -test` but does not preserve output. To view and preserve output from tests run `check` target instead.
 
