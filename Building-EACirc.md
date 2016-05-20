@@ -38,6 +38,7 @@ Some useful notes:
 ## Supported compilers
 * gcc-4.9+
 * clang-3.4+ (clang-3.5+ for building Oneclick)
+* Apple LLVM version 7.3.0 (clang-703.0.31)
 * msvc12 (Microsoft Visual Studio 2013)
 * almost any with good c++11 support
 
