@@ -30,7 +30,7 @@ Note: Changing these options could dramatically increase or decrease the effecti
 
 
 ## List of all effective settings
-### Default (My thesis)
+### Default (Jirka's thesis)
 * EACIRC/CUDA/BLOCK_SIZE = 512
 * EACIRC/TEST_VECTORS/SET_SIZE = 3200
 * EACIRC/MAIN/SAVE_STATE_FREQ = 1000
