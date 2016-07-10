@@ -46,6 +46,8 @@ The EACirc framework consists of main application and several supporting tools a
   Description, licence and credits of used third-party libraries.
 * [**Input/Output files structure**](wiki/Program-files-structure)  
   EACirc produces number of output files containing circuits, statistics and saved state.
+* [**JVM Simulator support**](wiki/JVMSimulator)
+  EACirc supports using parts of bytecode within nodes instead of commonly used functions.  
   
 ## Project specific docementation
 * [**Project eStream**](wiki/Project-eStream)  
