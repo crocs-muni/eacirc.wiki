@@ -1,0 +1,4654 @@
+Compiled from "Tangle.java"
+public class Tangle {
+public static final char[] SBOX;
+
+public static final int[] K;
+
+public Tangle$HashReturn Init(Tangle$hashState, int);
+  Code:
+   0: aload_1
+   1: iconst_0
+   2: putfield      #2                  // Field Tangle$hashState.rlen:I
+   5: aload_1
+   6: lconst_0
+   7: putfield      #3                  // Field Tangle$hashState.total:J
+  10: aload_1
+  11: iload_2
+  12: putfield      #4                  // Field Tangle$hashState.hashbitlen:I
+  15: aload_1
+  16: getfield      #5                  // Field Tangle$hashState.rdata:[C
+  19: iconst_0
+  23: iload_2
+  84: aload_1
+  85: bipush        72
+  87: putfield      #7                  // Field Tangle$hashState.rounds:C
+  90: aload_1
+  91: getfield      #8                  // Field Tangle$hashState.H:[I
+  94: iconst_0
+  95: ldc           #9                  // int 763481492
+  97: iastore
+  98: aload_1
+  99: getfield      #8                  // Field Tangle$hashState.H:[I
+ 102: iconst_1
+ 103: ldc           #10                 // int 251585700
+ 105: iastore
+ 106: aload_1
+ 107: getfield      #8                  // Field Tangle$hashState.H:[I
+ 110: iconst_2
+ 111: ldc           #11                 // int 1678894174
+ 113: iastore
+ 114: aload_1
+ 115: getfield      #8                  // Field Tangle$hashState.H:[I
+ 118: iconst_3
+ 119: ldc           #12                 // int 44695442
+ 121: iastore
+ 122: aload_1
+ 123: getfield      #8                  // Field Tangle$hashState.H:[I
+ 126: iconst_4
+ 127: ldc           #13                 // int -157037082
+ 129: iastore
+ 130: aload_1
+ 131: getfield      #8                  // Field Tangle$hashState.H:[I
+ 134: iconst_5
+ 135: ldc           #14                 // int 765218682
+ 137: iastore
+ 138: aload_1
+ 139: getfield      #8                  // Field Tangle$hashState.H:[I
+ 142: bipush        6
+ 144: ldc           #15                 // int 2115404806
+ 146: iastore
+ 147: aload_1
+ 148: getfield      #8                  // Field Tangle$hashState.H:[I
+ 151: bipush        7
+ 153: ldc           #16                 // int -1809381530
+ 155: iastore
+ 156: aload_1
+ 157: getfield      #8                  // Field Tangle$hashState.H:[I
+ 160: bipush        8
+ 162: ldc           #17                 // int -121127684
+ 164: iastore
+ 165: aload_1
+ 166: getfield      #8                  // Field Tangle$hashState.H:[I
+ 169: bipush        9
+ 171: ldc           #18                 // int 29531720
+ 173: iastore
+ 174: aload_1
+ 175: getfield      #8                  // Field Tangle$hashState.H:[I
+ 178: bipush        10
+ 180: ldc           #19                 // int 1231353346
+ 182: iastore
+ 183: aload_1
+ 184: getfield      #8                  // Field Tangle$hashState.H:[I
+ 187: bipush        11
+ 189: ldc           #20                 // int -631940667
+ 191: iastore
+ 192: aload_1
+ 193: getfield      #8                  // Field Tangle$hashState.H:[I
+ 196: bipush        12
+ 198: ldc           #21                 // int -622747422
+ 200: iastore
+ 201: aload_1
+ 202: getfield      #8                  // Field Tangle$hashState.H:[I
+ 205: bipush        13
+ 207: ldc           #22                 // int 1420766294
+ 209: iastore
+ 210: aload_1
+ 211: getfield      #8                  // Field Tangle$hashState.H:[I
+ 214: bipush        14
+ 216: ldc           #23                 // int -114321220
+ 218: iastore
+ 219: aload_1
+ 220: getfield      #8                  // Field Tangle$hashState.H:[I
+ 223: bipush        15
+ 225: ldc           #24                 // int -871317404
+ 227: iastore
+ 228: aload_1
+ 229: getfield      #8                  // Field Tangle$hashState.H:[I
+ 232: bipush        16
+ 234: ldc           #25                 // int -154949343
+ 236: iastore
+ 237: aload_1
+ 238: getfield      #8                  // Field Tangle$hashState.H:[I
+ 241: bipush        17
+ 243: ldc           #26                 // int -1583698398
+ 245: iastore
+ 246: aload_1
+ 247: getfield      #8                  // Field Tangle$hashState.H:[I
+ 250: bipush        18
+ 252: ldc           #27                 // int 1601315149
+ 254: iastore
+ 255: aload_1
+ 256: getfield      #8                  // Field Tangle$hashState.H:[I
+ 259: bipush        19
+ 261: ldc           #28                 // int -383626846
+ 263: iastore
+ 264: aload_1
+ 265: getfield      #8                  // Field Tangle$hashState.H:[I
+ 268: bipush        20
+ 270: ldc           #29                 // int 853797293
+ 272: iastore
+ 273: aload_1
+ 274: getfield      #8                  // Field Tangle$hashState.H:[I
+ 277: bipush        21
+ 279: ldc           #30                 // int 545249863
+ 281: iastore
+ 282: aload_1
+ 283: getfield      #8                  // Field Tangle$hashState.H:[I
+ 286: bipush        22
+ 288: ldc           #31                 // int -1429198319
+ 290: iastore
+ 291: aload_1
+ 292: getfield      #8                  // Field Tangle$hashState.H:[I
+ 295: bipush        23
+ 297: ldc           #32                 // int -1053171406
+ 299: iastore
+ 300: aload_1
+ 301: getfield      #8                  // Field Tangle$hashState.H:[I
+ 304: bipush        24
+ 306: ldc           #33                 // int 2028370365
+ 308: iastore
+ 309: aload_1
+ 310: getfield      #8                  // Field Tangle$hashState.H:[I
+ 313: bipush        25
+ 315: ldc           #34                 // int 754534858
+ 317: iastore
+ 318: aload_1
+ 319: getfield      #8                  // Field Tangle$hashState.H:[I
+ 322: bipush        26
+ 324: ldc           #35                 // int -1942234706
+ 326: iastore
+ 327: aload_1
+ 328: getfield      #8                  // Field Tangle$hashState.H:[I
+ 331: bipush        27
+ 333: ldc           #36                 // int -527217396
+ 335: iastore
+ 336: aload_1
+ 337: getfield      #8                  // Field Tangle$hashState.H:[I
+ 340: bipush        28
+ 342: ldc           #37                 // int 1682519877
+ 344: iastore
+ 345: aload_1
+ 346: getfield      #8                  // Field Tangle$hashState.H:[I
+ 349: bipush        29
+ 351: ldc           #38                 // int 2084234228
+ 353: iastore
+ 354: aload_1
+ 355: getfield      #8                  // Field Tangle$hashState.H:[I
+ 358: bipush        30
+ 360: ldc           #39                 // int 1740272426
+ 362: iastore
+ 363: aload_1
+ 364: getfield      #8                  // Field Tangle$hashState.H:[I
+ 367: bipush        31
+ 369: ldc           #40                 // int -1221035034
+ 371: iastore
+ 372: goto          1836
+ 375: aload_1
+ 376: bipush        80
+ 378: putfield      #7                  // Field Tangle$hashState.rounds:C
+ 381: aload_1
+ 382: getfield      #8                  // Field Tangle$hashState.H:[I
+ 385: iconst_0
+ 386: ldc           #41                 // int 347483526
+ 388: iastore
+ 389: aload_1
+ 390: getfield      #8                  // Field Tangle$hashState.H:[I
+ 393: iconst_1
+ 394: ldc           #42                 // int 835663772
+ 396: iastore
+ 397: aload_1
+ 398: getfield      #8                  // Field Tangle$hashState.H:[I
+ 401: iconst_2
+ 402: ldc           #43                 // int 465975338
+ 404: iastore
+ 405: aload_1
+ 406: getfield      #8                  // Field Tangle$hashState.H:[I
+ 409: iconst_3
+ 410: ldc           #44                 // int 1965949875
+ 412: iastore
+ 413: aload_1
+ 414: getfield      #8                  // Field Tangle$hashState.H:[I
+ 417: iconst_4
+ 418: ldc           #45                 // int -801871318
+ 420: iastore
+ 421: aload_1
+ 422: getfield      #8                  // Field Tangle$hashState.H:[I
+ 425: iconst_5
+ 426: ldc           #46                 // int -1579394157
+ 428: iastore
+ 429: aload_1
+ 430: getfield      #8                  // Field Tangle$hashState.H:[I
+ 433: bipush        6
+ 435: ldc           #47                 // int -105180718
+ 437: iastore
+ 438: aload_1
+ 439: getfield      #8                  // Field Tangle$hashState.H:[I
+ 442: bipush        7
+ 444: ldc           #48                 // int -345335232
+ 446: iastore
+ 447: aload_1
+ 448: getfield      #8                  // Field Tangle$hashState.H:[I
+ 451: bipush        8
+ 453: ldc           #49                 // int 1370609803
+ 455: iastore
+ 456: aload_1
+ 457: getfield      #8                  // Field Tangle$hashState.H:[I
+ 460: bipush        9
+ 462: ldc           #50                 // int -1134878855
+ 464: iastore
+ 465: aload_1
+ 466: getfield      #8                  // Field Tangle$hashState.H:[I
+ 469: bipush        10
+ 471: ldc           #51                 // int 280004622
+ 473: iastore
+ 474: aload_1
+ 475: getfield      #8                  // Field Tangle$hashState.H:[I
+ 478: bipush        11
+ 480: ldc           #52                 // int -1626443276
+ 482: iastore
+ 483: aload_1
+ 484: getfield      #8                  // Field Tangle$hashState.H:[I
+ 487: bipush        12
+ 489: ldc           #53                 // int 591297570
+ 491: iastore
+ 492: aload_1
+ 493: getfield      #8                  // Field Tangle$hashState.H:[I
+ 496: bipush        13
+ 498: ldc           #54                 // int 490997553
+ 500: iastore
+ 501: aload_1
+ 502: getfield      #8                  // Field Tangle$hashState.H:[I
+ 505: bipush        14
+ 507: ldc           #55                 // int -1568938589
+ 509: iastore
+ 510: aload_1
+ 511: getfield      #8                  // Field Tangle$hashState.H:[I
+ 514: bipush        15
+ 516: ldc           #56                 // int -539498789
+ 518: iastore
+ 519: aload_1
+ 520: getfield      #8                  // Field Tangle$hashState.H:[I
+ 523: bipush        16
+ 525: ldc           #57                 // int 282717343
+ 527: iastore
+ 528: aload_1
+ 529: getfield      #8                  // Field Tangle$hashState.H:[I
+ 532: bipush        17
+ 534: ldc           #58                 // int -1773699313
+ 536: iastore
+ 537: aload_1
+ 538: getfield      #8                  // Field Tangle$hashState.H:[I
+ 541: bipush        18
+ 543: ldc           #59                 // int 307949046
+ 545: iastore
+ 546: aload_1
+ 547: getfield      #8                  // Field Tangle$hashState.H:[I
+ 550: bipush        19
+ 552: ldc           #60                 // int -1813955345
+ 554: iastore
+ 555: aload_1
+ 556: getfield      #8                  // Field Tangle$hashState.H:[I
+ 559: bipush        20
+ 561: ldc           #61                 // int -87634705
+ 563: iastore
+ 564: aload_1
+ 565: getfield      #8                  // Field Tangle$hashState.H:[I
+ 568: bipush        21
+ 570: ldc           #62                 // int 421105660
+ 572: iastore
+ 573: aload_1
+ 574: getfield      #8                  // Field Tangle$hashState.H:[I
+ 577: bipush        22
+ 579: ldc           #63                 // int 1781839068
+ 581: iastore
+ 582: aload_1
+ 583: getfield      #8                  // Field Tangle$hashState.H:[I
+ 586: bipush        23
+ 588: ldc           #64                 // int 973239259
+ 590: iastore
+ 591: aload_1
+ 592: getfield      #8                  // Field Tangle$hashState.H:[I
+ 595: bipush        24
+ 597: ldc           #65                 // int -349437122
+ 599: iastore
+ 600: aload_1
+ 601: getfield      #8                  // Field Tangle$hashState.H:[I
+ 604: bipush        25
+ 606: ldc           #66                 // int 966544759
+ 608: iastore
+ 609: aload_1
+ 610: getfield      #8                  // Field Tangle$hashState.H:[I
+ 613: bipush        26
+ 615: ldc           #67                 // int 804403080
+ 617: iastore
+ 618: aload_1
+ 619: getfield      #8                  // Field Tangle$hashState.H:[I
+ 622: bipush        27
+ 624: ldc           #68                 // int 574536577
+ 626: iastore
+ 627: aload_1
+ 628: getfield      #8                  // Field Tangle$hashState.H:[I
+ 631: bipush        28
+ 633: ldc           #69                 // int -374617204
+ 635: iastore
+ 636: aload_1
+ 637: getfield      #8                  // Field Tangle$hashState.H:[I
+ 640: bipush        29
+ 642: ldc           #70                 // int -141962821
+ 644: iastore
+ 645: aload_1
+ 646: getfield      #8                  // Field Tangle$hashState.H:[I
+ 649: bipush        30
+ 651: ldc           #71                 // int 1435133031
+ 653: iastore
+ 654: aload_1
+ 655: getfield      #8                  // Field Tangle$hashState.H:[I
+ 658: bipush        31
+ 660: ldc           #72                 // int -1215715674
+ 662: iastore
+ 663: goto          1836
+ 666: aload_1
+ 667: bipush        96
+ 669: putfield      #7                  // Field Tangle$hashState.rounds:C
+ 672: aload_1
+ 673: getfield      #8                  // Field Tangle$hashState.H:[I
+ 676: iconst_0
+ 677: ldc           #73                 // int 829556874
+ 679: iastore
+ 680: aload_1
+ 681: getfield      #8                  // Field Tangle$hashState.H:[I
+ 684: iconst_1
+ 685: ldc           #74                 // int -1054385024
+ 687: iastore
+ 688: aload_1
+ 689: getfield      #8                  // Field Tangle$hashState.H:[I
+ 692: iconst_2
+ 693: ldc           #75                 // int 416745810
+ 695: iastore
+ 696: aload_1
+ 697: getfield      #8                  // Field Tangle$hashState.H:[I
+ 700: iconst_3
+ 701: ldc           #76                 // int -1164037621
+ 703: iastore
+ 704: aload_1
+ 705: getfield      #8                  // Field Tangle$hashState.H:[I
+ 708: iconst_4
+ 709: ldc           #77                 // int 1770522109
+ 711: iastore
+ 712: aload_1
+ 713: getfield      #8                  // Field Tangle$hashState.H:[I
+ 716: iconst_5
+ 717: ldc           #78                 // int 367718926
+ 719: iastore
+ 720: aload_1
+ 721: getfield      #8                  // Field Tangle$hashState.H:[I
+ 724: bipush        6
+ 726: ldc           #79                 // int 2069839064
+ 728: iastore
+ 729: aload_1
+ 730: getfield      #8                  // Field Tangle$hashState.H:[I
+ 733: bipush        7
+ 735: ldc           #80                 // int -1491634315
+ 737: iastore
+ 738: aload_1
+ 739: getfield      #8                  // Field Tangle$hashState.H:[I
+ 742: bipush        8
+ 744: ldc           #81                 // int -356669574
+ 746: iastore
+ 747: aload_1
+ 748: getfield      #8                  // Field Tangle$hashState.H:[I
+ 751: bipush        9
+ 753: ldc           #82                 // int 1792568936
+ 755: iastore
+ 756: aload_1
+ 757: getfield      #8                  // Field Tangle$hashState.H:[I
+ 760: bipush        10
+ 762: ldc           #83                 // int -511752575
+ 764: iastore
+ 765: aload_1
+ 766: getfield      #8                  // Field Tangle$hashState.H:[I
+ 769: bipush        11
+ 771: ldc           #84                 // int 760117273
+ 773: iastore
+ 774: aload_1
+ 775: getfield      #8                  // Field Tangle$hashState.H:[I
+ 778: bipush        12
+ 780: ldc           #85                 // int 2054244260
+ 782: iastore
+ 783: aload_1
+ 784: getfield      #8                  // Field Tangle$hashState.H:[I
+ 787: bipush        13
+ 789: ldc           #86                 // int 1397216701
+ 791: iastore
+ 792: aload_1
+ 793: getfield      #8                  // Field Tangle$hashState.H:[I
+ 796: bipush        14
+ 798: ldc           #87                 // int -729755046
+ 800: iastore
+ 801: aload_1
+ 802: getfield      #8                  // Field Tangle$hashState.H:[I
+ 805: bipush        15
+ 807: ldc           #88                 // int -2044127692
+ 809: iastore
+ 810: aload_1
+ 811: getfield      #8                  // Field Tangle$hashState.H:[I
+ 814: bipush        16
+ 816: ldc           #89                 // int -1127380282
+ 818: iastore
+ 819: aload_1
+ 820: getfield      #8                  // Field Tangle$hashState.H:[I
+ 823: bipush        17
+ 825: ldc           #90                 // int 381605635
+ 827: iastore
+ 828: aload_1
+ 829: getfield      #8                  // Field Tangle$hashState.H:[I
+ 832: bipush        18
+ 834: ldc           #91                 // int -260908110
+ 836: iastore
+ 837: aload_1
+ 838: getfield      #8                  // Field Tangle$hashState.H:[I
+ 841: bipush        19
+ 843: ldc           #92                 // int -1838296916
+ 845: iastore
+ 846: aload_1
+ 847: getfield      #8                  // Field Tangle$hashState.H:[I
+ 850: bipush        20
+ 852: ldc           #93                 // int 251127028
+ 854: iastore
+ 855: aload_1
+ 856: getfield      #8                  // Field Tangle$hashState.H:[I
+ 859: bipush        21
+ 861: ldc           #94                 // int -2014883497
+ 863: iastore
+ 864: aload_1
+ 865: getfield      #8                  // Field Tangle$hashState.H:[I
+ 868: bipush        22
+ 870: ldc           #95                 // int 2023684218
+ 872: iastore
+ 873: aload_1
+ 874: getfield      #8                  // Field Tangle$hashState.H:[I
+ 877: bipush        23
+ 879: ldc           #96                 // int -1552450357
+ 881: iastore
+ 882: aload_1
+ 883: getfield      #8                  // Field Tangle$hashState.H:[I
+ 886: bipush        24
+ 888: ldc           #97                 // int -1353539585
+ 890: iastore
+ 891: aload_1
+ 892: getfield      #8                  // Field Tangle$hashState.H:[I
+ 895: bipush        25
+ 897: ldc           #98                 // int -1469092919
+ 899: iastore
+ 900: aload_1
+ 901: getfield      #8                  // Field Tangle$hashState.H:[I
+ 904: bipush        26
+ 906: ldc           #99                 // int -686138201
+ 908: iastore
+ 909: aload_1
+ 910: getfield      #8                  // Field Tangle$hashState.H:[I
+ 913: bipush        27
+ 915: ldc           #100                // int -3323476
+ 917: iastore
+ 918: aload_1
+ 919: getfield      #8                  // Field Tangle$hashState.H:[I
+ 922: bipush        28
+ 924: ldc           #101                // int 597671594
+ 926: iastore
+ 927: aload_1
+ 928: getfield      #8                  // Field Tangle$hashState.H:[I
+ 931: bipush        29
+ 933: ldc           #102                // int -558724678
+ 935: iastore
+ 936: aload_1
+ 937: getfield      #8                  // Field Tangle$hashState.H:[I
+ 940: bipush        30
+ 942: ldc           #103                // int 797765755
+ 944: iastore
+ 945: aload_1
+ 946: getfield      #8                  // Field Tangle$hashState.H:[I
+ 949: bipush        31
+ 951: ldc           #104                // int -1143464673
+ 953: iastore
+ 954: goto          1836
+ 957: aload_1
+ 958: bipush        112
+ 960: putfield      #7                  // Field Tangle$hashState.rounds:C
+ 963: aload_1
+ 964: getfield      #8                  // Field Tangle$hashState.H:[I
+ 967: iconst_0
+ 968: ldc           #105                // int 769433476
+ 970: iastore
+ 971: aload_1
+ 972: getfield      #8                  // Field Tangle$hashState.H:[I
+ 975: iconst_1
+ 976: ldc           #106                // int 1162163255
+ 978: iastore
+ 979: aload_1
+ 980: getfield      #8                  // Field Tangle$hashState.H:[I
+ 983: iconst_2
+ 984: ldc           #107                // int -1475053958
+ 986: iastore
+ 987: aload_1
+ 988: getfield      #8                  // Field Tangle$hashState.H:[I
+ 991: iconst_3
+ 992: ldc           #108                // int -2135721687
+ 994: iastore
+ 995: aload_1
+ 996: getfield      #8                  // Field Tangle$hashState.H:[I
+ 999: iconst_4
+1000: ldc           #109                // int 362071878
+1002: iastore
+1003: aload_1
+1004: getfield      #8                  // Field Tangle$hashState.H:[I
+1007: iconst_5
+1008: ldc           #110                // int 460427979
+1010: iastore
+1011: aload_1
+1012: getfield      #8                  // Field Tangle$hashState.H:[I
+1015: bipush        6
+1017: ldc           #111                // int -163225148
+1019: iastore
+1020: aload_1
+1021: getfield      #8                  // Field Tangle$hashState.H:[I
+1024: bipush        7
+1026: ldc           #112                // int 1238799896
+1028: iastore
+1029: aload_1
+1030: getfield      #8                  // Field Tangle$hashState.H:[I
+1033: bipush        8
+1035: ldc           #113                // int 626061385
+1037: iastore
+1038: aload_1
+1039: getfield      #8                  // Field Tangle$hashState.H:[I
+1042: bipush        9
+1044: ldc           #114                // int -955499570
+1046: iastore
+1047: aload_1
+1048: getfield      #8                  // Field Tangle$hashState.H:[I
+1051: bipush        10
+1053: ldc           #115                // int -1860279843
+1055: iastore
+1056: aload_1
+1057: getfield      #8                  // Field Tangle$hashState.H:[I
+1060: bipush        11
+1062: ldc           #116                // int 1085736835
+1064: iastore
+1065: aload_1
+1066: getfield      #8                  // Field Tangle$hashState.H:[I
+1069: bipush        12
+1071: ldc           #117                // int -1968694333
+1073: iastore
+1074: aload_1
+1075: getfield      #8                  // Field Tangle$hashState.H:[I
+1078: bipush        13
+1080: ldc           #118                // int -741612407
+1082: iastore
+1083: aload_1
+1084: getfield      #8                  // Field Tangle$hashState.H:[I
+1087: bipush        14
+1089: ldc           #119                // int -1511541761
+1091: iastore
+1092: aload_1
+1093: getfield      #8                  // Field Tangle$hashState.H:[I
+1096: bipush        15
+1098: ldc           #120                // int 1591403349
+1100: iastore
+1101: aload_1
+1102: getfield      #8                  // Field Tangle$hashState.H:[I
+1105: bipush        16
+1107: ldc           #121                // int 442074919
+1109: iastore
+1110: aload_1
+1111: getfield      #8                  // Field Tangle$hashState.H:[I
+1114: bipush        17
+1116: ldc           #122                // int -1068752977
+1118: iastore
+1119: aload_1
+1120: getfield      #8                  // Field Tangle$hashState.H:[I
+1123: bipush        18
+1125: ldc           #123                // int 1816286549
+1127: iastore
+1128: aload_1
+1129: getfield      #8                  // Field Tangle$hashState.H:[I
+1132: bipush        19
+1134: ldc           #124                // int 555738778
+1136: iastore
+1137: aload_1
+1138: getfield      #8                  // Field Tangle$hashState.H:[I
+1141: bipush        20
+1143: ldc           #125                // int -1312007842
+1145: iastore
+1146: aload_1
+1147: getfield      #8                  // Field Tangle$hashState.H:[I
+1150: bipush        21
+1152: ldc           #126                // int -615332078
+1154: iastore
+1155: aload_1
+1156: getfield      #8                  // Field Tangle$hashState.H:[I
+1159: bipush        22
+1161: ldc           #127                // int -887318489
+1163: iastore
+1164: aload_1
+1165: getfield      #8                  // Field Tangle$hashState.H:[I
+1168: bipush        23
+1170: ldc           #128                // int -1101910840
+1172: iastore
+1173: aload_1
+1174: getfield      #8                  // Field Tangle$hashState.H:[I
+1177: bipush        24
+1179: ldc           #129                // int -1660652390
+1181: iastore
+1182: aload_1
+1183: getfield      #8                  // Field Tangle$hashState.H:[I
+1186: bipush        25
+1188: ldc           #130                // int 1746888844
+1190: iastore
+1191: aload_1
+1192: getfield      #8                  // Field Tangle$hashState.H:[I
+1195: bipush        26
+1197: ldc           #131                // int 1963028997
+1199: iastore
+1200: aload_1
+1201: getfield      #8                  // Field Tangle$hashState.H:[I
+1204: bipush        27
+1206: ldc           #132                // int -2023311085
+1208: iastore
+1209: aload_1
+1210: getfield      #8                  // Field Tangle$hashState.H:[I
+1213: bipush        28
+1215: ldc           #133                // int -1542503993
+1217: iastore
+1218: aload_1
+1219: getfield      #8                  // Field Tangle$hashState.H:[I
+1222: bipush        29
+1224: ldc           #134                // int -1084121924
+1226: iastore
+1227: aload_1
+1228: getfield      #8                  // Field Tangle$hashState.H:[I
+1231: bipush        30
+1233: ldc           #135                // int 893036973
+1235: iastore
+1236: aload_1
+1237: getfield      #8                  // Field Tangle$hashState.H:[I
+1240: bipush        31
+1242: ldc           #136                // int 1210803978
+1244: iastore
+1245: goto          1836
+1248: aload_1
+1249: sipush        128
+1252: putfield      #7                  // Field Tangle$hashState.rounds:C
+1255: aload_1
+1256: getfield      #8                  // Field Tangle$hashState.H:[I
+1259: iconst_0
+1260: ldc           #137                // int 661183223
+1262: iastore
+1263: aload_1
+1264: getfield      #8                  // Field Tangle$hashState.H:[I
+1267: iconst_1
+1268: ldc           #138                // int 406699299
+1270: iastore
+1271: aload_1
+1272: getfield      #8                  // Field Tangle$hashState.H:[I
+1275: iconst_2
+1276: ldc           #139                // int 18557489
+1278: iastore
+1279: aload_1
+1280: getfield      #8                  // Field Tangle$hashState.H:[I
+1283: iconst_3
+1284: ldc           #140                // int 1724963301
+1286: iastore
+1287: aload_1
+1288: getfield      #8                  // Field Tangle$hashState.H:[I
+1291: iconst_4
+1292: ldc           #141                // int -1810156797
+1294: iastore
+1295: aload_1
+1296: getfield      #8                  // Field Tangle$hashState.H:[I
+1299: iconst_5
+1300: ldc           #142                // int 2068721239
+1302: iastore
+1303: aload_1
+1304: getfield      #8                  // Field Tangle$hashState.H:[I
+1307: bipush        6
+1309: ldc           #143                // int -1470517572
+1311: iastore
+1312: aload_1
+1313: getfield      #8                  // Field Tangle$hashState.H:[I
+1316: bipush        7
+1318: ldc           #144                // int -1668237183
+1320: iastore
+1321: aload_1
+1322: getfield      #8                  // Field Tangle$hashState.H:[I
+1325: bipush        8
+1327: ldc           #145                // int 211733288
+1329: iastore
+1330: aload_1
+1331: getfield      #8                  // Field Tangle$hashState.H:[I
+1334: bipush        9
+1336: ldc           #146                // int -639124372
+1338: iastore
+1339: aload_1
+1340: getfield      #8                  // Field Tangle$hashState.H:[I
+1343: bipush        10
+1345: ldc           #147                // int 1911255987
+1347: iastore
+1348: aload_1
+1349: getfield      #8                  // Field Tangle$hashState.H:[I
+1352: bipush        11
+1354: ldc           #148                // int 1223390321
+1356: iastore
+1357: aload_1
+1358: getfield      #8                  // Field Tangle$hashState.H:[I
+1361: bipush        12
+1363: ldc           #149                // int -1989979224
+1365: iastore
+1366: aload_1
+1367: getfield      #8                  // Field Tangle$hashState.H:[I
+1370: bipush        13
+1372: ldc           #150                // int -199624774
+1374: iastore
+1375: aload_1
+1376: getfield      #8                  // Field Tangle$hashState.H:[I
+1379: bipush        14
+1381: ldc           #151                // int -2093866845
+1383: iastore
+1384: aload_1
+1385: getfield      #8                  // Field Tangle$hashState.H:[I
+1388: bipush        15
+1390: ldc           #152                // int 1993383903
+1392: iastore
+1393: aload_1
+1394: getfield      #8                  // Field Tangle$hashState.H:[I
+1397: bipush        16
+1399: ldc           #153                // int 1158622067
+1401: iastore
+1402: aload_1
+1403: getfield      #8                  // Field Tangle$hashState.H:[I
+1406: bipush        17
+1408: ldc           #154                // int -152489530
+1410: iastore
+1411: aload_1
+1412: getfield      #8                  // Field Tangle$hashState.H:[I
+1415: bipush        18
+1417: ldc           #155                // int 1790265080
+1419: iastore
+1420: aload_1
+1421: getfield      #8                  // Field Tangle$hashState.H:[I
+1424: bipush        19
+1426: ldc           #156                // int -823750367
+1428: iastore
+1429: aload_1
+1430: getfield      #8                  // Field Tangle$hashState.H:[I
+1433: bipush        20
+1435: ldc           #157                // int 1912531715
+1437: iastore
+1438: aload_1
+1439: getfield      #8                  // Field Tangle$hashState.H:[I
+1442: bipush        21
+1444: ldc           #158                // int -161364006
+1446: iastore
+1447: aload_1
+1448: getfield      #8                  // Field Tangle$hashState.H:[I
+1451: bipush        22
+1453: ldc           #159                // int 259822110
+1455: iastore
+1456: aload_1
+1457: getfield      #8                  // Field Tangle$hashState.H:[I
+1460: bipush        23
+1462: ldc           #160                // int 1614999486
+1464: iastore
+1465: aload_1
+1466: getfield      #8                  // Field Tangle$hashState.H:[I
+1469: bipush        24
+1471: ldc           #161                // int -677021178
+1473: iastore
+1474: aload_1
+1475: getfield      #8                  // Field Tangle$hashState.H:[I
+1478: bipush        25
+1480: ldc           #162                // int 1851626125
+1482: iastore
+1483: aload_1
+1484: getfield      #8                  // Field Tangle$hashState.H:[I
+1487: bipush        26
+1489: ldc           #163                // int 636598940
+1491: iastore
+1492: aload_1
+1493: getfield      #8                  // Field Tangle$hashState.H:[I
+1496: bipush        27
+1498: ldc           #164                // int 958675564
+1500: iastore
+1501: aload_1
+1502: getfield      #8                  // Field Tangle$hashState.H:[I
+1505: bipush        28
+1507: ldc           #165                // int 2063020962
+1509: iastore
+1510: aload_1
+1511: getfield      #8                  // Field Tangle$hashState.H:[I
+1514: bipush        29
+1516: ldc           #166                // int -1181777663
+1518: iastore
+1519: aload_1
+1520: getfield      #8                  // Field Tangle$hashState.H:[I
+1523: bipush        30
+1525: ldc           #167                // int 674950753
+1527: iastore
+1528: aload_1
+1529: getfield      #8                  // Field Tangle$hashState.H:[I
+1532: bipush        31
+1534: ldc           #168                // int -821563784
+1536: iastore
+1537: goto          1836
+1540: aload_1
+1541: sipush        144
+1544: putfield      #7                  // Field Tangle$hashState.rounds:C
+1547: aload_1
+1548: getfield      #8                  // Field Tangle$hashState.H:[I
+1551: iconst_0
+1552: ldc           #169                // int -1147999728
+1554: iastore
+1555: aload_1
+1556: getfield      #8                  // Field Tangle$hashState.H:[I
+1559: iconst_1
+1560: ldc           #170                // int -7930371
+1562: iastore
+1563: aload_1
+1564: getfield      #8                  // Field Tangle$hashState.H:[I
+1567: iconst_2
+1568: ldc           #171                // int 236923799
+1570: iastore
+1571: aload_1
+1572: getfield      #8                  // Field Tangle$hashState.H:[I
+1575: iconst_3
+1576: ldc           #172                // int -445449599
+1578: iastore
+1579: aload_1
+1580: getfield      #8                  // Field Tangle$hashState.H:[I
+1583: iconst_4
+1584: ldc           #173                // int 1927762192
+1586: iastore
+1587: aload_1
+1588: getfield      #8                  // Field Tangle$hashState.H:[I
+1591: iconst_5
+1592: ldc           #174                // int 683397117
+1594: iastore
+1595: aload_1
+1596: getfield      #8                  // Field Tangle$hashState.H:[I
+1599: bipush        6
+1601: ldc           #175                // int 1393366439
+1603: iastore
+1604: aload_1
+1605: getfield      #8                  // Field Tangle$hashState.H:[I
+1608: bipush        7
+1610: ldc           #176                // int 1154004517
+1612: iastore
+1613: aload_1
+1614: getfield      #8                  // Field Tangle$hashState.H:[I
+1617: bipush        8
+1619: ldc           #177                // int 1031641095
+1621: iastore
+1622: aload_1
+1623: getfield      #8                  // Field Tangle$hashState.H:[I
+1626: bipush        9
+1628: ldc           #178                // int 1364521611
+1630: iastore
+1631: aload_1
+1632: getfield      #8                  // Field Tangle$hashState.H:[I
+1635: bipush        10
+1637: ldc           #179                // int 1869882019
+1639: iastore
+1640: aload_1
+1641: getfield      #8                  // Field Tangle$hashState.H:[I
+1644: bipush        11
+1646: ldc           #180                // int -1431354827
+1648: iastore
+1649: aload_1
+1650: getfield      #8                  // Field Tangle$hashState.H:[I
+1653: bipush        12
+1655: ldc           #181                // int 247739040
+1657: iastore
+1658: aload_1
+1659: getfield      #8                  // Field Tangle$hashState.H:[I
+1662: bipush        13
+1664: ldc           #182                // int -338299474
+1666: iastore
+1667: aload_1
+1668: getfield      #8                  // Field Tangle$hashState.H:[I
+1671: bipush        14
+1673: ldc           #183                // int 1969489888
+1675: iastore
+1676: aload_1
+1677: getfield      #8                  // Field Tangle$hashState.H:[I
+1680: bipush        15
+1682: ldc           #184                // int 1256097867
+1684: iastore
+1685: aload_1
+1686: getfield      #8                  // Field Tangle$hashState.H:[I
+1689: bipush        16
+1691: ldc           #185                // int -85377255
+1693: iastore
+1694: aload_1
+1695: getfield      #8                  // Field Tangle$hashState.H:[I
+1698: bipush        17
+1700: ldc           #186                // int 1215666721
+1702: iastore
+1703: aload_1
+1704: getfield      #8                  // Field Tangle$hashState.H:[I
+1707: bipush        18
+1709: ldc           #187                // int 1647462522
+1711: iastore
+1712: aload_1
+1713: getfield      #8                  // Field Tangle$hashState.H:[I
+1716: bipush        19
+1718: ldc           #188                // int -1591778979
+1720: iastore
+1721: aload_1
+1722: getfield      #8                  // Field Tangle$hashState.H:[I
+1725: bipush        20
+1727: ldc           #189                // int 1358049983
+1729: iastore
+1730: aload_1
+1731: getfield      #8                  // Field Tangle$hashState.H:[I
+1734: bipush        21
+1736: ldc           #190                // int 2086884937
+1738: iastore
+1739: aload_1
+1740: getfield      #8                  // Field Tangle$hashState.H:[I
+1743: bipush        22
+1745: ldc           #191                // int -1805270792
+1747: iastore
+1748: aload_1
+1749: getfield      #8                  // Field Tangle$hashState.H:[I
+1752: bipush        23
+1754: ldc           #192                // int 1847324923
+1756: iastore
+1757: aload_1
+1758: getfield      #8                  // Field Tangle$hashState.H:[I
+1761: bipush        24
+1763: ldc           #193                // int -1512754477
+1765: iastore
+1766: aload_1
+1767: getfield      #8                  // Field Tangle$hashState.H:[I
+1770: bipush        25
+1772: ldc           #194                // int 1126545446
+1774: iastore
+1775: aload_1
+1776: getfield      #8                  // Field Tangle$hashState.H:[I
+1779: bipush        26
+1781: ldc           #195                // int -1838557979
+1783: iastore
+1784: aload_1
+1785: getfield      #8                  // Field Tangle$hashState.H:[I
+1788: bipush        27
+1790: ldc           #196                // int -1291688685
+1792: iastore
+1793: aload_1
+1794: getfield      #8                  // Field Tangle$hashState.H:[I
+1797: bipush        28
+1799: ldc           #197                // int 331722545
+1801: iastore
+1802: aload_1
+1803: getfield      #8                  // Field Tangle$hashState.H:[I
+1806: bipush        29
+1808: ldc           #198                // int -1688766983
+1810: iastore
+1811: aload_1
+1812: getfield      #8                  // Field Tangle$hashState.H:[I
+1815: bipush        30
+1817: ldc           #199                // int 1710409938
+1819: iastore
+1820: aload_1
+1821: getfield      #8                  // Field Tangle$hashState.H:[I
+1824: bipush        31
+1826: ldc           #200                // int 1127572019
+1828: iastore
+1829: goto          1836
+1832: getstatic     #201                // Field Tangle$HashReturn.BAD_HASHBITLEN:LTangle$HashReturn;
+1835: areturn
+1836: getstatic     #202                // Field Tangle$HashReturn.SUCCESS:LTangle$HashReturn;
+1839: areturn
+
+public Tangle$HashReturn Update(Tangle$hashState, char[], long);
+  Code:
+   0: lload_3
+   1: lconst_0
+   2: lcmp
+   3: ifne          10
+   6: getstatic     #202                // Field Tangle$HashReturn.SUCCESS:LTangle$HashReturn;
+   9: areturn
+  10: aload_1
+  11: dup
+  12: getfield      #3                  // Field Tangle$hashState.total:J
+  15: lload_3
+  16: ladd
+  17: putfield      #3                  // Field Tangle$hashState.total:J
+  20: aload_1
+  21: getfield      #2                  // Field Tangle$hashState.rlen:I
+  24: i2l
+  25: lload_3
+  26: ladd
+  27: ldc2_w        #203                // long 4096l
+  30: lcmp
+  31: ifge          84
+  34: aload_1
+  35: getfield      #5                  // Field Tangle$hashState.rdata:[C
+  38: aload_1
+  39: getfield      #2                  // Field Tangle$hashState.rlen:I
+  42: bipush        8
+  44: idiv
+  45: aload_1
+  46: getfield      #2                  // Field Tangle$hashState.rlen:I
+  49: bipush        8
+  51: idiv
+  52: i2l
+  53: lload_3
+  54: lconst_1
+  55: lsub
+  56: ldc2_w        #205                // long 8l
+  59: ldiv
+  60: lconst_1
+  61: ladd
+  62: ladd
+  63: l2i
+  64: aload_2
+  65: iconst_0
+  66: caload
+  70: aload_1
+  71: dup
+  72: getfield      #2                  // Field Tangle$hashState.rlen:I
+  75: lload_3
+  76: l2i
+  77: iadd
+  78: putfield      #2                  // Field Tangle$hashState.rlen:I
+  81: goto          256
+  84: aload_1
+  85: getfield      #2                  // Field Tangle$hashState.rlen:I
+  88: ifeq          168
+  91: aload_1
+  92: getfield      #5                  // Field Tangle$hashState.rdata:[C
+  95: aload_1
+  96: getfield      #2                  // Field Tangle$hashState.rlen:I
+  99: bipush        8
+ 101: idiv
+ 102: aload_1
+ 103: getfield      #2                  // Field Tangle$hashState.rlen:I
+ 106: bipush        8
+ 108: idiv
+ 109: sipush        4096
+ 112: aload_1
+ 113: getfield      #2                  // Field Tangle$hashState.rlen:I
+ 116: isub
+ 117: bipush        8
+ 119: idiv
+ 120: iconst_1
+ 121: iadd
+ 122: iadd
+ 123: aload_2
+ 124: iconst_0
+ 125: caload
+ 129: aload_0
+ 130: aload_1
+ 131: aload_1
+ 132: getfield      #5                  // Field Tangle$hashState.rdata:[C
+ 135: invokevirtual #208                //Method Tangle:(LTangle$hashState;[C)V
+ 138: aload_2
+ 139: iconst_0
+ 140: dup2
+ 141: caload
+ 142: sipush        4096
+ 145: aload_1
+ 146: getfield      #2                  // Field Tangle$hashState.rlen:I
+ 149: isub
+ 150: bipush        8
+ 152: idiv
+ 153: iadd
+ 154: i2c
+ 155: castore
+ 156: lload_3
+ 157: sipush        4096
+ 160: aload_1
+ 161: getfield      #2                  // Field Tangle$hashState.rlen:I
+ 164: isub
+ 165: i2l
+ 166: lsub
+ 167: lstore_3
+ 168: lload_3
+ 169: ldc2_w        #203                // long 4096l
+ 172: ldiv
+ 173: lstore        5
+ 175: aload_1
+ 176: lload_3
+ 177: ldc2_w        #203                // long 4096l
+ 180: lrem
+ 181: l2i
+ 182: putfield      #2                  // Field Tangle$hashState.rlen:I
+ 185: lload         5
+ 187: lconst_0
+ 188: lcmp
+ 189: ifle          217
+ 192: aload_0
+ 193: aload_1
+ 194: aload_2
+ 195: invokevirtual #208                //Method Tangle:(LTangle$hashState;[C)V
+ 198: aload_2
+ 199: iconst_0
+ 200: dup2
+ 201: caload
+ 202: sipush        512
+ 205: iadd
+ 206: i2c
+ 207: castore
+ 208: lload         5
+ 210: lconst_1
+ 211: lsub
+ 212: lstore        5
+ 214: goto          185
+ 217: aload_1
+ 218: getfield      #5                  // Field Tangle$hashState.rdata:[C
+ 221: iconst_0
+ 222: sipush        512
+ 225: iconst_0
+ 229: aload_1
+ 230: getfield      #2                  // Field Tangle$hashState.rlen:I
+ 233: ifeq          256
+ 236: aload_1
+ 237: getfield      #5                  // Field Tangle$hashState.rdata:[C
+ 240: iconst_0
+ 241: aload_1
+ 242: getfield      #2                  // Field Tangle$hashState.rlen:I
+ 245: bipush        8
+ 247: idiv
+ 248: iconst_1
+ 249: iadd
+ 250: aload_2
+ 251: iconst_0
+ 252: caload
+ 256: getstatic     #202                // Field Tangle$HashReturn.SUCCESS:LTangle$HashReturn;
+ 259: areturn
+
+public Tangle$HashReturn Final(Tangle$hashState, char[]);
+  Code:
+   0: aload_1
+   1: getfield      #3                  // Field Tangle$hashState.total:J
+   4: lstore        7
+   6: lload         7
+   8: l2i
+   9: sipush        4096
+  12: irem
+  13: istore_3
+  14: sipush        128
+  17: iload_3
+  18: bipush        8
+  20: irem
+  21: ishr
+  22: i2c
+  23: istore        5
+  25: sipush        255
+  28: iload_3
+  29: bipush        8
+  31: irem
+  32: ishr
+  33: iconst_m1
+  34: ixor
+  35: i2c
+  36: istore        6
+  38: iload_3
+  39: bipush        8
+  41: idiv
+  42: istore        4
+  44: aload_1
+  45: getfield      #5                  // Field Tangle$hashState.rdata:[C
+  48: iload         4
+  50: dup2
+  51: caload
+  52: iload         6
+  54: iand
+  55: i2c
+  56: castore
+  57: aload_1
+  58: getfield      #5                  // Field Tangle$hashState.rdata:[C
+  61: iload         4
+  63: dup2
+  64: caload
+  65: iload         5
+  67: ior
+  68: i2c
+  69: castore
+  70: iload_3
+  71: sipush        3967
+  74: if_icmpgt     130
+  77: iconst_0
+  78: istore        10
+  80: iload         10
+  82: bipush        8
+  84: if_icmpge     118
+  87: aload_1
+  88: getfield      #5                  // Field Tangle$hashState.rdata:[C
+  91: sipush        511
+  94: iload         10
+  96: isub
+  97: lload         7
+  99: iload         10
+ 101: bipush        8
+ 103: imul
+ 104: lshr
+ 105: ldc2_w        #209                // long 255l
+ 108: land
+ 109: l2i
+ 110: i2c
+ 111: castore
+ 112: iinc          10, 1
+ 115: goto          80
+ 118: aload_0
+ 119: aload_1
+ 120: aload_1
+ 121: getfield      #5                  // Field Tangle$hashState.rdata:[C
+ 124: invokevirtual #208                //Method Tangle:(LTangle$hashState;[C)V
+ 127: goto          290
+ 130: iconst_0
+ 131: istore        10
+ 133: iload         10
+ 135: bipush        8
+ 137: if_icmpge     171
+ 140: aload_1
+ 141: getfield      #5                  // Field Tangle$hashState.rdata:[C
+ 144: sipush        1023
+ 147: iload         10
+ 149: isub
+ 150: lload         7
+ 152: iload         10
+ 154: bipush        8
+ 156: imul
+ 157: lshr
+ 158: ldc2_w        #209                // long 255l
+ 161: land
+ 162: l2i
+ 163: i2c
+ 164: castore
+ 165: iinc          10, 1
+ 168: goto          133
+ 171: aload_0
+ 172: aload_1
+ 173: aload_1
+ 174: getfield      #5                  // Field Tangle$hashState.rdata:[C
+ 177: invokevirtual #208                //Method Tangle:(LTangle$hashState;[C)V
+ 180: aload_1
+ 181: getfield      #5                  // Field Tangle$hashState.rdata:[C
+ 184: arraylength
+ 185: sipush        512
+ 188: isub
+ 189: newarray       char
+ 191: astore        11
+ 193: sipush        512
+ 196: istore        12
+ 198: iload         12
+ 200: aload_1
+ 201: getfield      #5                  // Field Tangle$hashState.rdata:[C
+ 204: arraylength
+ 205: if_icmpge     230
+ 208: aload         11
+ 210: iload         12
+ 212: sipush        512
+ 215: isub
+ 216: aload_1
+ 217: getfield      #5                  // Field Tangle$hashState.rdata:[C
+ 220: iload         12
+ 222: caload
+ 223: castore
+ 224: iinc          12, 1
+ 227: goto          198
+ 230: aload_0
+ 231: aload_1
+ 232: aload         11
+ 234: invokevirtual #208                //Method Tangle:(LTangle$hashState;[C)V
+ 237: sipush        512
+ 240: istore        12
+ 242: iload         12
+ 244: aload_1
+ 245: getfield      #5                  // Field Tangle$hashState.rdata:[C
+ 248: arraylength
+ 249: if_icmpge     290
+ 252: aload         11
+ 254: iload         10
+ 256: sipush        512
+ 259: isub
+ 260: aload_1
+ 261: getfield      #5                  // Field Tangle$hashState.rdata:[C
+ 264: iload         10
+ 266: caload
+ 267: castore
+ 268: aload_1
+ 269: getfield      #5                  // Field Tangle$hashState.rdata:[C
+ 272: iload         10
+ 274: aload         11
+ 276: iload         10
+ 278: sipush        512
+ 281: isub
+ 282: caload
+ 283: castore
+ 284: iinc          12, 1
+ 287: goto          242
+ 290: aload_2
+ 291: arraylength
+ 292: newarray       int
+ 294: astore        9
+ 296: iconst_0
+ 297: istore        11
+ 299: iload         11
+ 301: aload_2
+ 302: arraylength
+ 303: if_icmpge     324
+ 306: aload         9
+ 308: iload         11
+ 310: aload_2
+ 311: iload         11
+ 313: caload
+ 314: bipush        48
+ 316: isub
+ 317: iastore
+ 318: iinc          11, 1
+ 321: goto          299
+ 324: iconst_0
+ 325: istore        10
+ 327: iload         10
+ 329: aload_1
+ 330: getfield      #4                  // Field Tangle$hashState.hashbitlen:I
+ 333: bipush        32
+ 335: idiv
+ 336: if_icmpge     357
+ 339: aload         9
+ 341: iload         10
+ 343: aload_1
+ 344: getfield      #8                  // Field Tangle$hashState.H:[I
+ 347: iload         10
+ 349: iaload
+ 350: iastore
+ 351: iinc          10, 1
+ 354: goto          327
+ 357: getstatic     #202                // Field Tangle$HashReturn.SUCCESS:LTangle$HashReturn;
+ 360: areturn
+
+public Tangle$HashReturn Hash(int, char[], long, char[]);
+  Code:
+   0: new           #211                // class Tangle$hashState
+   3: dup
+   4: aload_0
+   5: invokespecial #212                //Method Tangle$hashState."<init>":(LTangle;)V
+   8: astore        7
+  10: aload_0
+  11: aload         7
+  13: iload_1
+  14: invokevirtual #213                //Method Init:(LTangle$hashState;I)LTangle$HashReturn;
+  17: astore        6
+  19: aload         6
+  21: getstatic     #202                // Field Tangle$HashReturn.SUCCESS:LTangle$HashReturn;
+  24: if_acmpeq     30
+  27: aload         6
+  29: areturn
+  30: aload_0
+  31: aload         7
+  33: aload_2
+  34: lload_3
+  35: invokevirtual #214                //Method Update:(LTangle$hashState;[CJ)LTangle$HashReturn;
+  38: astore        6
+  40: aload         6
+  42: getstatic     #202                // Field Tangle$HashReturn.SUCCESS:LTangle$HashReturn;
+  45: if_acmpeq     51
+  48: aload         6
+  50: areturn
+  51: aload_0
+  52: aload         7
+  54: aload         5
+  56: invokevirtual #215                //Method Final:(LTangle$hashState;[C)LTangle$HashReturn;
+  59: astore        6
+  61: aload         6
+  63: getstatic     #202                // Field Tangle$HashReturn.SUCCESS:LTangle$HashReturn;
+  66: if_acmpeq     72
+  69: aload         6
+  71: areturn
+  72: getstatic     #202                // Field Tangle$HashReturn.SUCCESS:LTangle$HashReturn;
+  75: areturn
+
+public Tangle(Tangle$hashState, char[]);
+  Code:
+   0: sipush        288
+   3: newarray       int
+   5: astore        9
+   7: bipush        32
+   9: newarray       int
+  11: astore        10
+  13: bipush        8
+  15: newarray       int
+  17: astore        11
+  19: bipush        8
+  21: newarray       int
+  23: astore        12
+  25: aload_2
+  26: arraylength
+  27: newarray       int
+  29: astore        13
+  31: iconst_0
+  32: istore        17
+  34: iload         17
+  36: aload_2
+  37: arraylength
+  38: if_icmpge     56
+  41: aload         13
+  43: iload         17
+  45: aload_2
+  46: iload         17
+  48: caload
+  49: iastore
+  50: iinc          17, 1
+  53: goto          34
+  56: iconst_0
+  57: istore        6
+  59: iload         6
+  61: bipush        32
+  63: if_icmpge     88
+  66: aload         10
+  68: iload         6
+  70: aload_1
+  71: getfield      #8                  // Field Tangle$hashState.H:[I
+  74: iload         6
+  76: iaload
+  77: iastore
+  78: iload         6
+  80: iconst_1
+  81: iadd
+  82: i2s
+  83: istore        6
+  85: goto          59
+  88: iconst_0
+  89: istore        6
+  91: iload         6
+  93: bipush        8
+  95: if_icmpge     356
+  98: aload         10
+ 100: iload         6
+ 102: iaload
+ 103: aload         10
+ 105: iload         6
+ 107: bipush        8
+ 109: iadd
+ 110: iaload
+ 111: iadd
+ 112: aload         13
+ 114: iload         6
+ 116: iaload
+ 117: iadd
+ 118: aload         13
+ 120: iload         6
+ 122: bipush        8
+ 124: iadd
+ 125: iaload
+ 126: iadd
+ 127: aload         13
+ 129: iload         6
+ 131: bipush        16
+ 133: iadd
+ 134: iaload
+ 135: iadd
+ 136: aload         13
+ 138: iload         6
+ 140: bipush        24
+ 142: iadd
+ 143: iaload
+ 144: iadd
+ 145: aload         13
+ 147: iload         6
+ 149: bipush        32
+ 151: iadd
+ 152: iaload
+ 153: iadd
+ 154: aload         13
+ 156: iload         6
+ 158: bipush        40
+ 160: iadd
+ 161: iaload
+ 162: iadd
+ 163: aload         13
+ 165: iload         6
+ 167: bipush        48
+ 169: iadd
+ 170: iaload
+ 171: iadd
+ 172: aload         13
+ 174: iload         6
+ 176: bipush        56
+ 178: iadd
+ 179: iaload
+ 180: iadd
+ 181: istore        17
+ 183: aload         10
+ 185: iload         6
+ 187: bipush        16
+ 189: iadd
+ 190: iaload
+ 191: aload         10
+ 193: iload         6
+ 195: bipush        24
+ 197: iadd
+ 198: iaload
+ 199: iadd
+ 200: aload         13
+ 202: iload         6
+ 204: bipush        64
+ 206: iadd
+ 207: iaload
+ 208: iadd
+ 209: aload         13
+ 211: iload         6
+ 213: bipush        72
+ 215: iadd
+ 216: iaload
+ 217: iadd
+ 218: aload         13
+ 220: iload         6
+ 222: bipush        80
+ 224: iadd
+ 225: iaload
+ 226: iadd
+ 227: aload         13
+ 229: iload         6
+ 231: bipush        88
+ 233: iadd
+ 234: iaload
+ 235: iadd
+ 236: aload         13
+ 238: iload         6
+ 240: bipush        96
+ 242: iadd
+ 243: iaload
+ 244: iadd
+ 245: aload         13
+ 247: iload         6
+ 249: bipush        104
+ 251: iadd
+ 252: iaload
+ 253: iadd
+ 254: aload         13
+ 256: iload         6
+ 258: bipush        112
+ 260: iadd
+ 261: iaload
+ 262: iadd
+ 263: aload         13
+ 265: iload         6
+ 267: bipush        120
+ 269: iadd
+ 270: iaload
+ 271: iadd
+ 272: istore        18
+ 274: aload         11
+ 276: iload         6
+ 278: iload         17
+ 280: iconst_3
+ 281: ishl
+ 282: iload         17
+ 284: bipush        29
+ 286: ishr
+ 287: ior
+ 288: iload         17
+ 290: bipush        13
+ 292: ishl
+ 293: iload         17
+ 295: bipush        19
+ 297: ishr
+ 298: ior
+ 299: ixor
+ 300: iload         17
+ 302: bipush        29
+ 304: ishl
+ 305: iload         17
+ 307: iconst_3
+ 308: ishr
+ 309: ior
+ 310: ixor
+ 311: iload         18
+ 313: iconst_5
+ 314: ishl
+ 315: iload         18
+ 317: bipush        27
+ 319: ishr
+ 320: ior
+ 321: iload         18
+ 323: bipush        19
+ 325: ishl
+ 326: iload         18
+ 328: bipush        13
+ 330: ishr
+ 331: ior
+ 332: ixor
+ 333: iload         18
+ 335: bipush        27
+ 337: ishl
+ 338: iload         18
+ 340: iconst_5
+ 341: ishr
+ 342: ior
+ 343: ixor
+ 344: iadd
+ 345: iastore
+ 346: iload         6
+ 348: iconst_1
+ 349: iadd
+ 350: i2s
+ 351: istore        6
+ 353: goto          91
+ 356: iconst_0
+ 357: istore        7
+ 359: iload         7
+ 361: aload_1
+ 362: getfield      #7                  // Field Tangle$hashState.rounds:C
+ 365: iconst_2
+ 366: idiv
+ 367: if_icmpge     887
+ 370: iload         7
+ 372: iconst_4
+ 373: imul
+ 374: i2s
+ 375: istore        8
+ 377: aload         12
+ 379: iconst_0
+ 380: aload         11
+ 382: iconst_0
+ 383: iaload
+ 384: aload         11
+ 386: iconst_3
+ 387: iaload
+ 388: ixor
+ 389: aload         11
+ 391: bipush        6
+ 393: iaload
+ 394: ixor
+ 395: aload         11
+ 397: bipush        7
+ 399: iaload
+ 400: ixor
+ 401: iastore
+ 402: aload         12
+ 404: iconst_1
+ 405: aload         11
+ 407: iconst_0
+ 408: iaload
+ 409: aload         11
+ 411: iconst_1
+ 412: iaload
+ 413: ixor
+ 414: aload         11
+ 416: iconst_3
+ 417: iaload
+ 418: ixor
+ 419: aload         11
+ 421: bipush        6
+ 423: iaload
+ 424: ixor
+ 425: iastore
+ 426: aload         12
+ 428: iconst_2
+ 429: aload         11
+ 431: iconst_0
+ 432: iaload
+ 433: aload         11
+ 435: iconst_1
+ 436: iaload
+ 437: ixor
+ 438: aload         11
+ 440: iconst_3
+ 441: iaload
+ 442: ixor
+ 443: aload         11
+ 445: iconst_4
+ 446: iaload
+ 447: ixor
+ 448: aload         11
+ 450: iconst_5
+ 451: iaload
+ 452: ixor
+ 453: iastore
+ 454: aload         12
+ 456: iconst_3
+ 457: aload         11
+ 459: iconst_4
+ 460: iaload
+ 461: aload         11
+ 463: iconst_5
+ 464: iaload
+ 465: ixor
+ 466: aload         11
+ 468: bipush        6
+ 470: iaload
+ 471: ixor
+ 472: aload         11
+ 474: bipush        7
+ 476: iaload
+ 477: ixor
+ 478: iastore
+ 479: aload         12
+ 481: iconst_4
+ 482: aload         11
+ 484: iconst_0
+ 485: iaload
+ 486: aload         11
+ 488: iconst_2
+ 489: iaload
+ 490: ixor
+ 491: aload         11
+ 493: bipush        7
+ 495: iaload
+ 496: ixor
+ 497: iastore
+ 498: aload         12
+ 500: iconst_5
+ 501: aload         11
+ 503: iconst_2
+ 504: iaload
+ 505: aload         11
+ 507: iconst_5
+ 508: iaload
+ 509: ixor
+ 510: aload         11
+ 512: bipush        6
+ 514: iaload
+ 515: ixor
+ 516: aload         11
+ 518: bipush        7
+ 520: iaload
+ 521: ixor
+ 522: iastore
+ 523: aload         12
+ 525: bipush        6
+ 527: aload         11
+ 529: iconst_2
+ 530: iaload
+ 531: aload         11
+ 533: iconst_3
+ 534: iaload
+ 535: ixor
+ 536: aload         11
+ 538: iconst_4
+ 539: iaload
+ 540: ixor
+ 541: aload         11
+ 543: bipush        6
+ 545: iaload
+ 546: ixor
+ 547: aload         11
+ 549: bipush        7
+ 551: iaload
+ 552: ixor
+ 553: iastore
+ 554: aload         12
+ 556: bipush        7
+ 558: aload         11
+ 560: iconst_0
+ 561: iaload
+ 562: aload         11
+ 564: iconst_4
+ 565: iaload
+ 566: ixor
+ 567: aload         11
+ 569: bipush        6
+ 571: iaload
+ 572: ixor
+ 573: iastore
+ 574: aload         9
+ 576: iload         8
+ 578: aload         12
+ 580: iconst_0
+ 581: iaload
+ 582: aload         12
+ 584: iconst_1
+ 585: iaload
+ 586: getstatic     #216                // Field K:[I
+ 589: iload         8
+ 591: sipush        256
+ 594: irem
+ 595: iaload
+ 596: ior
+ 597: iand
+ 598: aload         12
+ 600: iconst_1
+ 601: iaload
+ 602: getstatic     #216                // Field K:[I
+ 605: iload         8
+ 607: sipush        256
+ 610: irem
+ 611: iaload
+ 612: iand
+ 613: ior
+ 614: aload         13
+ 616: iload         8
+ 618: sipush        128
+ 621: irem
+ 622: iaload
+ 623: iadd
+ 624: iastore
+ 625: aload         9
+ 627: iload         8
+ 629: iconst_1
+ 630: iadd
+ 631: aload         12
+ 633: iconst_3
+ 634: iaload
+ 635: iconst_m1
+ 636: ixor
+ 637: aload         12
+ 639: iconst_2
+ 640: iaload
+ 641: getstatic     #216                // Field K:[I
+ 644: iload         8
+ 646: iconst_1
+ 647: iadd
+ 648: sipush        256
+ 651: irem
+ 652: iaload
+ 653: ior
+ 654: iand
+ 655: aload         12
+ 657: iconst_2
+ 658: iaload
+ 659: getstatic     #216                // Field K:[I
+ 662: iload         8
+ 664: iconst_1
+ 665: iadd
+ 666: sipush        256
+ 669: irem
+ 670: iaload
+ 671: iand
+ 672: ior
+ 673: aload         13
+ 675: iload         8
+ 677: iconst_1
+ 678: iadd
+ 679: sipush        128
+ 682: irem
+ 683: iaload
+ 684: iadd
+ 685: iastore
+ 686: aload         9
+ 688: iload         8
+ 690: iconst_2
+ 691: iadd
+ 692: aload         12
+ 694: iconst_4
+ 695: iaload
+ 696: aload         12
+ 698: iconst_5
+ 699: iaload
+ 700: getstatic     #216                // Field K:[I
+ 703: iload         8
+ 705: iconst_2
+ 706: iadd
+ 707: sipush        256
+ 710: irem
+ 711: iaload
+ 712: ior
+ 713: iand
+ 714: aload         12
+ 716: iconst_5
+ 717: iaload
+ 718: getstatic     #216                // Field K:[I
+ 721: iload         8
+ 723: iconst_2
+ 724: iadd
+ 725: sipush        256
+ 728: irem
+ 729: iaload
+ 730: iand
+ 731: ior
+ 732: aload         13
+ 734: iload         8
+ 736: iconst_2
+ 737: iadd
+ 738: sipush        128
+ 741: irem
+ 742: iaload
+ 743: iadd
+ 744: iastore
+ 745: aload         9
+ 747: iload         8
+ 749: iconst_3
+ 750: iadd
+ 751: aload         12
+ 753: bipush        7
+ 755: iaload
+ 756: iconst_m1
+ 757: ixor
+ 758: aload         12
+ 760: bipush        6
+ 762: iaload
+ 763: getstatic     #216                // Field K:[I
+ 766: iload         8
+ 768: iconst_3
+ 769: iadd
+ 770: sipush        256
+ 773: irem
+ 774: iaload
+ 775: ior
+ 776: iand
+ 777: aload         12
+ 779: bipush        6
+ 781: iaload
+ 782: getstatic     #216                // Field K:[I
+ 785: iload         8
+ 787: iconst_3
+ 788: iadd
+ 789: sipush        256
+ 792: irem
+ 793: iaload
+ 794: iand
+ 795: ior
+ 796: aload         13
+ 798: iload         8
+ 800: iconst_3
+ 801: iadd
+ 802: sipush        128
+ 805: irem
+ 806: iaload
+ 807: iadd
+ 808: iastore
+ 809: aload         11
+ 811: iconst_0
+ 812: aload         12
+ 814: iconst_0
+ 815: iaload
+ 816: iastore
+ 817: aload         11
+ 819: iconst_1
+ 820: aload         12
+ 822: iconst_1
+ 823: iaload
+ 824: iastore
+ 825: aload         11
+ 827: iconst_2
+ 828: aload         12
+ 830: iconst_2
+ 831: iaload
+ 832: iastore
+ 833: aload         11
+ 835: iconst_3
+ 836: aload         12
+ 838: iconst_3
+ 839: iaload
+ 840: iastore
+ 841: aload         11
+ 843: iconst_4
+ 844: aload         12
+ 846: iconst_4
+ 847: iaload
+ 848: iastore
+ 849: aload         11
+ 851: iconst_5
+ 852: aload         12
+ 854: iconst_5
+ 855: iaload
+ 856: iastore
+ 857: aload         11
+ 859: bipush        6
+ 861: aload         12
+ 863: bipush        6
+ 865: iaload
+ 866: iastore
+ 867: aload         11
+ 869: bipush        7
+ 871: aload         12
+ 873: bipush        7
+ 875: iaload
+ 876: iastore
+ 877: iload         7
+ 879: iconst_1
+ 880: iadd
+ 881: i2s
+ 882: istore        7
+ 884: goto          359
+ 887: iconst_0
+ 888: istore        5
+ 890: iconst_0
+ 891: istore        6
+ 893: iload         6
+ 895: aload_1
+ 896: getfield      #7                  // Field Tangle$hashState.rounds:C
+ 899: if_icmpge     1703
+ 902: iload         6
+ 904: iconst_2
+ 905: imul
+ 906: i2s
+ 907: istore        8
+ 909: aload         9
+ 911: iload         8
+ 913: iaload
+ 914: aload         9
+ 916: iload         8
+ 918: iconst_1
+ 919: iadd
+ 920: iaload
+ 921: iadd
+ 922: istore        16
+ 924: iload         5
+ 926: getstatic     #217                // Field SBOX:[C
+ 929: iload         16
+ 931: iload         16
+ 933: bipush        8
+ 935: ishr
+ 936: ixor
+ 937: iload         16
+ 939: bipush        16
+ 941: ishr
+ 942: ixor
+ 943: iload         16
+ 945: bipush        24
+ 947: ishr
+ 948: ixor
+ 949: i2s
+ 950: caload
+ 951: ixor
+ 952: i2c
+ 953: istore        5
+ 955: iload         5
+ 957: bipush        16
+ 959: irem
+ 960: i2c
+ 961: istore_3
+ 962: iload         5
+ 964: iconst_4
+ 965: ishr
+ 966: i2c
+ 967: istore        4
+ 969: iload         6
+ 971: iconst_2
+ 972: irem
+ 973: ifne          1323
+ 976: aload         10
+ 978: iload_3
+ 979: iaload
+ 980: aload         10
+ 982: iload         6
+ 984: bipush        32
+ 986: irem
+ 987: iaload
+ 988: aload         10
+ 990: iload         4
+ 992: bipush        16
+ 994: iadd
+ 995: iaload
+ 996: iconst_3
+ 997: ishl
+ 998: aload         10
+1000: iload         4
+1002: bipush        16
+1004: iadd
+1005: iaload
+1006: bipush        29
+1008: ishr
+1009: ior
+1010: aload         10
+1012: iload         4
+1014: bipush        16
+1016: iadd
+1017: iaload
+1018: bipush        13
+1020: ishl
+1021: aload         10
+1023: iload         4
+1025: bipush        16
+1027: iadd
+1028: iaload
+1029: bipush        19
+1031: ishr
+1032: ior
+1033: ixor
+1034: aload         10
+1036: iload         4
+1038: bipush        16
+1040: iadd
+1041: iaload
+1042: bipush        29
+1044: ishl
+1045: aload         10
+1047: iload         4
+1049: bipush        16
+1051: iadd
+1052: iaload
+1053: iconst_3
+1054: ishr
+1055: ior
+1056: ixor
+1057: ior
+1058: iand
+1059: aload         10
+1061: iload         6
+1063: bipush        32
+1065: irem
+1066: iaload
+1067: aload         10
+1069: iload         4
+1071: bipush        16
+1073: iadd
+1074: iaload
+1075: iconst_3
+1076: ishl
+1077: aload         10
+1079: iload         4
+1081: bipush        16
+1083: iadd
+1084: iaload
+1085: bipush        29
+1087: ishr
+1088: ior
+1089: aload         10
+1091: iload         4
+1093: bipush        16
+1095: iadd
+1096: iaload
+1097: bipush        13
+1099: ishl
+1100: aload         10
+1102: iload         4
+1104: bipush        16
+1106: iadd
+1107: iaload
+1108: bipush        19
+1110: ishr
+1111: ior
+1112: ixor
+1113: aload         10
+1115: iload         4
+1117: bipush        16
+1119: iadd
+1120: iaload
+1121: bipush        29
+1123: ishl
+1124: aload         10
+1126: iload         4
+1128: bipush        16
+1130: iadd
+1131: iaload
+1132: iconst_3
+1133: ishr
+1134: ior
+1135: ixor
+1136: iand
+1137: ior
+1138: aload         9
+1140: iload         8
+1142: iaload
+1143: iadd
+1144: getstatic     #216                // Field K:[I
+1147: iload         5
+1149: iaload
+1150: iadd
+1151: istore        14
+1153: aload         10
+1155: iload         4
+1157: iaload
+1158: aload         10
+1160: iload         6
+1162: bipush        8
+1164: iadd
+1165: bipush        32
+1167: irem
+1168: iaload
+1169: aload         10
+1171: iload_3
+1172: bipush        16
+1174: iadd
+1175: iaload
+1176: iconst_5
+1177: ishl
+1178: aload         10
+1180: iload_3
+1181: bipush        16
+1183: iadd
+1184: iaload
+1185: bipush        27
+1187: ishr
+1188: ior
+1189: aload         10
+1191: iload_3
+1192: bipush        16
+1194: iadd
+1195: iaload
+1196: bipush        19
+1198: ishl
+1199: aload         10
+1201: iload_3
+1202: bipush        16
+1204: iadd
+1205: iaload
+1206: bipush        13
+1208: ishr
+1209: ior
+1210: ixor
+1211: aload         10
+1213: iload_3
+1214: bipush        16
+1216: iadd
+1217: iaload
+1218: bipush        27
+1220: ishl
+1221: aload         10
+1223: iload_3
+1224: bipush        16
+1226: iadd
+1227: iaload
+1228: iconst_5
+1229: ishr
+1230: ior
+1231: ixor
+1232: ior
+1233: iand
+1234: aload         10
+1236: iload         6
+1238: bipush        8
+1240: iadd
+1241: bipush        32
+1243: irem
+1244: iaload
+1245: aload         10
+1247: iload_3
+1248: bipush        16
+1250: iadd
+1251: iaload
+1252: iconst_5
+1253: ishl
+1254: aload         10
+1256: iload_3
+1257: bipush        16
+1259: iadd
+1260: iaload
+1261: bipush        27
+1263: ishr
+1264: ior
+1265: aload         10
+1267: iload_3
+1268: bipush        16
+1270: iadd
+1271: iaload
+1272: bipush        19
+1274: ishl
+1275: aload         10
+1277: iload_3
+1278: bipush        16
+1280: iadd
+1281: iaload
+1282: bipush        13
+1284: ishr
+1285: ior
+1286: ixor
+1287: aload         10
+1289: iload_3
+1290: bipush        16
+1292: iadd
+1293: iaload
+1294: bipush        27
+1296: ishl
+1297: aload         10
+1299: iload_3
+1300: bipush        16
+1302: iadd
+1303: iaload
+1304: iconst_5
+1305: ishr
+1306: ior
+1307: ixor
+1308: iand
+1309: ior
+1310: aload         9
+1312: iload         8
+1314: iconst_1
+1315: iadd
+1316: iaload
+1317: iadd
+1318: istore        15
+1320: goto          1661
+1323: aload         10
+1325: iload         6
+1327: bipush        32
+1329: irem
+1330: iaload
+1331: iconst_m1
+1332: ixor
+1333: aload         10
+1335: iload_3
+1336: iaload
+1337: aload         10
+1339: iload         4
+1341: bipush        16
+1343: iadd
+1344: iaload
+1345: iconst_3
+1346: ishl
+1347: aload         10
+1349: iload         4
+1351: bipush        16
+1353: iadd
+1354: iaload
+1355: bipush        29
+1357: ishr
+1358: ior
+1359: aload         10
+1361: iload         4
+1363: bipush        16
+1365: iadd
+1366: iaload
+1367: bipush        13
+1369: ishl
+1370: aload         10
+1372: iload         4
+1374: bipush        16
+1376: iadd
+1377: iaload
+1378: bipush        19
+1380: ishr
+1381: ior
+1382: ixor
+1383: aload         10
+1385: iload         4
+1387: bipush        16
+1389: iadd
+1390: iaload
+1391: bipush        29
+1393: ishl
+1394: aload         10
+1396: iload         4
+1398: bipush        16
+1400: iadd
+1401: iaload
+1402: iconst_3
+1403: ishr
+1404: ior
+1405: ixor
+1406: ior
+1407: iand
+1408: aload         10
+1410: iload_3
+1411: iaload
+1412: aload         10
+1414: iload         4
+1416: bipush        16
+1418: iadd
+1419: iaload
+1420: iconst_3
+1421: ishl
+1422: aload         10
+1424: iload         4
+1426: bipush        16
+1428: iadd
+1429: iaload
+1430: bipush        29
+1432: ishr
+1433: ior
+1434: aload         10
+1436: iload         4
+1438: bipush        16
+1440: iadd
+1441: iaload
+1442: bipush        13
+1444: ishl
+1445: aload         10
+1447: iload         4
+1449: bipush        16
+1451: iadd
+1452: iaload
+1453: bipush        19
+1455: ishr
+1456: ior
+1457: ixor
+1458: aload         10
+1460: iload         4
+1462: bipush        16
+1464: iadd
+1465: iaload
+1466: bipush        29
+1468: ishl
+1469: aload         10
+1471: iload         4
+1473: bipush        16
+1475: iadd
+1476: iaload
+1477: iconst_3
+1478: ishr
+1479: ior
+1480: ixor
+1481: iand
+1482: ior
+1483: aload         9
+1485: iload         8
+1487: iaload
+1488: iadd
+1489: getstatic     #216                // Field K:[I
+1492: iload         5
+1494: iaload
+1495: iadd
+1496: istore        14
+1498: aload         10
+1500: iload         6
+1502: bipush        8
+1504: iadd
+1505: bipush        32
+1507: irem
+1508: iaload
+1509: iconst_m1
+1510: ixor
+1511: aload         10
+1513: iload         4
+1515: iaload
+1516: aload         10
+1518: iload_3
+1519: bipush        16
+1521: iadd
+1522: iaload
+1523: iconst_5
+1524: ishl
+1525: aload         10
+1527: iload_3
+1528: bipush        16
+1530: iadd
+1531: iaload
+1532: bipush        27
+1534: ishr
+1535: ior
+1536: aload         10
+1538: iload_3
+1539: bipush        16
+1541: iadd
+1542: iaload
+1543: bipush        19
+1545: ishl
+1546: aload         10
+1548: iload_3
+1549: bipush        16
+1551: iadd
+1552: iaload
+1553: bipush        13
+1555: ishr
+1556: ior
+1557: ixor
+1558: aload         10
+1560: iload_3
+1561: bipush        16
+1563: iadd
+1564: iaload
+1565: bipush        27
+1567: ishl
+1568: aload         10
+1570: iload_3
+1571: bipush        16
+1573: iadd
+1574: iaload
+1575: iconst_5
+1576: ishr
+1577: ior
+1578: ixor
+1579: ior
+1580: iand
+1581: aload         10
+1583: iload         4
+1585: iaload
+1586: aload         10
+1588: iload_3
+1589: bipush        16
+1591: iadd
+1592: iaload
+1593: iconst_5
+1594: ishl
+1595: aload         10
+1597: iload_3
+1598: bipush        16
+1600: iadd
+1601: iaload
+1602: bipush        27
+1604: ishr
+1605: ior
+1606: aload         10
+1608: iload_3
+1609: bipush        16
+1611: iadd
+1612: iaload
+1613: bipush        19
+1615: ishl
+1616: aload         10
+1618: iload_3
+1619: bipush        16
+1621: iadd
+1622: iaload
+1623: bipush        13
+1625: ishr
+1626: ior
+1627: ixor
+1628: aload         10
+1630: iload_3
+1631: bipush        16
+1633: iadd
+1634: iaload
+1635: bipush        27
+1637: ishl
+1638: aload         10
+1640: iload_3
+1641: bipush        16
+1643: iadd
+1644: iaload
+1645: iconst_5
+1646: ishr
+1647: ior
+1648: ixor
+1649: iand
+1650: ior
+1651: aload         9
+1653: iload         8
+1655: iconst_1
+1656: iadd
+1657: iaload
+1658: iadd
+1659: istore        15
+1661: aload         10
+1663: iload         6
+1665: bipush        32
+1667: irem
+1668: dup2
+1669: iaload
+1670: iload         15
+1672: iadd
+1673: iastore
+1674: aload         10
+1676: iload         6
+1678: bipush        16
+1680: iadd
+1681: bipush        32
+1683: irem
+1684: dup2
+1685: iaload
+1686: iload         14
+1688: iload         15
+1690: iadd
+1691: ixor
+1692: iastore
+1693: iload         6
+1695: iconst_1
+1696: iadd
+1697: i2s
+1698: istore        6
+1700: goto          893
+1703: iconst_0
+1704: istore        6
+1706: iload         6
+1708: bipush        32
+1710: if_icmpge     1738
+1713: aload_1
+1714: getfield      #8                  // Field Tangle$hashState.H:[I
+1717: iload         6
+1719: dup2
+1720: iaload
+1721: aload         10
+1723: iload         6
+1725: iaload
+1726: iadd
+1727: iastore
+1728: iload         6
+1730: iconst_1
+1731: iadd
+1732: i2s
+1733: istore        6
+1735: goto          1706
+1738: return
+
+static {};
+  Code:
+   0: sipush        256
+   3: newarray       char
+   5: dup
+   6: iconst_0
+   7: bipush        99
+   9: castore
+  10: dup
+  11: iconst_1
+  12: bipush        124
+  14: castore
+  15: dup
+  16: iconst_2
+  17: bipush        119
+  19: castore
+  20: dup
+  21: iconst_3
+  22: bipush        123
+  24: castore
+  25: dup
+  26: iconst_4
+  27: sipush        242
+  30: castore
+  31: dup
+  32: iconst_5
+  33: bipush        107
+  35: castore
+  36: dup
+  37: bipush        6
+  39: bipush        111
+  41: castore
+  42: dup
+  43: bipush        7
+  45: sipush        197
+  48: castore
+  49: dup
+  50: bipush        8
+  52: bipush        48
+  54: castore
+  55: dup
+  56: bipush        9
+  58: iconst_1
+  59: castore
+  60: dup
+  61: bipush        10
+  63: bipush        103
+  65: castore
+  66: dup
+  67: bipush        11
+  69: bipush        43
+  71: castore
+  72: dup
+  73: bipush        12
+  75: sipush        254
+  78: castore
+  79: dup
+  80: bipush        13
+  82: sipush        215
+  85: castore
+  86: dup
+  87: bipush        14
+  89: sipush        171
+  92: castore
+  93: dup
+  94: bipush        15
+  96: bipush        118
+  98: castore
+  99: dup
+ 100: bipush        16
+ 102: sipush        202
+ 105: castore
+ 106: dup
+ 107: bipush        17
+ 109: sipush        130
+ 112: castore
+ 113: dup
+ 114: bipush        18
+ 116: sipush        201
+ 119: castore
+ 120: dup
+ 121: bipush        19
+ 123: bipush        125
+ 125: castore
+ 126: dup
+ 127: bipush        20
+ 129: sipush        250
+ 132: castore
+ 133: dup
+ 134: bipush        21
+ 136: bipush        89
+ 138: castore
+ 139: dup
+ 140: bipush        22
+ 142: bipush        71
+ 144: castore
+ 145: dup
+ 146: bipush        23
+ 148: sipush        240
+ 151: castore
+ 152: dup
+ 153: bipush        24
+ 155: sipush        173
+ 158: castore
+ 159: dup
+ 160: bipush        25
+ 162: sipush        212
+ 165: castore
+ 166: dup
+ 167: bipush        26
+ 169: sipush        162
+ 172: castore
+ 173: dup
+ 174: bipush        27
+ 176: sipush        175
+ 179: castore
+ 180: dup
+ 181: bipush        28
+ 183: sipush        156
+ 186: castore
+ 187: dup
+ 188: bipush        29
+ 190: sipush        164
+ 193: castore
+ 194: dup
+ 195: bipush        30
+ 197: bipush        114
+ 199: castore
+ 200: dup
+ 201: bipush        31
+ 203: sipush        192
+ 206: castore
+ 207: dup
+ 208: bipush        32
+ 210: sipush        183
+ 213: castore
+ 214: dup
+ 215: bipush        33
+ 217: sipush        253
+ 220: castore
+ 221: dup
+ 222: bipush        34
+ 224: sipush        147
+ 227: castore
+ 228: dup
+ 229: bipush        35
+ 231: bipush        38
+ 233: castore
+ 234: dup
+ 235: bipush        36
+ 237: bipush        54
+ 239: castore
+ 240: dup
+ 241: bipush        37
+ 243: bipush        63
+ 245: castore
+ 246: dup
+ 247: bipush        38
+ 249: sipush        247
+ 252: castore
+ 253: dup
+ 254: bipush        39
+ 256: sipush        204
+ 259: castore
+ 260: dup
+ 261: bipush        40
+ 263: bipush        52
+ 265: castore
+ 266: dup
+ 267: bipush        41
+ 269: sipush        165
+ 272: castore
+ 273: dup
+ 274: bipush        42
+ 276: sipush        229
+ 279: castore
+ 280: dup
+ 281: bipush        43
+ 283: sipush        241
+ 286: castore
+ 287: dup
+ 288: bipush        44
+ 290: bipush        113
+ 292: castore
+ 293: dup
+ 294: bipush        45
+ 296: sipush        216
+ 299: castore
+ 300: dup
+ 301: bipush        46
+ 303: bipush        49
+ 305: castore
+ 306: dup
+ 307: bipush        47
+ 309: bipush        21
+ 311: castore
+ 312: dup
+ 313: bipush        48
+ 315: iconst_4
+ 316: castore
+ 317: dup
+ 318: bipush        49
+ 320: sipush        199
+ 323: castore
+ 324: dup
+ 325: bipush        50
+ 327: bipush        35
+ 329: castore
+ 330: dup
+ 331: bipush        51
+ 333: sipush        195
+ 336: castore
+ 337: dup
+ 338: bipush        52
+ 340: bipush        24
+ 342: castore
+ 343: dup
+ 344: bipush        53
+ 346: sipush        150
+ 349: castore
+ 350: dup
+ 351: bipush        54
+ 353: iconst_5
+ 354: castore
+ 355: dup
+ 356: bipush        55
+ 358: sipush        154
+ 361: castore
+ 362: dup
+ 363: bipush        56
+ 365: bipush        7
+ 367: castore
+ 368: dup
+ 369: bipush        57
+ 371: bipush        18
+ 373: castore
+ 374: dup
+ 375: bipush        58
+ 377: sipush        128
+ 380: castore
+ 381: dup
+ 382: bipush        59
+ 384: sipush        226
+ 387: castore
+ 388: dup
+ 389: bipush        60
+ 391: sipush        235
+ 394: castore
+ 395: dup
+ 396: bipush        61
+ 398: bipush        39
+ 400: castore
+ 401: dup
+ 402: bipush        62
+ 404: sipush        178
+ 407: castore
+ 408: dup
+ 409: bipush        63
+ 411: bipush        117
+ 413: castore
+ 414: dup
+ 415: bipush        64
+ 417: bipush        9
+ 419: castore
+ 420: dup
+ 421: bipush        65
+ 423: sipush        131
+ 426: castore
+ 427: dup
+ 428: bipush        66
+ 430: bipush        44
+ 432: castore
+ 433: dup
+ 434: bipush        67
+ 436: bipush        26
+ 438: castore
+ 439: dup
+ 440: bipush        68
+ 442: bipush        27
+ 444: castore
+ 445: dup
+ 446: bipush        69
+ 448: bipush        110
+ 450: castore
+ 451: dup
+ 452: bipush        70
+ 454: bipush        90
+ 456: castore
+ 457: dup
+ 458: bipush        71
+ 460: sipush        160
+ 463: castore
+ 464: dup
+ 465: bipush        72
+ 467: bipush        82
+ 469: castore
+ 470: dup
+ 471: bipush        73
+ 473: bipush        59
+ 475: castore
+ 476: dup
+ 477: bipush        74
+ 479: sipush        214
+ 482: castore
+ 483: dup
+ 484: bipush        75
+ 486: sipush        179
+ 489: castore
+ 490: dup
+ 491: bipush        76
+ 493: bipush        41
+ 495: castore
+ 496: dup
+ 497: bipush        77
+ 499: sipush        227
+ 502: castore
+ 503: dup
+ 504: bipush        78
+ 506: bipush        47
+ 508: castore
+ 509: dup
+ 510: bipush        79
+ 512: sipush        132
+ 515: castore
+ 516: dup
+ 517: bipush        80
+ 519: bipush        83
+ 521: castore
+ 522: dup
+ 523: bipush        81
+ 525: sipush        209
+ 528: castore
+ 529: dup
+ 530: bipush        82
+ 532: iconst_0
+ 533: castore
+ 534: dup
+ 535: bipush        83
+ 537: sipush        237
+ 540: castore
+ 541: dup
+ 542: bipush        84
+ 544: bipush        32
+ 546: castore
+ 547: dup
+ 548: bipush        85
+ 550: sipush        252
+ 553: castore
+ 554: dup
+ 555: bipush        86
+ 557: sipush        177
+ 560: castore
+ 561: dup
+ 562: bipush        87
+ 564: bipush        91
+ 566: castore
+ 567: dup
+ 568: bipush        88
+ 570: bipush        106
+ 572: castore
+ 573: dup
+ 574: bipush        89
+ 576: sipush        203
+ 579: castore
+ 580: dup
+ 581: bipush        90
+ 583: sipush        190
+ 586: castore
+ 587: dup
+ 588: bipush        91
+ 590: bipush        57
+ 592: castore
+ 593: dup
+ 594: bipush        92
+ 596: bipush        74
+ 598: castore
+ 599: dup
+ 600: bipush        93
+ 602: bipush        76
+ 604: castore
+ 605: dup
+ 606: bipush        94
+ 608: bipush        88
+ 610: castore
+ 611: dup
+ 612: bipush        95
+ 614: sipush        207
+ 617: castore
+ 618: dup
+ 619: bipush        96
+ 621: sipush        208
+ 624: castore
+ 625: dup
+ 626: bipush        97
+ 628: sipush        239
+ 631: castore
+ 632: dup
+ 633: bipush        98
+ 635: sipush        170
+ 638: castore
+ 639: dup
+ 640: bipush        99
+ 642: sipush        251
+ 645: castore
+ 646: dup
+ 647: bipush        100
+ 649: bipush        67
+ 651: castore
+ 652: dup
+ 653: bipush        101
+ 655: bipush        77
+ 657: castore
+ 658: dup
+ 659: bipush        102
+ 661: bipush        51
+ 663: castore
+ 664: dup
+ 665: bipush        103
+ 667: sipush        133
+ 670: castore
+ 671: dup
+ 672: bipush        104
+ 674: bipush        69
+ 676: castore
+ 677: dup
+ 678: bipush        105
+ 680: sipush        249
+ 683: castore
+ 684: dup
+ 685: bipush        106
+ 687: iconst_2
+ 688: castore
+ 689: dup
+ 690: bipush        107
+ 692: bipush        127
+ 694: castore
+ 695: dup
+ 696: bipush        108
+ 698: bipush        80
+ 700: castore
+ 701: dup
+ 702: bipush        109
+ 704: bipush        60
+ 706: castore
+ 707: dup
+ 708: bipush        110
+ 710: sipush        159
+ 713: castore
+ 714: dup
+ 715: bipush        111
+ 717: sipush        168
+ 720: castore
+ 721: dup
+ 722: bipush        112
+ 724: bipush        81
+ 726: castore
+ 727: dup
+ 728: bipush        113
+ 730: sipush        163
+ 733: castore
+ 734: dup
+ 735: bipush        114
+ 737: bipush        64
+ 739: castore
+ 740: dup
+ 741: bipush        115
+ 743: sipush        143
+ 746: castore
+ 747: dup
+ 748: bipush        116
+ 750: sipush        146
+ 753: castore
+ 754: dup
+ 755: bipush        117
+ 757: sipush        157
+ 760: castore
+ 761: dup
+ 762: bipush        118
+ 764: bipush        56
+ 766: castore
+ 767: dup
+ 768: bipush        119
+ 770: sipush        245
+ 773: castore
+ 774: dup
+ 775: bipush        120
+ 777: sipush        188
+ 780: castore
+ 781: dup
+ 782: bipush        121
+ 784: sipush        182
+ 787: castore
+ 788: dup
+ 789: bipush        122
+ 791: sipush        218
+ 794: castore
+ 795: dup
+ 796: bipush        123
+ 798: bipush        33
+ 800: castore
+ 801: dup
+ 802: bipush        124
+ 804: bipush        16
+ 806: castore
+ 807: dup
+ 808: bipush        125
+ 810: sipush        255
+ 813: castore
+ 814: dup
+ 815: bipush        126
+ 817: sipush        243
+ 820: castore
+ 821: dup
+ 822: bipush        127
+ 824: sipush        210
+ 827: castore
+ 828: dup
+ 829: sipush        128
+ 832: sipush        205
+ 835: castore
+ 836: dup
+ 837: sipush        129
+ 840: bipush        12
+ 842: castore
+ 843: dup
+ 844: sipush        130
+ 847: bipush        19
+ 849: castore
+ 850: dup
+ 851: sipush        131
+ 854: sipush        236
+ 857: castore
+ 858: dup
+ 859: sipush        132
+ 862: bipush        95
+ 864: castore
+ 865: dup
+ 866: sipush        133
+ 869: sipush        151
+ 872: castore
+ 873: dup
+ 874: sipush        134
+ 877: bipush        68
+ 879: castore
+ 880: dup
+ 881: sipush        135
+ 884: bipush        23
+ 886: castore
+ 887: dup
+ 888: sipush        136
+ 891: sipush        196
+ 894: castore
+ 895: dup
+ 896: sipush        137
+ 899: sipush        167
+ 902: castore
+ 903: dup
+ 904: sipush        138
+ 907: bipush        126
+ 909: castore
+ 910: dup
+ 911: sipush        139
+ 914: bipush        61
+ 916: castore
+ 917: dup
+ 918: sipush        140
+ 921: bipush        100
+ 923: castore
+ 924: dup
+ 925: sipush        141
+ 928: bipush        93
+ 930: castore
+ 931: dup
+ 932: sipush        142
+ 935: bipush        25
+ 937: castore
+ 938: dup
+ 939: sipush        143
+ 942: bipush        115
+ 944: castore
+ 945: dup
+ 946: sipush        144
+ 949: bipush        96
+ 951: castore
+ 952: dup
+ 953: sipush        145
+ 956: sipush        129
+ 959: castore
+ 960: dup
+ 961: sipush        146
+ 964: bipush        79
+ 966: castore
+ 967: dup
+ 968: sipush        147
+ 971: sipush        220
+ 974: castore
+ 975: dup
+ 976: sipush        148
+ 979: bipush        34
+ 981: castore
+ 982: dup
+ 983: sipush        149
+ 986: bipush        42
+ 988: castore
+ 989: dup
+ 990: sipush        150
+ 993: sipush        144
+ 996: castore
+ 997: dup
+ 998: sipush        151
+1001: sipush        136
+1004: castore
+1005: dup
+1006: sipush        152
+1009: bipush        70
+1011: castore
+1012: dup
+1013: sipush        153
+1016: sipush        238
+1019: castore
+1020: dup
+1021: sipush        154
+1024: sipush        184
+1027: castore
+1028: dup
+1029: sipush        155
+1032: bipush        20
+1034: castore
+1035: dup
+1036: sipush        156
+1039: sipush        222
+1042: castore
+1043: dup
+1044: sipush        157
+1047: bipush        94
+1049: castore
+1050: dup
+1051: sipush        158
+1054: bipush        11
+1056: castore
+1057: dup
+1058: sipush        159
+1061: sipush        219
+1064: castore
+1065: dup
+1066: sipush        160
+1069: sipush        224
+1072: castore
+1073: dup
+1074: sipush        161
+1077: bipush        50
+1079: castore
+1080: dup
+1081: sipush        162
+1084: bipush        58
+1086: castore
+1087: dup
+1088: sipush        163
+1091: bipush        10
+1093: castore
+1094: dup
+1095: sipush        164
+1098: bipush        73
+1100: castore
+1101: dup
+1102: sipush        165
+1105: bipush        6
+1107: castore
+1108: dup
+1109: sipush        166
+1112: bipush        36
+1114: castore
+1115: dup
+1116: sipush        167
+1119: bipush        92
+1121: castore
+1122: dup
+1123: sipush        168
+1126: sipush        194
+1129: castore
+1130: dup
+1131: sipush        169
+1134: sipush        211
+1137: castore
+1138: dup
+1139: sipush        170
+1142: sipush        172
+1145: castore
+1146: dup
+1147: sipush        171
+1150: bipush        98
+1152: castore
+1153: dup
+1154: sipush        172
+1157: sipush        145
+1160: castore
+1161: dup
+1162: sipush        173
+1165: sipush        149
+1168: castore
+1169: dup
+1170: sipush        174
+1173: sipush        228
+1176: castore
+1177: dup
+1178: sipush        175
+1181: bipush        121
+1183: castore
+1184: dup
+1185: sipush        176
+1188: sipush        231
+1191: castore
+1192: dup
+1193: sipush        177
+1196: sipush        200
+1199: castore
+1200: dup
+1201: sipush        178
+1204: bipush        55
+1206: castore
+1207: dup
+1208: sipush        179
+1211: bipush        109
+1213: castore
+1214: dup
+1215: sipush        180
+1218: sipush        141
+1221: castore
+1222: dup
+1223: sipush        181
+1226: sipush        213
+1229: castore
+1230: dup
+1231: sipush        182
+1234: bipush        78
+1236: castore
+1237: dup
+1238: sipush        183
+1241: sipush        169
+1244: castore
+1245: dup
+1246: sipush        184
+1249: bipush        108
+1251: castore
+1252: dup
+1253: sipush        185
+1256: bipush        86
+1258: castore
+1259: dup
+1260: sipush        186
+1263: sipush        244
+1266: castore
+1267: dup
+1268: sipush        187
+1271: sipush        234
+1274: castore
+1275: dup
+1276: sipush        188
+1279: bipush        101
+1281: castore
+1282: dup
+1283: sipush        189
+1286: bipush        122
+1288: castore
+1289: dup
+1290: sipush        190
+1293: sipush        174
+1296: castore
+1297: dup
+1298: sipush        191
+1301: bipush        8
+1303: castore
+1304: dup
+1305: sipush        192
+1308: sipush        186
+1311: castore
+1312: dup
+1313: sipush        193
+1316: bipush        120
+1318: castore
+1319: dup
+1320: sipush        194
+1323: bipush        37
+1325: castore
+1326: dup
+1327: sipush        195
+1330: bipush        46
+1332: castore
+1333: dup
+1334: sipush        196
+1337: bipush        28
+1339: castore
+1340: dup
+1341: sipush        197
+1344: sipush        166
+1347: castore
+1348: dup
+1349: sipush        198
+1352: sipush        180
+1355: castore
+1356: dup
+1357: sipush        199
+1360: sipush        198
+1363: castore
+1364: dup
+1365: sipush        200
+1368: sipush        232
+1371: castore
+1372: dup
+1373: sipush        201
+1376: sipush        221
+1379: castore
+1380: dup
+1381: sipush        202
+1384: bipush        116
+1386: castore
+1387: dup
+1388: sipush        203
+1391: bipush        31
+1393: castore
+1394: dup
+1395: sipush        204
+1398: bipush        75
+1400: castore
+1401: dup
+1402: sipush        205
+1405: sipush        189
+1408: castore
+1409: dup
+1410: sipush        206
+1413: sipush        139
+1416: castore
+1417: dup
+1418: sipush        207
+1421: sipush        138
+1424: castore
+1425: dup
+1426: sipush        208
+1429: bipush        112
+1431: castore
+1432: dup
+1433: sipush        209
+1436: bipush        62
+1438: castore
+1439: dup
+1440: sipush        210
+1443: sipush        181
+1446: castore
+1447: dup
+1448: sipush        211
+1451: bipush        102
+1453: castore
+1454: dup
+1455: sipush        212
+1458: bipush        72
+1460: castore
+1461: dup
+1462: sipush        213
+1465: iconst_3
+1466: castore
+1467: dup
+1468: sipush        214
+1471: sipush        246
+1474: castore
+1475: dup
+1476: sipush        215
+1479: bipush        14
+1481: castore
+1482: dup
+1483: sipush        216
+1486: bipush        97
+1488: castore
+1489: dup
+1490: sipush        217
+1493: bipush        53
+1495: castore
+1496: dup
+1497: sipush        218
+1500: bipush        87
+1502: castore
+1503: dup
+1504: sipush        219
+1507: sipush        185
+1510: castore
+1511: dup
+1512: sipush        220
+1515: sipush        134
+1518: castore
+1519: dup
+1520: sipush        221
+1523: sipush        193
+1526: castore
+1527: dup
+1528: sipush        222
+1531: bipush        29
+1533: castore
+1534: dup
+1535: sipush        223
+1538: sipush        158
+1541: castore
+1542: dup
+1543: sipush        224
+1546: sipush        225
+1549: castore
+1550: dup
+1551: sipush        225
+1554: sipush        248
+1557: castore
+1558: dup
+1559: sipush        226
+1562: sipush        152
+1565: castore
+1566: dup
+1567: sipush        227
+1570: bipush        17
+1572: castore
+1573: dup
+1574: sipush        228
+1577: bipush        105
+1579: castore
+1580: dup
+1581: sipush        229
+1584: sipush        217
+1587: castore
+1588: dup
+1589: sipush        230
+1592: sipush        142
+1595: castore
+1596: dup
+1597: sipush        231
+1600: sipush        148
+1603: castore
+1604: dup
+1605: sipush        232
+1608: sipush        155
+1611: castore
+1612: dup
+1613: sipush        233
+1616: bipush        30
+1618: castore
+1619: dup
+1620: sipush        234
+1623: sipush        135
+1626: castore
+1627: dup
+1628: sipush        235
+1631: sipush        233
+1634: castore
+1635: dup
+1636: sipush        236
+1639: sipush        206
+1642: castore
+1643: dup
+1644: sipush        237
+1647: bipush        85
+1649: castore
+1650: dup
+1651: sipush        238
+1654: bipush        40
+1656: castore
+1657: dup
+1658: sipush        239
+1661: sipush        223
+1664: castore
+1665: dup
+1666: sipush        240
+1669: sipush        140
+1672: castore
+1673: dup
+1674: sipush        241
+1677: sipush        161
+1680: castore
+1681: dup
+1682: sipush        242
+1685: sipush        137
+1688: castore
+1689: dup
+1690: sipush        243
+1693: bipush        13
+1695: castore
+1696: dup
+1697: sipush        244
+1700: sipush        191
+1703: castore
+1704: dup
+1705: sipush        245
+1708: sipush        230
+1711: castore
+1712: dup
+1713: sipush        246
+1716: bipush        66
+1718: castore
+1719: dup
+1720: sipush        247
+1723: bipush        104
+1725: castore
+1726: dup
+1727: sipush        248
+1730: bipush        65
+1732: castore
+1733: dup
+1734: sipush        249
+1737: sipush        153
+1740: castore
+1741: dup
+1742: sipush        250
+1745: bipush        45
+1747: castore
+1748: dup
+1749: sipush        251
+1752: bipush        15
+1754: castore
+1755: dup
+1756: sipush        252
+1759: sipush        176
+1762: castore
+1763: dup
+1764: sipush        253
+1767: bipush        84
+1769: castore
+1770: dup
+1771: sipush        254
+1774: sipush        187
+1777: castore
+1778: dup
+1779: sipush        255
+1782: bipush        22
+1784: castore
+1785: putstatic     #217                // Field SBOX:[C
+1788: sipush        256
+1791: newarray       int
+1793: dup
+1794: iconst_0
+1795: ldc           #218                // int -1620559801
+1797: iastore
+1798: dup
+1799: iconst_1
+1800: ldc           #219                // int -1469194823
+1802: iastore
+1803: dup
+1804: iconst_2
+1805: ldc           #220                // int 59540808
+1807: iastore
+1808: dup
+1809: iconst_3
+1810: ldc           #221                // int 1163998924
+1812: iastore
+1813: dup
+1814: iconst_4
+1815: ldc           #222                // int -837818573
+1817: iastore
+1818: dup
+1819: iconst_5
+1820: ldc           #223                // int 1221065382
+1822: iastore
+1823: dup
+1824: bipush        6
+1826: ldc           #224                // int -1567320331
+1828: iastore
+1829: dup
+1830: bipush        7
+1832: ldc           #225                // int 436704451
+1834: iastore
+1835: dup
+1836: bipush        8
+1838: ldc           #226                // int -927386976
+1840: iastore
+1841: dup
+1842: bipush        9
+1844: ldc           #227                // int 1248800153
+1846: iastore
+1847: dup
+1848: bipush        10
+1850: ldc           #228                // int -1099209413
+1852: iastore
+1853: dup
+1854: bipush        11
+1856: ldc           #229                // int -1865814813
+1858: iastore
+1859: dup
+1860: bipush        12
+1862: ldc           #230                // int -110585638
+1864: iastore
+1865: dup
+1866: bipush        13
+1868: ldc           #231                // int 388705684
+1870: iastore
+1871: dup
+1872: bipush        14
+1874: ldc           #232                // int 320250847
+1876: iastore
+1877: dup
+1878: bipush        15
+1880: ldc           #233                // int -1350108510
+1882: iastore
+1883: dup
+1884: bipush        16
+1886: ldc           #234                // int -246947643
+1888: iastore
+1889: dup
+1890: bipush        17
+1892: ldc           #235                // int -207860477
+1894: iastore
+1895: dup
+1896: bipush        18
+1898: ldc           #236                // int 539399704
+1900: iastore
+1901: dup
+1902: bipush        19
+1904: ldc           #237                // int 543861288
+1906: iastore
+1907: dup
+1908: bipush        20
+1910: ldc           #238                // int 1052967902
+1912: iastore
+1913: dup
+1914: bipush        21
+1916: ldc           #239                // int 1846999304
+1918: iastore
+1919: dup
+1920: bipush        22
+1922: ldc           #240                // int -1733212191
+1924: iastore
+1925: dup
+1926: bipush        23
+1928: ldc           #241                // int -245370468
+1930: iastore
+1931: dup
+1932: bipush        24
+1934: ldc           #242                // int 1040987189
+1936: iastore
+1937: dup
+1938: bipush        25
+1940: ldc           #243                // int -128492869
+1942: iastore
+1943: dup
+1944: bipush        26
+1946: ldc           #244                // int 782294419
+1948: iastore
+1949: dup
+1950: bipush        27
+1952: ldc           #245                // int 584481838
+1954: iastore
+1955: dup
+1956: bipush        28
+1958: ldc           #246                // int 1449122097
+1960: iastore
+1961: dup
+1962: bipush        29
+1964: ldc           #247                // int -905022478
+1966: iastore
+1967: dup
+1968: bipush        30
+1970: ldc           #248                // int 608735188
+1972: iastore
+1973: dup
+1974: bipush        31
+1976: ldc           #249                // int 286902393
+1978: iastore
+1979: dup
+1980: bipush        32
+1982: ldc           #250                // int -320867922
+1984: iastore
+1985: dup
+1986: bipush        33
+1988: ldc           #251                // int 1485702481
+1990: iastore
+1991: dup
+1992: bipush        34
+1994: ldc           #252                // int 1745741389
+1996: iastore
+1997: dup
+1998: bipush        35
+2000: ldc           #253                // int 1700757181
+2002: iastore
+2003: dup
+2004: bipush        36
+2006: ldc           #254                // int 813081032
+2008: iastore
+2009: dup
+2010: bipush        37
+2012: ldc           #255                // int 880011648
+2014: iastore
+2015: dup
+2016: bipush        38
+2018: ldc_w         #256                // int 1081372629
+2021: iastore
+2022: dup
+2023: bipush        39
+2025: ldc_w         #257                // int 1595566990
+2028: iastore
+2029: dup
+2030: bipush        40
+2032: ldc_w         #258                // int 389853074
+2035: iastore
+2036: dup
+2037: bipush        41
+2039: ldc_w         #259                // int 795471135
+2042: iastore
+2043: dup
+2044: bipush        42
+2046: ldc_w         #260                // int -829299770
+2049: iastore
+2050: dup
+2051: bipush        43
+2053: ldc_w         #261                // int 2035292874
+2056: iastore
+2057: dup
+2058: bipush        44
+2060: ldc_w         #262                // int 1950703116
+2063: iastore
+2064: dup
+2065: bipush        45
+2067: ldc_w         #263                // int -1897234455
+2070: iastore
+2071: dup
+2072: bipush        46
+2074: ldc_w         #264                // int 133962135
+2077: iastore
+2078: dup
+2079: bipush        47
+2081: ldc_w         #265                // int -1164337379
+2084: iastore
+2085: dup
+2086: bipush        48
+2088: ldc_w         #266                // int -661759600
+2091: iastore
+2092: dup
+2093: bipush        49
+2095: ldc_w         #267                // int 584355282
+2098: iastore
+2099: dup
+2100: bipush        50
+2102: ldc_w         #268                // int -320058174
+2105: iastore
+2106: dup
+2107: bipush        51
+2109: ldc_w         #269                // int -1030107966
+2112: iastore
+2113: dup
+2114: bipush        52
+2116: ldc_w         #270                // int -295825971
+2119: iastore
+2120: dup
+2121: bipush        53
+2123: ldc_w         #271                // int 1808818175
+2126: iastore
+2127: dup
+2128: bipush        54
+2130: ldc_w         #272                // int -205557388
+2133: iastore
+2134: dup
+2135: bipush        55
+2137: ldc_w         #273                // int -113739996
+2140: iastore
+2141: dup
+2142: bipush        56
+2144: ldc_w         #274                // int -699725652
+2147: iastore
+2148: dup
+2149: bipush        57
+2151: ldc_w         #275                // int -376818869
+2154: iastore
+2155: dup
+2156: bipush        58
+2158: ldc_w         #276                // int 353647431
+2161: iastore
+2162: dup
+2163: bipush        59
+2165: ldc_w         #277                // int -1769805858
+2168: iastore
+2169: dup
+2170: bipush        60
+2172: ldc_w         #278                // int -490479379
+2175: iastore
+2176: dup
+2177: bipush        61
+2179: ldc_w         #279                // int -1524863518
+2182: iastore
+2183: dup
+2184: bipush        62
+2186: ldc_w         #280                // int 818678644
+2189: iastore
+2190: dup
+2191: bipush        63
+2193: ldc_w         #281                // int 211339971
+2196: iastore
+2197: dup
+2198: bipush        64
+2200: ldc_w         #282                // int 524727490
+2203: iastore
+2204: dup
+2205: bipush        65
+2207: ldc_w         #283                // int 208023570
+2210: iastore
+2211: dup
+2212: bipush        66
+2214: ldc_w         #284                // int -573202637
+2217: iastore
+2218: dup
+2219: bipush        67
+2221: ldc_w         #285                // int -1332153443
+2224: iastore
+2225: dup
+2226: bipush        68
+2228: ldc_w         #286                // int 1391546735
+2231: iastore
+2232: dup
+2233: bipush        69
+2235: ldc_w         #287                // int 1826086567
+2238: iastore
+2239: dup
+2240: bipush        70
+2242: ldc_w         #288                // int -1929182395
+2245: iastore
+2246: dup
+2247: bipush        71
+2249: ldc_w         #289                // int 1446510767
+2252: iastore
+2253: dup
+2254: bipush        72
+2256: ldc_w         #290                // int -290952189
+2259: iastore
+2260: dup
+2261: bipush        73
+2263: ldc_w         #291                // int -1401455621
+2266: iastore
+2267: dup
+2268: bipush        74
+2270: ldc_w         #292                // int 1073789368
+2273: iastore
+2274: dup
+2275: bipush        75
+2277: ldc_w         #293                // int 669744844
+2280: iastore
+2281: dup
+2282: bipush        76
+2284: ldc_w         #294                // int -141429961
+2287: iastore
+2288: dup
+2289: bipush        77
+2291: ldc_w         #295                // int -1097260421
+2294: iastore
+2295: dup
+2296: bipush        78
+2298: ldc_w         #296                // int 160679553
+2301: iastore
+2302: dup
+2303: bipush        79
+2305: ldc_w         #297                // int 44939825
+2308: iastore
+2309: dup
+2310: bipush        80
+2312: ldc_w         #298                // int -551486273
+2315: iastore
+2316: dup
+2317: bipush        81
+2319: ldc_w         #299                // int -1686626685
+2322: iastore
+2323: dup
+2324: bipush        82
+2326: ldc_w         #300                // int -934925547
+2329: iastore
+2330: dup
+2331: bipush        83
+2333: ldc_w         #301                // int 691912399
+2336: iastore
+2337: dup
+2338: bipush        84
+2340: ldc_w         #302                // int -1247931279
+2343: iastore
+2344: dup
+2345: bipush        85
+2347: ldc_w         #303                // int 824805146
+2350: iastore
+2351: dup
+2352: bipush        86
+2354: ldc_w         #304                // int -2095477040
+2357: iastore
+2358: dup
+2359: bipush        87
+2361: ldc_w         #305                // int -1585260643
+2364: iastore
+2365: dup
+2366: bipush        88
+2368: ldc_w         #306                // int 1199430699
+2371: iastore
+2372: dup
+2373: bipush        89
+2375: ldc_w         #307                // int 2119228598
+2378: iastore
+2379: dup
+2380: bipush        90
+2382: ldc_w         #308                // int 1796994400
+2385: iastore
+2386: dup
+2387: bipush        91
+2389: ldc_w         #309                // int 56215817
+2392: iastore
+2393: dup
+2394: bipush        92
+2396: ldc_w         #310                // int -1126718994
+2399: iastore
+2400: dup
+2401: bipush        93
+2403: ldc_w         #311                // int -734992774
+2406: iastore
+2407: dup
+2408: bipush        94
+2410: ldc_w         #312                // int -122971009
+2413: iastore
+2414: dup
+2415: bipush        95
+2417: ldc_w         #313                // int 2143933628
+2420: iastore
+2421: dup
+2422: bipush        96
+2424: ldc_w         #314                // int 173898271
+2427: iastore
+2428: dup
+2429: bipush        97
+2431: ldc_w         #315                // int -1867296531
+2434: iastore
+2435: dup
+2436: bipush        98
+2438: ldc_w         #316                // int 1046225471
+2441: iastore
+2442: dup
+2443: bipush        99
+2445: ldc_w         #317                // int 700024304
+2448: iastore
+2449: dup
+2450: bipush        100
+2452: ldc_w         #318                // int 2145591557
+2455: iastore
+2456: dup
+2457: bipush        101
+2459: ldc_w         #319                // int 1684972349
+2462: iastore
+2463: dup
+2464: bipush        102
+2466: ldc_w         #320                // int 219069247
+2469: iastore
+2470: dup
+2471: bipush        103
+2473: ldc_w         #321                // int -1158140747
+2476: iastore
+2477: dup
+2478: bipush        104
+2480: ldc_w         #322                // int -106908377
+2483: iastore
+2484: dup
+2485: bipush        105
+2487: ldc_w         #323                // int -526397059
+2490: iastore
+2491: dup
+2492: bipush        106
+2494: ldc_w         #324                // int 252937597
+2497: iastore
+2498: dup
+2499: bipush        107
+2501: ldc_w         #325                // int 497184898
+2504: iastore
+2505: dup
+2506: bipush        108
+2508: ldc_w         #326                // int -1997796555
+2511: iastore
+2512: dup
+2513: bipush        109
+2515: ldc_w         #327                // int 521747822
+2518: iastore
+2519: dup
+2520: bipush        110
+2522: ldc_w         #328                // int 377721664
+2525: iastore
+2526: dup
+2527: bipush        111
+2529: ldc_w         #329                // int -1852766252
+2532: iastore
+2533: dup
+2534: bipush        112
+2536: ldc_w         #330                // int 534676439
+2539: iastore
+2540: dup
+2541: bipush        113
+2543: ldc_w         #331                // int 1206233157
+2546: iastore
+2547: dup
+2548: bipush        114
+2550: ldc_w         #332                // int -1991356501
+2553: iastore
+2554: dup
+2555: bipush        115
+2557: ldc_w         #333                // int 1715730627
+2560: iastore
+2561: dup
+2562: bipush        116
+2564: ldc_w         #334                // int -432463941
+2567: iastore
+2568: dup
+2569: bipush        117
+2571: ldc_w         #335                // int -2128909058
+2574: iastore
+2575: dup
+2576: bipush        118
+2578: ldc_w         #336                // int -1385592958
+2581: iastore
+2582: dup
+2583: bipush        119
+2585: ldc_w         #337                // int -157406097
+2588: iastore
+2589: dup
+2590: bipush        120
+2592: ldc_w         #338                // int -456967655
+2595: iastore
+2596: dup
+2597: bipush        121
+2599: ldc_w         #339                // int -928584075
+2602: iastore
+2603: dup
+2604: bipush        122
+2606: ldc_w         #340                // int -1066327415
+2609: iastore
+2610: dup
+2611: bipush        123
+2613: ldc_w         #341                // int 1352140009
+2616: iastore
+2617: dup
+2618: bipush        124
+2620: ldc_w         #342                // int 1498673242
+2623: iastore
+2624: dup
+2625: bipush        125
+2627: ldc_w         #343                // int -802393411
+2630: iastore
+2631: dup
+2632: bipush        126
+2634: ldc_w         #344                // int 930703954
+2637: iastore
+2638: dup
+2639: bipush        127
+2641: ldc_w         #345                // int 116562744
+2644: iastore
+2645: dup
+2646: sipush        128
+2649: ldc_w         #346                // int -888774126
+2652: iastore
+2653: dup
+2654: sipush        129
+2657: ldc_w         #347                // int 1024139622
+2660: iastore
+2661: dup
+2662: sipush        130
+2665: ldc_w         #348                // int -1292194446
+2668: iastore
+2669: dup
+2670: sipush        131
+2673: ldc_w         #349                // int 1905607330
+2676: iastore
+2677: dup
+2678: sipush        132
+2681: ldc_w         #350                // int 680020279
+2684: iastore
+2685: dup
+2686: sipush        133
+2689: ldc_w         #351                // int 1886131899
+2692: iastore
+2693: dup
+2694: sipush        134
+2697: ldc_w         #352                // int 2095644783
+2700: iastore
+2701: dup
+2702: sipush        135
+2705: ldc_w         #353                // int 225794283
+2708: iastore
+2709: dup
+2710: sipush        136
+2713: ldc_w         #354                // int -1074190779
+2716: iastore
+2717: dup
+2718: sipush        137
+2721: ldc_w         #355                // int 138188289
+2724: iastore
+2725: dup
+2726: sipush        138
+2729: ldc_w         #356                // int 1971815752
+2732: iastore
+2733: dup
+2734: sipush        139
+2737: ldc_w         #357                // int -1882309211
+2740: iastore
+2741: dup
+2742: sipush        140
+2745: ldc_w         #358                // int 1656073905
+2748: iastore
+2749: dup
+2750: sipush        141
+2753: ldc_w         #359                // int -24810080
+2756: iastore
+2757: dup
+2758: sipush        142
+2761: ldc_w         #360                // int -39166389
+2764: iastore
+2765: dup
+2766: sipush        143
+2769: ldc_w         #361                // int 806149793
+2772: iastore
+2773: dup
+2774: sipush        144
+2777: ldc_w         #362                // int 807020160
+2780: iastore
+2781: dup
+2782: sipush        145
+2785: ldc_w         #363                // int -1604472700
+2788: iastore
+2789: dup
+2790: sipush        146
+2793: ldc_w         #364                // int 1482584678
+2796: iastore
+2797: dup
+2798: sipush        147
+2801: ldc_w         #365                // int -199622508
+2804: iastore
+2805: dup
+2806: sipush        148
+2809: ldc_w         #366                // int -280404595
+2812: iastore
+2813: dup
+2814: sipush        149
+2817: ldc_w         #367                // int -415857941
+2820: iastore
+2821: dup
+2822: sipush        150
+2825: ldc_w         #368                // int 916502697
+2828: iastore
+2829: dup
+2830: sipush        151
+2833: ldc_w         #369                // int 135438939
+2836: iastore
+2837: dup
+2838: sipush        152
+2841: ldc_w         #370                // int 818094105
+2844: iastore
+2845: dup
+2846: sipush        153
+2849: ldc_w         #371                // int -2079085400
+2852: iastore
+2853: dup
+2854: sipush        154
+2857: ldc_w         #372                // int -20975210
+2860: iastore
+2861: dup
+2862: sipush        155
+2865: ldc_w         #373                // int 339499659
+2868: iastore
+2869: dup
+2870: sipush        156
+2873: ldc_w         #374                // int -1239576809
+2876: iastore
+2877: dup
+2878: sipush        157
+2881: ldc_w         #375                // int -1799829816
+2884: iastore
+2885: dup
+2886: sipush        158
+2889: ldc_w         #376                // int 9508329
+2892: iastore
+2893: dup
+2894: sipush        159
+2897: ldc_w         #377                // int 1623779038
+2900: iastore
+2901: dup
+2902: sipush        160
+2905: ldc_w         #378                // int -961836336
+2908: iastore
+2909: dup
+2910: sipush        161
+2913: ldc_w         #379                // int 1656915954
+2916: iastore
+2917: dup
+2918: sipush        162
+2921: ldc_w         #380                // int -1077650454
+2924: iastore
+2925: dup
+2926: sipush        163
+2929: ldc_w         #381                // int 1511421795
+2932: iastore
+2933: dup
+2934: sipush        164
+2937: ldc_w         #382                // int -512621717
+2940: iastore
+2941: dup
+2942: sipush        165
+2945: ldc_w         #383                // int -1725775332
+2948: iastore
+2949: dup
+2950: sipush        166
+2953: ldc_w         #384                // int -1116220132
+2956: iastore
+2957: dup
+2958: sipush        167
+2961: ldc_w         #385                // int -697069208
+2964: iastore
+2965: dup
+2966: sipush        168
+2969: ldc_w         #386                // int 1389097221
+2972: iastore
+2973: dup
+2974: sipush        169
+2977: ldc_w         #387                // int -2104954738
+2980: iastore
+2981: dup
+2982: sipush        170
+2985: ldc_w         #388                // int 572638627
+2988: iastore
+2989: dup
+2990: sipush        171
+2993: ldc_w         #389                // int -1271405847
+2996: iastore
+2997: dup
+2998: sipush        172
+3001: ldc_w         #390                // int 2140872995
+3004: iastore
+3005: dup
+3006: sipush        173
+3009: ldc_w         #391                // int 39704912
+3012: iastore
+3013: dup
+3014: sipush        174
+3017: ldc_w         #392                // int -1580102747
+3020: iastore
+3021: dup
+3022: sipush        175
+3025: ldc_w         #393                // int 2026058654
+3028: iastore
+3029: dup
+3030: sipush        176
+3033: ldc_w         #394                // int 677006775
+3036: iastore
+3037: dup
+3038: sipush        177
+3041: ldc_w         #395                // int -456848248
+3044: iastore
+3045: dup
+3046: sipush        178
+3049: ldc_w         #396                // int -1814049656
+3052: iastore
+3053: dup
+3054: sipush        179
+3057: ldc_w         #397                // int 1372107286
+3060: iastore
+3061: dup
+3062: sipush        180
+3065: ldc_w         #398                // int 921191336
+3068: iastore
+3069: dup
+3070: sipush        181
+3073: ldc_w         #399                // int 1052995983
+3076: iastore
+3077: dup
+3078: sipush        182
+3081: ldc_w         #400                // int 1670622759
+3084: iastore
+3085: dup
+3086: sipush        183
+3089: ldc_w         #401                // int -693608080
+3092: iastore
+3093: dup
+3094: sipush        184
+3097: ldc_w         #402                // int -126404780
+3100: iastore
+3101: dup
+3102: sipush        185
+3105: ldc_w         #403                // int -879854029
+3108: iastore
+3109: dup
+3110: sipush        186
+3113: ldc_w         #404                // int -1993828232
+3116: iastore
+3117: dup
+3118: sipush        187
+3121: ldc_w         #405                // int -383550483
+3124: iastore
+3125: dup
+3126: sipush        188
+3129: ldc_w         #406                // int -1835433091
+3132: iastore
+3133: dup
+3134: sipush        189
+3137: ldc_w         #407                // int -1972861846
+3140: iastore
+3141: dup
+3142: sipush        190
+3145: ldc_w         #408                // int 398414471
+3148: iastore
+3149: dup
+3150: sipush        191
+3153: ldc_w         #409                // int -1022791536
+3156: iastore
+3157: dup
+3158: sipush        192
+3161: ldc_w         #410                // int 1583126202
+3164: iastore
+3165: dup
+3166: sipush        193
+3169: ldc_w         #411                // int 1649818721
+3172: iastore
+3173: dup
+3174: sipush        194
+3177: ldc_w         #412                // int -1716280076
+3180: iastore
+3181: dup
+3182: sipush        195
+3185: ldc_w         #413                // int 1684208393
+3188: iastore
+3189: dup
+3190: sipush        196
+3193: ldc_w         #414                // int 556344671
+3196: iastore
+3197: dup
+3198: sipush        197
+3201: ldc_w         #415                // int 1604549817
+3204: iastore
+3205: dup
+3206: sipush        198
+3209: ldc_w         #416                // int -1644458971
+3212: iastore
+3213: dup
+3214: sipush        199
+3217: ldc_w         #417                // int 1068439277
+3220: iastore
+3221: dup
+3222: sipush        200
+3225: ldc_w         #418                // int -809008262
+3228: iastore
+3229: dup
+3230: sipush        201
+3233: ldc_w         #419                // int -1800678890
+3236: iastore
+3237: dup
+3238: sipush        202
+3241: ldc_w         #420                // int 1711538246
+3244: iastore
+3245: dup
+3246: sipush        203
+3249: ldc_w         #421                // int 1868944673
+3252: iastore
+3253: dup
+3254: sipush        204
+3257: ldc_w         #422                // int 656610542
+3260: iastore
+3261: dup
+3262: sipush        205
+3265: ldc_w         #423                // int -625612071
+3268: iastore
+3269: dup
+3270: sipush        206
+3273: ldc_w         #424                // int 858516393
+3276: iastore
+3277: dup
+3278: sipush        207
+3281: ldc_w         #425                // int 218534262
+3284: iastore
+3285: dup
+3286: sipush        208
+3289: ldc_w         #426                // int -2088961294
+3292: iastore
+3293: dup
+3294: sipush        209
+3297: ldc_w         #427                // int -1723048085
+3300: iastore
+3301: dup
+3302: sipush        210
+3305: ldc_w         #428                // int -76068759
+3308: iastore
+3309: dup
+3310: sipush        211
+3313: ldc_w         #429                // int -925230499
+3316: iastore
+3317: dup
+3318: sipush        212
+3321: ldc_w         #430                // int 1038320338
+3324: iastore
+3325: dup
+3326: sipush        213
+3329: ldc_w         #431                // int -1550151896
+3332: iastore
+3333: dup
+3334: sipush        214
+3337: ldc_w         #432                // int -1814524721
+3340: iastore
+3341: dup
+3342: sipush        215
+3345: ldc_w         #433                // int 1924458638
+3348: iastore
+3349: dup
+3350: sipush        216
+3353: ldc_w         #434                // int 1352914853
+3356: iastore
+3357: dup
+3358: sipush        217
+3361: ldc_w         #435                // int 383860936
+3364: iastore
+3365: dup
+3366: sipush        218
+3369: ldc_w         #436                // int 440427878
+3372: iastore
+3373: dup
+3374: sipush        219
+3377: ldc_w         #437                // int -1491593034
+3380: iastore
+3381: dup
+3382: sipush        220
+3385: ldc_w         #438                // int -1755654585
+3388: iastore
+3389: dup
+3390: sipush        221
+3393: ldc_w         #439                // int 643587418
+3396: iastore
+3397: dup
+3398: sipush        222
+3401: ldc_w         #440                // int -522596073
+3404: iastore
+3405: dup
+3406: sipush        223
+3409: ldc_w         #441                // int -1227758273
+3412: iastore
+3413: dup
+3414: sipush        224
+3417: ldc_w         #442                // int 1937968772
+3420: iastore
+3421: dup
+3422: sipush        225
+3425: ldc_w         #443                // int -1928510958
+3428: iastore
+3429: dup
+3430: sipush        226
+3433: ldc_w         #444                // int 301503492
+3436: iastore
+3437: dup
+3438: sipush        227
+3441: ldc_w         #445                // int 2135155458
+3444: iastore
+3445: dup
+3446: sipush        228
+3449: ldc_w         #446                // int -1977876767
+3452: iastore
+3453: dup
+3454: sipush        229
+3457: ldc_w         #447                // int -2018972019
+3460: iastore
+3461: dup
+3462: sipush        230
+3465: ldc_w         #448                // int -2018930674
+3468: iastore
+3469: dup
+3470: sipush        231
+3473: ldc_w         #449                // int -446108660
+3476: iastore
+3477: dup
+3478: sipush        232
+3481: ldc_w         #450                // int -1359548102
+3484: iastore
+3485: dup
+3486: sipush        233
+3489: ldc_w         #451                // int -2024817171
+3492: iastore
+3493: dup
+3494: sipush        234
+3497: ldc_w         #452                // int 39694702
+3500: iastore
+3501: dup
+3502: sipush        235
+3505: ldc_w         #453                // int 1594177674
+3508: iastore
+3509: dup
+3510: sipush        236
+3513: ldc_w         #454                // int -1276194482
+3516: iastore
+3517: dup
+3518: sipush        237
+3521: ldc_w         #455                // int 2078531605
+3524: iastore
+3525: dup
+3526: sipush        238
+3529: ldc_w         #456                // int 1726196039
+3532: iastore
+3533: dup
+3534: sipush        239
+3537: ldc_w         #457                // int 1373509167
+3540: iastore
+3541: dup
+3542: sipush        240
+3545: ldc_w         #458                // int -1202466950
+3548: iastore
+3549: dup
+3550: sipush        241
+3553: ldc_w         #459                // int -1408613941
+3556: iastore
+3557: dup
+3558: sipush        242
+3561: ldc_w         #460                // int 1554586236
+3564: iastore
+3565: dup
+3566: sipush        243
+3569: ldc_w         #461                // int -146845351
+3572: iastore
+3573: dup
+3574: sipush        244
+3577: ldc_w         #462                // int 1325375918
+3580: iastore
+3581: dup
+3582: sipush        245
+3585: ldc_w         #463                // int -454348912
+3588: iastore
+3589: dup
+3590: sipush        246
+3593: ldc_w         #464                // int 1536105539
+3596: iastore
+3597: dup
+3598: sipush        247
+3601: ldc_w         #465                // int 1247721633
+3604: iastore
+3605: dup
+3606: sipush        248
+3609: ldc_w         #466                // int 823889410
+3612: iastore
+3613: dup
+3614: sipush        249
+3617: ldc_w         #467                // int 1860543802
+3620: iastore
+3621: dup
+3622: sipush        250
+3625: ldc_w         #468                // int 525105455
+3628: iastore
+3629: dup
+3630: sipush        251
+3633: ldc_w         #469                // int 1741259039
+3636: iastore
+3637: dup
+3638: sipush        252
+3641: ldc_w         #470                // int -289336354
+3644: iastore
+3645: dup
+3646: sipush        253
+3649: ldc_w         #471                // int -290515616
+3652: iastore
+3653: dup
+3654: sipush        254
+3657: ldc_w         #472                // int 564339208
+3660: iastore
+3661: dup
+3662: sipush        255
+3665: ldc_w         #473                // int 1500637516
+3668: iastore
+3669: putstatic     #216                // Field K:[I
+3672: return
+}
