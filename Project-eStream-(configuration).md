@@ -47,7 +47,7 @@ Configuration settings for eStream project in EACirc:
     0: generate unlimited stream (is sent to cout instead of file)  
     n: minimal size of generated stream (in bytes, saved to file)  
     *Note: This directive is considered only if GENERATE_STREAM=1.*
-  * **GENERATOR_FOR_RAND_STREAM**  
+  * **GENERATOR_FOR_RAND_STREAM**
     1: QRNG - quantum based generator
     2: BIAS - generate biased data 
     3: MD5 - generator uses MD5
