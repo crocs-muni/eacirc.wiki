@@ -12,10 +12,12 @@ An authenticated cipher is a function with five byte-string inputs and one byte-
 * data types for plaintext/associated data/key/public message number/private message number  
   * **0** (CAESAR_TYPE_ZEROS)  
     Binary zeroes.
-  * **1** (CAESAR_TYPE_RANDOM)  
-    Data sampled from truly random stream.
+  * **1** (CAESAR_TYPE_RANDOM_ONCE)  
+    Data sampled once from truly random stream for cipher initialization, then reused for each test vector, similar to zeroes.
   * **2** (CAESAR_TYPE_COUNTER)  
     Arbitrarily long counter implemented as byte array, incremented by 1 for each test vector (as a big binary counter). Initial counter value is zero in all bytes.
+  * **3** (CAESAR_TYPE_RANDOM)  
+    Data sampled from truly random stream repeatedly for each test vector.
 
 ## Developer documentation
 
