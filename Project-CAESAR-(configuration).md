@@ -18,7 +18,7 @@ Configuration settings for CAESAR project in EACirc:
     structure of the plaintext used  
     0: zeroes - binary zeroes  
     1: random once - random at cipher initialization, reused for other test vectors  
-    2: counter - zero-initialized counter incremented by 1
+    2: counter - zero-initialized counter incremented by 1  
     3: random - random stream  
   * **KEY_TYPE**  
     structure of the key used -- same options as PLAINTEXT_TYPE
