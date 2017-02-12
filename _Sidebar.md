@@ -18,6 +18,7 @@
 [Java bytecode simulator](Java bytecode simulator)  
 
 --
+[Block ciphers generator](Block-ciphers-generator)  
 [Project eStream](Project-eStream)  
 [Project SHA-3](Project-SHA3)  
 [Project CAESAR](Project-CAESAR)  
