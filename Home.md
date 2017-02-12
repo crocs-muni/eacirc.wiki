@@ -48,6 +48,8 @@ The EACirc framework consists of main application and several supporting tools a
   EACirc produces number of output files containing circuits, statistics and saved state.
   
 ## Project specific docementation
+* [**Project block**](wiki/project-block)  
+  Security of well-known (AES, DES) block functions.
 * [**Project eStream**](wiki/Project-eStream)  
   Security of eStream ciphers.
 * [**Project SHA-3**](wiki/Project-SHA3)  
