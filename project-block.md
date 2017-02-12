@@ -6,7 +6,7 @@ The code of this generator class is best organised and therefore is the easiest 
 
 ## Project configuration
 
-Example of JSON subtree for AES reduced to 3 rounds in ECB, that encrypts counter plaintexts.
+Example of JSON subtree for AES reduced to 3 rounds in ECB that encrypts counter plaintexts.
 
 ```json
 "stream" : {
