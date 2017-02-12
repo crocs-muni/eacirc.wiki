@@ -29,7 +29,7 @@ Example of JSON subtree for AES reduced to 3 rounds in ECB that encrypts counter
 }
 ```
 
-*  `algorithm` selects used block cipher. See the list [of implemented functions](block-ciphers) for more information.
+*  `algorithm` selects used block cipher. See the list [of implemented functions](Block-ciphers) for more information.
 *  `round` limits the `algorithm` cipher for given amount of rounds. 0 rounds mean no repetition of the internal loop, but it can still produce randomly looking output because of pre- and post-processing of the data.
 *  `block-size` specifies byte length of the input test vectors to the function. We recommend to use multiples of the cipher's block size, but unaligned inputs are not padded or the remainder is discarded.
 *  `plaintext` JSON subtree with a [stream](stream) of the plaintext input to the cipher. Plaintext has size `block-size`. Allowed values are specified in [stream](stream) documentation.
