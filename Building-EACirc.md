@@ -46,10 +46,8 @@ Some useful notes:
 See [[CUDA-support]].
 
 ## Microsoft Visual Studio notes
-Change working directory of eacirc and oneclick targets to target directory for all configurations
-Select eacirc target. Go to `Project->Properties->Debugging`, change `Configuration` to `All Configurations`. Set `Working Directory` to `$(TargetDir)`. For oneclick target do the same.
-
-When installing OpenSSL distribution for Windows, use one from [the official website](https://www.openssl.org/related/binaries.html). Note that this site can be unreachable at times.
+We do not support build for MS VS. If you want help with MS VS build, write us or create an issue ;).
 
 ## Target dependency graph
-![Dependencies](https://github.com/crocs-muni/EACirc/wiki/img/build-dependency.png)
+
+TODO
