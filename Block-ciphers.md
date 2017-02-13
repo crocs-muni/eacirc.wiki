@@ -1,5 +1,3 @@
-# Block ciphers generator
-
 This set of cryptographic function associates well-known block ciphers like AES, DES and other. The functions are round limited if their design allows so.
 
 The code of this generator class is best organised and therefore is the easiest for the addition of other block functions. We will appreciate your submissions (pull requests) for other functions. Also, it can be used for as an inspiration for other projects in future.
@@ -29,7 +27,7 @@ Example of JSON subtree for AES reduced to 3 rounds in ECB that encrypts counter
 }
 ```
 
-*  `algorithm` selects used block cipher. See the list [of implemented functions](Block-ciphers) for more information.
+*  `algorithm` selects used block cipher. See the list [of implemented functions](Block-ciphers-list) for more information.
 *  `round` limits the `algorithm` cipher for given amount of rounds. 0 rounds mean no repetition of the internal loop, but it can still produce randomly looking output because of pre- and post-processing of the data.
 *  `block-size` specifies byte length of the input test vectors to the function. We recommend to use multiples of the cipher's block size, but unaligned inputs are not padded or the remainder is discarded.
 *  `plaintext` JSON subtree with a [stream](Stream) of the plaintext input to the cipher. Plaintext has size `block-size`. Allowed values are specified in [stream](Stream) documentation.
