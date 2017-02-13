@@ -1,13 +1,5 @@
-EACirc now supports two back-ends differing in internal circuit representation.
+EACirc's circuit backend is fully customizable. Formelly, EACirc allowed also other backends, but now polynomials backend is developed on different GitHub repository [Polynomial distinguishers](https://github.com/ph4r05/polynomial-distinguishers) 
 
-## Gate circuits
- * back-end constant: **1**
- * circuits are represented as interconnected gates
- * basic principles explained: [gate circuit](Gate-circuits)
- * configuration: [XML subtree](Gate-circuit-configuration)
+## Circuit customization
 
-## Polynomial circuits
- * back-end constant: **2**
- * circuits are represented as polynomials (logical terms)
- * basic principles explained: [polynomial circuit](Polynomial-circuits)
- * configuration: [XML subtree](Polynomial-circuit-configuration)
+TODO document compilation-time dimensions customization.
