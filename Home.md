@@ -30,8 +30,6 @@ The EACirc framework consists of main application and several supporting tools a
   Components of EACirc, globally accessible resources.
 * [**Circuit back-end**](wiki/Circuit-back-end)  
   Basic principles of circuits and their representation.
-* [**Main computation loop**](wiki/Main-computation-loop)  
-  Description of main program loop, order of actions.
 * [**Projects**](wiki/Projects)  
   Interface and requirements for project modules.
 * [**Evaluators**](wiki/Evaluators)  
@@ -60,10 +58,8 @@ The EACirc framework consists of main application and several supporting tools a
   Creating test vectors from external files.
 
 ## Supporting tools, scripts, published work
-* **Scripts**  
+* [**Automation tools**](https://github.com/crocs-muni/eacirc-utils)  
   Supporting script: downloading and processing results.
-* [**Automation tools**](https://github.com/crocs-muni/oneclick/wiki)  
-  Oneclick documentation easing running multiple computations on CRoCS BOINC server.
 * [**Published work**](http://crcs.cz/wiki/doku.php?id=public:research:eacirc:papers)  
   Published papers and presentations about EACirc.
 
@@ -73,7 +69,7 @@ The framework is developed at the [Centre for Research on Cryptography and Secur
 * **Michal Hajas**  
   2015-now (Java bytecode simulator)
 * **Karel Kubíček**  
-  2014-now (TEA)
+  2014-now (TEA, metaheuristics)
 * **Jiří Novotný**  
   2014-now (build system, CUDA core implementation)
 * **Ľubomír Obrátil**  
