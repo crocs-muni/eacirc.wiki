@@ -64,7 +64,7 @@ Exemplary config file:
 }
 ```
 
-Project-specific settings are added separate subtrees linked to the root element. Their structure is described in [project documentation](Home#stream-specific-documentation).
+Stream-specific settings are added separate subtrees linked to the root element. Their structure is described in [stream documentation](Home#stream-specific-documentation).
 
 * `notes` developer notes (descriptive only)
 * `seed` numerical value of seed to use. EACirc have to be seeded with 64-bits values.  
