@@ -10,7 +10,6 @@
 
 [Framework components](Framework-components)  
 [Circuit back-ends](Circuit-back-end)  
-[Streams](Streams)  
 [Evaluators](Evaluators)  
 [CUDA support](CUDA-support)  
 [Testing](Testing-EACirc)  
@@ -19,7 +18,7 @@
 [I/O-Files structure](Program-files-structure)  
 
 --
-Streams for data generation
+[Streams for data generation](Streams)  
 
 [Block ciphers](Block-ciphers)  
 [eStream](eStream)  
