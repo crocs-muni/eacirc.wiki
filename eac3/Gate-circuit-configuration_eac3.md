@@ -16,4 +16,4 @@ Configuration for gate circuit back-end.
     number of bytes to return from output to input
   * **ALLOWED_FUNCTIONS**  
     determines which functions are allowed in the circuits (1 = allowed, 0 = forbidden)  
-    detailed function description can be found in [gate circuit princuiples](Gate-circuits_eac3)
+    detailed function description can be found in [gate circuit principles](Gate-circuits_eac3)
