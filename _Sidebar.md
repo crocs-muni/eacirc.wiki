@@ -19,6 +19,7 @@
 [I/O-Files structure](Program-files-structure)  
 
 --
+Streams for data generation
 
 [Block ciphers](Block-ciphers)  
 [eStream](eStream)  
