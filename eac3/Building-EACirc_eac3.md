@@ -1,6 +1,6 @@
 EACirc can be comfortably build using CMake ([cmake.org](http://www.cmake.org)) on Linux and Windows. The minimal supported version of CMake is 3.4.
 
-The EACirc framework consists of core files, [projects](Home#Project-specific-docementation_eac3), and [3rd party libs](Third-party-libraries_eac3).
+The EACirc framework consists of core files, [projects](Projects_eac3), and [3rd party libs](Third-party-libraries_eac3).
 
 EACirc is self-version aware: to ease experiment replication, hash of the current git commit is build in the binary. The commit information is saved in file _Version.h_ and updated during generation of CMake files. To successfully configure, generate and build the EACirc project the git tools are required and git must be found by CMake (on Windows, this means having git in the system PATH!).
 
