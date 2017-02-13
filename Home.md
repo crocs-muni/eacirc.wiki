@@ -63,34 +63,21 @@ The EACirc framework consists of main application and several supporting tools a
 * [**Published work**](http://crcs.cz/wiki/doku.php?id=public:research:eacirc:papers)  
   Published papers and presentations about EACirc.
 
-## Authors and licence
-The framework is developed at the [Centre for Research on Cryptography and Security](http://www.fi.muni.cz/research/crocs/), [Masaryk University](http://www.muni.cz/), Brno, Czech Republic. It's licensed under MIT licence, see the file in the repository root. The project uses some third party code, licence details for these parts can be found in the LicenceReadMe file in the repository root.
+## Authors
+The framework is developed at the [Centre for Research on Cryptography and Security (formerly Laboratory of Security and Applied Cryptography)](https://www.fi.muni.cz/research/crocs/), [Masaryk University](http://www.muni.cz/), Brno, Czech Republic.
 
-* **Michal Hajas**  
-  2015-now (Java bytecode simulator)
-* **Karel Kubíček**  
-  2014-now (TEA, metaheuristics)
-* **Jiří Novotný**  
-  2014-now (build system, CUDA core implementation)
-* **Ľubomír Obrátil**  
-  2014-now (automation tools)
-* **Zdenek Říha**  
-  2013-now (Java bytecode emulator)
-* **Marek Sýs**  
-  2013-now (project concept, results interpretation)
-* **Petr Švenda**  
-  2008-now (project lead, initial implementation)
-* **Martin Ukrop**  
-  2012-now (framework, CAESAR, polynomial backend)
+* **Petr Švenda** 2008-now (project lead, initial implementation)
+* **Jiří Novotný** 2014-now (build system, CUDA, main developer)
+* **Michal Hajas** 2015-now (Java bytecode emulator)
+* **Dušan Klinec** 2012-now (polynomial distinguisher)
+* **Karel Kubíček** 2014-now (TEA, metaheuristics)
+* **Ľubomír Obrátil** 2014-now (RTT, Oneclick)
+* **Marek Sýs** 2013-now (statistics evaluation, polynomials)
+* **Martin Ukrop** 2012-now (framework model, refactoring, SHA-3 & CAESAR candidates testing, supporting tools)
 
-Former:
-* **Milan Čermák**  
-  2012-now (initial CUDA implementation)
-* **Ondrej Dubovec**  
-  2011-2012 (SHA-3 candidates testing)
-* **Dušan Klinec**  
-  2014-2014 (polynomial backend)
-* **Matěj Prišťák**  
-  2011-2012 (object model and refactoring, batch mode for BOINC via XML, eStream candidates testing)
-* **Tobiáš Smolka**  
-  2011-2012 (BOINC related support)
+Former participation:
+* **Milan Čermák** 2012-2013 (CUDA)
+* **Ondrej Dubovec** 2011-2012 (SHA-3 candidates testing)
+* **Matěj Prišťák** 2011-2012 (object model and refactoring, XML support, eStream candidates testing)
+* **Zdenek Říha** 2013-2016 (Java bytecode emulator)
+* **Tobiáš Smolka** 2011-2012 (BOINC related support)
