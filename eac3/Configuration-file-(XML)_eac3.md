@@ -16,7 +16,7 @@ Back-end specific settings are added as separate subtrees linked to the root ele
     *Note: Particular project constatns can be found in project documentation.*
   * **EVALUATOR**  
     determines the algorithm to use when evaluating circuits  
-    *Note: Evaluator constants and description can be found in [evaluator description](Evaluators).*
+    *Note: Evaluator constants and description can be found in [evaluator description](Evaluators_eac3).*
   * **EVALUATOR_PRECISION**  
     value used by evaluator (typically a precision value, e.g. number of categories)
   * **RECOMMENCE_COMPUTATION**  
