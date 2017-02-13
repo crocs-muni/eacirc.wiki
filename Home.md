@@ -16,6 +16,7 @@ The learning stage incorporates genetic programming principles:
 The EACirc framework consists of main application and several supporting tools and scripts. The modular design allows for easy addition of new problem modules ('projects') and output interpretation modules ('evaluators'). Currently, the project has following main parts:
 * **EACirc** - the main application, constructs circuits using evolutionary principles.
 * **generator** - tool for generation of round reduced cryptographical functions.
+
 ## EACirc framework user documentation
 * [**Building instructions**](wiki/Building-EACirc)  
   Step-by-step instructions for building EACirc in MS Visual Studio, Qt Creator or GNU Make.
