@@ -48,14 +48,14 @@ The EACirc framework consists of main application and several supporting tools a
 ## Stream specific documentation
 * [**Block ciphers**](wiki/Block-ciphers)  
   Security of well-known (AES, DES) block functions.
-* [**Project eStream**](wiki/eStream)  
+* [**eStream**](wiki/eStream)  
   Security of eStream ciphers.
-* [**Project SHA-3**](wiki/SHA3)  
+* [**SHA-3**](wiki/SHA3)  
   Security of SHA-3 hash candidates.
-* [**Project CAESAR**](wiki/CAESAR)  
+* [**CAESAR**](wiki/CAESAR)  
   Security of authenticated encryption candidates. Currently not supported.
 * [**Other streams**](wiki/Other-streams)  
-  Creating test vectors from external files.
+  Creating test vectors from external files and other sources.
 
 ## Supporting tools, scripts, published work
 * [**Automation tools**](https://github.com/crocs-muni/eacirc-utils)  
