@@ -30,8 +30,6 @@ The EACirc framework consists of main application and several supporting tools a
   Components of EACirc, globally accessible resources.
 * [**Circuit back-end**](wiki/Circuit-back-end)  
   Basic principles of circuits and their representation.
-* [**Projects**](wiki/Projects)  
-  Interface and requirements for project modules.
 * [**Evaluators**](wiki/Evaluators)  
   Evaluator interface and description of standard evaluators.
 * [**CUDA support**](wiki/CUDA-support)  
@@ -44,6 +42,8 @@ The EACirc framework consists of main application and several supporting tools a
   Description, licence and credits of used third-party libraries.
 * [**Input/Output files structure**](wiki/Program-files-structure)  
   EACirc produces number of output files containing circuits, statistics and saved state.
+* [**Streams**](wiki/Streams)  
+  Interface and requirements for project modules.
   
 ## Stream specific documentation
 * [**Block ciphers**](wiki/Block-ciphers)  
