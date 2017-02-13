@@ -4,7 +4,7 @@ To run EACirc, place the configuration file in the same directory as the linked 
 Supported command line parameters for EACirc.
 * **-log2file \<filename>**  
   Saves log to a file with given name. If not provided, default name is used (_eacirc.log_). Regardless of the setting, logs are sent also to console (_clog_).
-* **-c \<filename>**  
+* **-c=\<filename>**  
   Load configuration from file provided instead of default config filename (_config.xml_).
 * **-test**  
   Run the set of internal self-tests. All following arguments are passed to the testing framework. More details to be found on [page about testing](Testing-EACirc).
