@@ -14,14 +14,11 @@
 [Known bugs](Known-bugs)  
 [Third party libraries](Third-party-libraries)  
 [I/O-Files structure](Program-files-structure)
-
 --
-[Block ciphers generator](Block-ciphers-generator)  
-[Project eStream](Project-eStream)  
-[Project SHA-3](Project-SHA3)  
-[Project CAESAR](Project-CAESAR)  
-[Project Files](Project-Files)  
-
+[Block ciphers](Block-ciphers)
+[eStream](eStream)
+[SHA-3](SHA3)
+[CAESAR](CAESAR)
 --
 [Automation tools](https://github.com/crocs-muni/eacirc-utils)  
 [Related work](http://crcs.cz/wiki/doku.php?id=public:research:main#crypto_primitives_eacirc)
