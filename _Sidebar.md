@@ -1,10 +1,13 @@
 [[[img/logo-small.png|alt=EACirc home]]](Home)  
+
 --
+
 [Building notes](Building-EACirc)  
 [Running notes](Running-EACirc)  
 [Recommencing computation](Recommencing-computation)  
 
 --  
+
 [Framework components](Framework-components)  
 [Circuit back-ends](Circuit-back-end)  
 [Projects](Projects)  
@@ -13,12 +16,16 @@
 [Testing](Testing-EACirc)  
 [Known bugs](Known-bugs)  
 [Third party libraries](Third-party-libraries)  
-[I/O-Files structure](Program-files-structure)
+[I/O-Files structure](Program-files-structure)  
+
 --
-[Block ciphers](Block-ciphers)
-[eStream](eStream)
-[SHA-3](SHA3)
-[CAESAR](CAESAR)
+
+[Block ciphers](Block-ciphers)  
+[eStream](eStream)  
+[SHA-3](SHA3)  
+[CAESAR](CAESAR)  
+
 --
+
 [Automation tools](https://github.com/crocs-muni/eacirc-utils)  
 [Related work](http://crcs.cz/wiki/doku.php?id=public:research:main#crypto_primitives_eacirc)
