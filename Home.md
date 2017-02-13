@@ -45,16 +45,16 @@ The EACirc framework consists of main application and several supporting tools a
 * [**Input/Output files structure**](wiki/Program-files-structure)  
   EACirc produces number of output files containing circuits, statistics and saved state.
   
-## Project specific docementation
-* [**Block ciphers generator**](wiki/Block-ciphers-generator)  
+## Stream specific documentation
+* [**Block ciphers**](wiki/Block-ciphers)  
   Security of well-known (AES, DES) block functions.
-* [**Project eStream**](wiki/Project-eStream)  
+* [**Project eStream**](wiki/eStream)  
   Security of eStream ciphers.
-* [**Project SHA-3**](wiki/Project-SHA3)  
+* [**Project SHA-3**](wiki/SHA3)  
   Security of SHA-3 hash candidates.
-* [**Project CAESAR**](wiki/Project-CAESAR)  
-  Security of authenticated encryption candidates.
-* [**Project Files**](wiki/Project-Files)  
+* [**Project CAESAR**](wiki/CAESAR)  
+  Security of authenticated encryption candidates. Currently not supported.
+* [**Other streams**](wiki/Other-streams)  
   Creating test vectors from external files.
 
 ## Supporting tools, scripts, published work
