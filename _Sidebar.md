@@ -10,7 +10,7 @@
 
 [Framework components](Framework-components)  
 [Circuit back-ends](Circuit-back-end)  
-[Projects](Projects)  
+[Streams](Streams)  
 [Evaluators](Evaluators)  
 [CUDA support](CUDA-support)  
 [Testing](Testing-EACirc)  
