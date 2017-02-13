@@ -11,15 +11,15 @@ Configuration settings for SHA-3 project in EACirc:
   * **SEED**  
     initial value for counters - taken only if USE_FIXED_SEED=1
   * **ALGORITHM_1**  
-    algorithm to use (see [table of hash functions](SHA3-hash-functions))  
+    algorithm to use (see [table of hash functions](SHA3-hash-functions_eac3))  
     99: random input
   * **ALGORITHM_2**  
-    2nd algorithm to use (if 2 are needed; [table of hash functions](SHA3-hash-functions))  
+    2nd algorithm to use (if 2 are needed; [table of hash functions](SHA3-hash-functions_eac3))  
     99: random input
   * **HASHLENGTH_ALG_1**  
-    length of the output hash in bits for algorithm1 (for supported length see [table of hash functions](SHA3-hash-functions))
+    length of the output hash in bits for algorithm1 (for supported length see [table of hash functions](SHA3-hash-functions_eac3))
   * **HASHLENGTH_ALG_2**  
-    length of the output hash in bits for algorithm2 (for supported length see [table of hash functions](SHA3-hash-functions))
+    length of the output hash in bits for algorithm2 (for supported length see [table of hash functions](SHA3-hash-functions_eac3))
   * **BALANCED_TEST_VECTORS**  
     1: test vectors are balanced (50% algorithm_1, 50% algorithm_2)  
     0: test vectors may not be balanced (ratio of test vector sources determined randomly, changes every test set)  

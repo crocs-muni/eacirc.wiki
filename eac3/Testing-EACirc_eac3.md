@@ -1,4 +1,4 @@
-EACirc has a built-in set of self-test used for development. The tests use CATCH testing framework (more info on page describing [used third-party libraries](Third-party-libraries)). All tests and resources used for testing are located in folder _self_tests_.
+EACirc has a built-in set of self-test used for development. The tests use CATCH testing framework (more info on page describing [used third-party libraries](Third-party-libraries_eac3)). All tests and resources used for testing are located in folder _self_tests_.
 
 When in testing mode, EACirc uses dedicated config file saved as string in the main test header file. If tests require special configuration, they modify this config file as necessary just before run.
 

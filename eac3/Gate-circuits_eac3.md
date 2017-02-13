@@ -6,7 +6,7 @@ Connector and function layers are alternating, starting with connector layer.
 
 ### Circuit dimensions
 
-Circuit dimensions are calculated based on settings in [configuration file](State-file-(XML\)).
+Circuit dimensions are calculated based on settings in [configuration file](State-file-(XML\)_eac3).
 Each layer is internally as long as the longest one (information accessible from _genomeWidth_ variable in global resources). For exact dimensions see the diagram below; parameters displaid in bold are directly set via the configuration, other are calculated automatically.
 
 _Note: Memory is considered only if enabled (via useMemory)._
@@ -40,7 +40,7 @@ The rightmost byte of unsigned long denotes function used (according to constant
 
 ### Functions in the circuits
 
-The following set of functions is used in circuits. Only a subset may be allowed for particular run, settings are located in [configuration file](State-file-(XML\)). External routines can be used via the **EXT** functions.
+The following set of functions is used in circuits. Only a subset may be allowed for particular run, settings are located in [configuration file](State-file-(XML\)_eac3). External routines can be used via the **EXT** functions.
 
 * **NOP**
   * passes input from first connection uncganged, other connections are ignored

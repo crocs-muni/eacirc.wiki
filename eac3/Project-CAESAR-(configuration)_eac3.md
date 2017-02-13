@@ -4,7 +4,7 @@ Configuration settings for CAESAR project in EACirc:
     determines how to use CAESAR project  
     301: distinguisher mode - tries to evaluate distinguisher between 2 streams of data
   * **ALGORITHM**  
-    algorithm to use (see [table of CAESAR candidates](CAESAR-candidates))
+    algorithm to use (see [table of CAESAR candidates](CAESAR-candidates_eac3))
   * **LIMIT_NUM_OF_ROUNDS**  
     1: algorithms will run only a limited number of rounds  
     0: algorithms will run unrestrained, i.e. as originally designed

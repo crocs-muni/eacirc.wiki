@@ -1,6 +1,6 @@
 Evaluators are modules for fitness computation based on circuit outputs.
 
-Evaluators are identified by their "evaluator constant" (to be found in EACconstants) which is used in EACirc configuration file. Every evaluator has to be inherited from abstract IEvaluator interface and provide implementation the prescribed methods. Evaluators should be deterministic and depend solely on provided test vectors and circuit outputs. If project-specific operations are needed (e. g. hash functions, ciphers, ...), evaluator can be implemented within the project (for details, see [Projects information](Projects)).
+Evaluators are identified by their "evaluator constant" (to be found in EACconstants) which is used in EACirc configuration file. Every evaluator has to be inherited from abstract IEvaluator interface and provide implementation the prescribed methods. Evaluators should be deterministic and depend solely on provided test vectors and circuit outputs. If project-specific operations are needed (e. g. hash functions, ciphers, ...), evaluator can be implemented within the project (for details, see [Projects information](Projects_eac3)).
 
 ## Currently implemented evaluators
 

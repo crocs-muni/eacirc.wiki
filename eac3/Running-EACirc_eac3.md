@@ -2,9 +2,9 @@ To run EACirc, place the configuration file in the same directory as the linked 
 
 ## Outputs
 
-The program logs notable events, warnings and errors to console and logfile. Results are generated into separate files into this directory. For details see [program files description](Program-files-structure).
+The program logs notable events, warnings and errors to console and logfile. Results are generated into separate files into this directory. For details see [program files description](Program-files-structure_eac3).
 
-The amount of detail and debug info is determined by _EACIRC/OUTPUTS_ directives in the main config file [details here](Configuration-file-\(XML\)). The verbosity levels are described below:
+The amount of detail and debug info is determined by _EACIRC/OUTPUTS_ directives in the main config file [details here](Configuration-file-\(XML\)_eac3). The verbosity levels are described below:
 * **Level 0 (Minimal)**
   Produce as few outputs as reasonably possible, intended only for basic tests. Created files: main log, BOINC fraction file, saved state and population, fitness progress
 * **Level 1 (Production)**
@@ -23,7 +23,7 @@ Supported command line parameters for EACirc.
 * **-c \<filename>**  
   Load configuration from file provided instead of default config filename (_config.xml_).
 * **-test**  
-  Run the set of internal self-tests. All following arguments are passed to the testing framework. More details to be found on [page about testing](Testing-EACirc).
+  Run the set of internal self-tests. All following arguments are passed to the testing framework. More details to be found on [page about testing](Testing-EACirc_eac3).
   _Note: Enabling logging during testing might be helpful._
 
 ## EACirc performance

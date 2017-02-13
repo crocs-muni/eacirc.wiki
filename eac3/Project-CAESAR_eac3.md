@@ -4,8 +4,8 @@ An authenticated cipher is a function with five byte-string inputs and one byte-
 
 ## Project configuration
 * project constant: **300**
-* project-specific configuration: [**CAESAR** subtree in configuration](Project-CAESAR-\(configuration\))
-* sub-modules: [CAESAR candidates](CAESAR-candidates)
+* project-specific configuration: [**CAESAR** subtree in configuration](Project-CAESAR-\(configuration\)_eac3)
+* sub-modules: [CAESAR candidates](CAESAR-candidates_eac3)
 * usage types  
   * **301** (CAESAR_DISTINGUISHER)  
     Find distinguisher between 2 binary streams. Streams are either from authenticated encryption outputs created according to specified settings or completely random data. Expected test vector output is 0x00 for first stream and 0xff for second stream.  
@@ -21,7 +21,7 @@ An authenticated cipher is a function with five byte-string inputs and one byte-
 
 ## Developer documentation
 
-According to CAESAR competition specification, candidate algorithms can have their own limitations of legth of used objects. For details and function-specific information, refer to [candidates table](CAESAR-candidates).
+According to CAESAR competition specification, candidate algorithms can have their own limitations of legth of used objects. For details and function-specific information, refer to [candidates table](CAESAR-candidates_eac3).
 
 The project functionality is separated into several files:
   * **CaesarProject**  

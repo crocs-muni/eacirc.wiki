@@ -1,8 +1,8 @@
 root element: EACIRC
 
-Project-specific settings are added separate subtrees linked to the root element. Their structure is described in [project documentation](Home#project-specific-docementation).
+Project-specific settings are added separate subtrees linked to the root element. Their structure is described in [project documentation](Home#project-specific-docementation_eac3).
 
-Back-end specific settings are added as separate subtrees linked to the root element (GATE_CIRCUIT, POLYNOMIAL_CIRCUIT). Their structure is described in [back-end documentation](Circuit-back-end).
+Back-end specific settings are added as separate subtrees linked to the root element (GATE_CIRCUIT, POLYNOMIAL_CIRCUIT). Their structure is described in [back-end documentation](Circuit-back-end_eac3).
 
 * **NOTES**
   developer notes (descriptive only)
@@ -35,7 +35,7 @@ Back-end specific settings are added as separate subtrees linked to the root ele
     number of circuit output bytes (for all backend representations)
 * **OUTPUTS**
   * **VERBOSITY**  
-    0-4: How detailed should the debugging info be (logs, output files, ...). Detailed information about verbosity levels in [outputs specification](Running-EACirc#outputs)
+    0-4: How detailed should the debugging info be (logs, output files, ...). Detailed information about verbosity levels in [outputs specification](Running-EACirc_eac3#outputs)
   * **INTERMEDIATE_CIRCUITS**  
     1: save best circuits from intermediate generations  
     0: do not save intermediate circuits

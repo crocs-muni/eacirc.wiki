@@ -20,45 +20,43 @@ The EACirc framework consists of main application and several supporting tools a
 * **utils** - set of scripts and small programs used for results processing.
 
 ## EACirc framework user documentation
-* [**Building instructions**](wiki/Building-EACirc)  
+* [**Building instructions**](wiki/Building-EACirc_eac3)  
   Step-by-step instructions for building EACirc in MS Visual Studio, Qt Creator or GNU Make.
-* [**Running instructions**](wiki/Running-EACirc)  
+* [**Running instructions**](wiki/Running-EACirc_eac3)  
   Basic run requirements, command line arguments.
-* [**Recommencing computation**](wiki/Recommencing-computation)  
+* [**Recommencing computation**](wiki/Recommencing-computation_eac3)  
   It is possible to continue the computation wron the save state without the loss of determinism and reproducibility.
 
 ## Framework development documentation
-* [**Framework components**](wiki/Framework-components)  
+* [**Framework components**](wiki/Framework-components_eac3)  
   Components of EACirc, globally accessible resources.
-* [**Circuit back-end**](wiki/Circuit-back-end)  
+* [**Circuit back-end**](wiki/Circuit-back-end_eac3)  
   Basic principles of circuits and their representation.
-* [**Main computation loop**](wiki/Main-computation-loop)  
+* [**Main computation loop**](wiki/Main-computation-loop_eac3)  
   Description of main program loop, order of actions.
-* [**Projects**](wiki/Projects)  
+* [**Projects**](wiki/Projects_eac3)  
   Interface and requirements for project modules.
-* [**Evaluators**](wiki/Evaluators)  
+* [**Evaluators**](wiki/Evaluators_eac3)  
   Evaluator interface and description of standard evaluators.
-* [**CUDA support**](wiki/CUDA-support)  
+* [**CUDA support**](wiki/CUDA-support_eac3)  
   Details of CUDA support for evaluating circuits.
-* [**Testing EACirc**](wiki/Testing-EACirc)  
+* [**Testing EACirc**](wiki/Testing-EACirc_eac3)  
   Build-in self-tests using Catch testing framework.
-* [**Known bugs**](wiki/Known-bugs)  
+* [**Known bugs**](wiki/Known-bugs_eac3)  
   Bugs we know about but will not fix in foreseeable future.
-* [**Third party libraries**](wiki/Third-party-libraries)  
+* [**Third party libraries**](wiki/Third-party-libraries_eac3)  
   Description, licence and credits of used third-party libraries.
-* [**Input/Output files structure**](wiki/Program-files-structure)  
+* [**Input/Output files structure**](wiki/Program-files-structure_eac3)  
   EACirc produces number of output files containing circuits, statistics and saved state.
   
 ## Project specific docementation
-* [**Block ciphers generator**](wiki/Block-ciphers-generator)  
-  Security of well-known (AES, DES) block functions.
-* [**Project eStream**](wiki/Project-eStream)  
+* [**Project eStream**](wiki/Project-eStream_eac3)  
   Security of eStream ciphers.
-* [**Project SHA-3**](wiki/Project-SHA3)  
+* [**Project SHA-3**](wiki/Project-SHA3_eac3)  
   Security of SHA-3 hash candidates.
-* [**Project CAESAR**](wiki/Project-CAESAR)  
+* [**Project CAESAR**](wiki/Project-CAESAR_eac3)  
   Security of authenticated encryption candidates.
-* [**Project Files**](wiki/Project-Files)  
+* [**Project Files**](wiki/Project-Files_eac3)  
   Creating test vectors from external files.
 
 ## Supporting tools, scripts, published work

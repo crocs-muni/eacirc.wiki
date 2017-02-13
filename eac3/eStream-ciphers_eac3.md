@@ -40,7 +40,7 @@ Num | Cipher | State | NumRounds | Note | Licence | Webpage
 28 | **Zk-Crypt** | no-run | - | | ? | [phase 2](http://www.ecrypt.eu.org/stream/zkcryptp2.html)
 
 **Num**  
-Constant used to distinguish this function inside EACirc. For detailed usage, see [configuration of eStream project](Project-eStream-(configuration\))
+Constant used to distinguish this function inside EACirc. For detailed usage, see [configuration of eStream project](Project-eStream-(configuration\)_eac3)
 
 **Cipher**  
 Name of the function as submitted to the eStream competition.

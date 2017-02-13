@@ -56,7 +56,7 @@ Num | Hash function | State | OutLengths | NumRounds | Note | Webpage
 50 | **Tangle2** | ok | ?224, 256, 384, 512, 768, 1024? | ?0-x (72, 80, 96, 112, 128, 144)? | ?default number of rounds depends on hahsLength? | -
 
 **Num**  
-Constant used to distinguish this function inside EACirc. For detailed usage, see [configuration of SHA-3 project](Project-SHA3-(configuration\))
+Constant used to distinguish this function inside EACirc. For detailed usage, see [configuration of SHA-3 project](Project-SHA3-(configuration\)_eac3)
 
 **Hash function**  
 Name of the function as submitted to the SHA-3 competition.

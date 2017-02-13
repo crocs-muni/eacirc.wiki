@@ -1,12 +1,12 @@
 This page gives a brief description of EACirc's internal structure.
 
-After running EACirc the _Main_ source parses the command line arguments and runs alternative flows if necessary (self-testing). Then _Main_ creates one instance of _EACirc_ object, makes it load configration, initialize and then run. The 'run-loop' in _EACirc_ object interleaves evolution, test vector generation, population evaluation and state saving as needed ([detailed accounts here](Main-computatuion-loop)).
+After running EACirc the _Main_ source parses the command line arguments and runs alternative flows if necessary (self-testing). Then _Main_ creates one instance of _EACirc_ object, makes it load configration, initialize and then run. The 'run-loop' in _EACirc_ object interleaves evolution, test vector generation, population evaluation and state saving as needed ([detailed accounts here](Main-computatuion-loop_eac3)).
 
-Evolution and basic population statistics are handled by [GAlib](Third-party-libraries).
+Evolution and basic population statistics are handled by [GAlib](Third-party-libraries_eac3).
 
-Test vector generation is managed by the system of _Projects_. Each project represents a research topic. All projects implement the base _IProject_ interface, but they can have many source files and separate confifuration subtrees in configuration file. For project-specific information, see the Projects section in [wiki Home](Home).
+Test vector generation is managed by the system of _Projects_. Each project represents a research topic. All projects implement the base _IProject_ interface, but they can have many source files and separate confifuration subtrees in configuration file. For project-specific information, see the Projects section in [wiki Home](Home_eac3).
 
-When circuits are to be evaluated, they are interpreted from their numeric form (in _CircuitGenome_) and then their fitness is measured using an evaluator specified in configuration file. All evaluators inherit from _IEvaluator_. Description of evaluator units can be [found here](Evaluators). 
+When circuits are to be evaluated, they are interpreted from their numeric form (in _CircuitGenome_) and then their fitness is measured using an evaluator specified in configuration file. All evaluators inherit from _IEvaluator_. Description of evaluator units can be [found here](Evaluators_eac3). 
 
 Note: Evaluators are independent from projects.
 
@@ -40,7 +40,7 @@ After including _EACglobals.h_, you have access to following resources:
 * **pGlobals**  
   Pointer to global memory with settings, test vectors and statistics.
   * **settings**  
-    Data structure with EACirc and project settings (arrangement corresponding to [configuration file](Configuration-file-(XML\)) with some additional extra information (see code header for further details).  
+    Data structure with EACirc and project settings (arrangement corresponding to [configuration file](Configuration-file-(XML\)_eac3) with some additional extra information (see code header for further details).  
     _Important: The consistency of extra information is maintained manually by the programmer._
   * **stats**  
     Statistics of current generation. For more details, see documentation in code.
