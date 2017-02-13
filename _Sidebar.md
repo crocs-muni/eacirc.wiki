@@ -24,6 +24,7 @@
 [eStream](eStream)  
 [SHA-3](SHA3)  
 [CAESAR](CAESAR)  
+[Other streams](Other-streams)  
 
 --
 
