@@ -1,6 +1,6 @@
 Evaluators are modules for fitness computation based on circuit outputs.
 
-Evaluators are identified by their `evaluator type` which is used in EACirc configuration file. Every evaluator is build in `evaluator_factory` and inherited from `evaluator` abstract class. Evaluators should be deterministic and depend solely on provided test vectors and circuit outputs. Design of evaluators needs statistical background, to avoid typical pitfails, read [EACirc 2 paper](http://crocs.fi.muni.cz/_media/public/crocs/sys_secrypt_2014.pdf)
+Evaluators are identified by their `evaluator type` which is used in EACirc configuration file. Every evaluator is build in `evaluator_factory` and inherited from `evaluator` abstract class. Evaluators should be deterministic and depend solely on provided test vectors and circuit outputs. Design of evaluators needs statistical background, to avoid typical pitfails, read [EACirc 2 paper](http://crocs.fi.muni.cz/_media/public/crocs/sys_secrypt_2014.pdf).
 
 ## Currently implemented evaluators
 
