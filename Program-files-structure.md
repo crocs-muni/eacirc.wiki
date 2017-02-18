@@ -7,4 +7,4 @@ Holds all configuration directives needed to run EACirc e.g. number of test vect
 Each line corresponds to a single generation and the number stands for its score. Currently used filename is *scores.txt*.
 
 ### P-values file
-The number on each line corresponds to a single epoch and represents the p-value achieved by this epoch. Currently used filename is *pvals.txt*.
+The number on each line corresponds to the p-value for new dataset of each epoch. These p-values are used for evaluation at the end of run by KS-test. Currently used filename is *pvals.txt*.
