@@ -4,10 +4,22 @@ Evaluators are identified by their `evaluator type` which is used in EACirc conf
 
 ## Currently implemented evaluators
 
-* `weight_evaluator`  
-  Test vectors are considered as coming from 2 stream, differentiated by all bits of the expected output byte. Circuit outputs are interpreted by looking at all bits of each byte separately. Fitness is computed as an average per every bit of the ratio of correctly predicted test vectors and all test vectors.
-* `categories_evaluator`  
-  Test vectors are considered as coming from 2 stream, differentiated by top bit of the expected output byte. Circuit output bytes are mapped into categories (value modulo number of categories), each byte is considered separately. For each stream there is a separate category map. Fitness is based on weighed Euclidean distance of corresponding categories.
+Evaluator is selected in config file by subtree `evaluator`. The `type` is either `weight-evaluator` or `categories-evaluator`.
+
+The field `num-of-categories` is applicable for both and specifies number of bits of circuit's output taken as an input for evaluation. Common value is 8, as EACirc outputs 1 byte.
+
+
+### Weight evaluator 
+ 
+Test vectors are considered as coming from 2 stream, differentiated by all bits of the expected output byte. Circuit outputs are interpreted by looking at all bits of each byte separately. Fitness is computed as an average per every bit of the ratio of correctly predicted test vectors and all test vectors.
+
+Binary value `normalise` specifies, is the fitness will be p-value of measured data (`true`), or non-normalised ratio of true_guesses/total_guesses (`false`).
+
+
+### Categories evaluator
+
+Test vectors are considered as coming from 2 stream, differentiated by top bit of the expected output byte. Circuit output bytes are mapped into categories (value modulo number of categories), each byte is considered separately. For each stream there is a separate category map. Fitness is based on weighed Euclidean distance of corresponding categories.
+
 
 ## Evaluators interface
 
