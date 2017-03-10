@@ -26,6 +26,8 @@
 [CAESAR](CAESAR)  
 [Other streams](Other-streams)  
 
+[**Generator tool**](Generator)  
+
 --
 
 [Automation tools](https://github.com/crocs-muni/eacirc-utils)  
