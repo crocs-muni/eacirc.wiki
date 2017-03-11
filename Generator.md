@@ -9,8 +9,9 @@ Generator serves as data source of many round-reduced cryptographic functions. A
 Used settings was:
 
 * Plaintext was counter.
+* Key is random and unchanged for the whole file.
 * Function is the first part of the filename, i.e. `AES`.
 * Number of rounds is the seconds part of the filename, i.e. 3 rounds for `r3`.
 * Block length is the last part of the filename, i.e. 16 B (128 bits) for `b16`.
 
-All the data were generated with generator with seed `1fe40505e131963c`.
+All the data were generated with generator tool with seed `1fe40505e131963c`.
