@@ -83,4 +83,6 @@ Stream-specific settings are added separate subtrees linked to the root element.
     * `internal` metaheuristic used within each epoch
   * `function-set` JSON array with list of binary functions used in circuit. See [available list of functions](Gate-circuits)
   * `num-of-generations` number on generations per epoch
-  * `initializer`, `mutator` and `evaluator` subtrees for circuit creation setup
+  * `initializer` 
+  * `mutator`
+  * `evaluator` JSON subtree with [evaluator setup](Evaluators)
