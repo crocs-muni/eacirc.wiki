@@ -4,12 +4,11 @@ EACirc is a framework for automatic problem solving. It uses supervised learning
 
 Problems are solved by the means of hardware-like circuits - small, software-emulated circuits consisting of gates and interconnecting wires transforming input data into desired output data. The layout of these circuits is designed randomly at first. They are subsequently optimized in the process of supervised learning (inputs are provided alongside with correct outputs) until the the desired success rate is achieved. 
 
-The learning stage incorporates genetic programming principles:  
-* a handful of these circuits (circuit 'population') is considered simultaneously;
-* each individual circuit is evaluated on the data and its 'fitness' is determined by comparison of its outputs with the expected outputs;
-* individuals with low 'fitness' are deleted (survival of the fittest);
-* individuals with high 'fitness' are altered ('sexiual crossover' and a small chance of 'mutation');
-* the process starts over with this new 'generation' of circuits.
+The learning stage incorporates heuristic (such as iterated local search) principles:  
+* an initial circuit (individual) is altered to so call 'neighbour individual';
+* both individual circuits are evaluated on the data and their 'fitness' is determined by comparison of its outputs with the expected outputs;
+* the individual with lower 'fitness' is deleted;
+* the individuals with higher 'fitness' proceed to next iteration;
 
 ## EACirc Framework
 
