@@ -69,8 +69,8 @@ The framework is developed at the [Centre for Research on Cryptography and Secur
 * **Jiří Novotný** 2014-now (build system, CUDA, main developer)
 * **Michal Hajas** 2015-now (Java bytecode emulator)
 * **Dušan Klinec** 2012-now (polynomial distinguisher)
-* **Karel Kubíček** 2014-now (TEA, metaheuristics)
-* **Ľubomír Obrátil** 2014-now (RTT, Oneclick)
+* **Karel Kubíček** 2014-now (TEA, metaheuristics, supporting tools)
+* **Ľubomír Obrátil** 2014-now (Oneclick, RTT)
 * **Marek Sýs** 2013-now (statistics evaluation, polynomials)
 * **Martin Ukrop** 2012-now (framework model, refactoring, SHA-3 & CAESAR candidates testing, supporting tools)
 
