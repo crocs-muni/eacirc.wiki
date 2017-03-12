@@ -13,8 +13,8 @@ Exemplary config file:
         "type" : "block",
         "generator" : "pcg32",
         "init-frequency" : "only-once",
-        "algorithm" : "SINGLE-DES",
-        "round" : 20,
+        "algorithm" : "AES",
+        "round" : 3,
         "block-size" : 16,
         "plaintext" : {
             "type" : "counter"
@@ -28,6 +28,7 @@ Exemplary config file:
             "type" : "false-stream"
         }
     },
+
     "stream-b" : {
         "type" : "pcg32-stream"
     },
@@ -36,9 +37,7 @@ Exemplary config file:
         "type" : "circuit",
         "solver" : {
             "type" : "global-search",
-            "internal" : "simulated-annealing",
-            "initial-temperature" : 500,
-            "cooling-ratio" : 0.9
+            "internal" : "local-search"
         },
 
         "function-set" : [ "NOP", "CONS", "NOT",
@@ -57,20 +56,20 @@ Exemplary config file:
             "changes-of-connectors" : 3
         },
         "evaluator" : {
-            "type" : "weight-evaluator",
+            "type" : "categories-evaluator",
             "num-of-categories" : 8
         }
     }
-}
+ }
 ```
 
 Stream-specific settings are added separate subtrees linked to the root element. Their structure is described in [stream documentation](Home#stream-specific-documentation).
 
-* `notes` developer notes (descriptive only)
-* `seed` numerical value of seed to use. EACirc have to be seeded with 64-bits values.  
+* `notes` developer notes (only descriptive)
+* `seed` hexadecimal string value of seed to use. EACirc have to be seeded with 64-bits values, i.e. `"1fe40505e131963c"`   
   seed value can be `null` for random seed computations (common settings, if you do not need experiment reproduction)
 
-* `num-of-epochs` number of epoch to compute in the selected metaheuristics
+* `num-of-epochs` number of epochs (iterations with same learning dataset)
 * `significance-level` critical value alpha for KS test in the end of computation
 * `tv-size` number of test vectors in a test set (per set)
 * `stream-a`  
@@ -81,7 +80,7 @@ Stream-specific settings are added separate subtrees linked to the root element.
   * `type` which [backend representation](Circuit-back-end) will be used, currently supported only `circuit` backed
   * `solver` JSON subtree for metaheuristic specification
     * `type` name of the metaheuristic, TODO write all possible values and description (probably to alone page)
-    * `internal` metaheuristic used for each epoch
+    * `internal` metaheuristic used within each epoch
   * `function-set` JSON array with list of binary functions used in circuit. See [available list of functions](Gate-circuits)
   * `num-of-generations` number on generations per epoch
   * `initializer`, `mutator` and `evaluator` subtrees for circuit creation setup
