@@ -81,7 +81,7 @@ Stream-specific settings are added separate subtrees linked to the root element.
   * `solver` JSON subtree for metaheuristic specification
     * `type` name of the metaheuristic, TODO write all possible values and description (probably to alone page)
     * `internal` metaheuristic used within each epoch
-  * `function-set` JSON array with list of binary functions used in circuit. See [available list of functions](Gate-circuits)
+  * `function-set` JSON array with list of binary functions used in circuit. See [available list of functions](Circuit-back-end#function-layers)
   * `num-of-generations` number on generations per epoch
   * `initializer` 
   * `mutator`
