@@ -1,46 +1,27 @@
-Each circuit is internally represented as an array of *unsigned longs* (defined by constant _GENOME_ITEM_TYPE_). These unsigned longs are virtually composed in layers of two types: 
-* connector layers (defining connections between nodes) and 
-* function layers (defining function nodes).
-
-Connector and function layers are alternating, starting with connector layer. 
+Each circuit is internally represented as an array of nodes with Boolean functions and arrays of their connectors.
 
 ### Circuit dimensions
 
-Circuit dimensions are calculated based on settings in [configuration file](State-file-(XML\)).
-Each layer is internally as long as the longest one (information accessible from _genomeWidth_ variable in global resources). For exact dimensions see the diagram below; parameters displaid in bold are directly set via the configuration, other are calculated automatically.
-
-_Note: Memory is considered only if enabled (via useMemory)._
+Circuit dimensions are hardcoded, but they can be modified as template instantiation.
+Each layer is internally as long as the longest one.
 
 [[img/circuit-dimensions.png|alt=circuit dimensions]]
 
+*Memory nodes are not supported in EACirc 4.*
+
+
 ## Connector layers
 
-Connectors define relative offsets of nodes connected to corresponding node. Each internal node has at most _numConnectors_ connections (value from global settings). The leftmost connectible node has connector value of 2^0=1, the rightmost has connector value of 2^( _numConnectors_ - 1).
+TODO: describe connectors
 
-Connector number is computed as sum of all present connectors. If _numConnectors_ is even, connectors are shifted half-a-slot to the left (see example). Edge connectors are wrapper to the other side.
-
-```
-example: numConnectors = 4
-1_0   1_1   1_2   1_3   1_4   1_5
-       \-----\-----|-----/            (no other connectors applicable)
-                   |
-2_0   2_1   2_2   2_3   2_4   2_5
-```
-
-Connectors in the first and last layers are relative as well, but the restriction of numConnectors does not apply. Restriction of _sizeInputLayer_ and _sizeOutputLayer_ are taken instead.
-
-**BEWARE!**  
-Connectors in text outputs are absolute for easier input/output. See output files description for more information.
-
-Relative and absolute connector masks can be easily converted to one another using the functions provided in _CircuitCommonFunctions_ file (see in-code documentation for more info).
 
 ## Function layers
 
-The rightmost byte of unsigned long denotes function used (according to constants in _EACConstants.h_). The remaining 3 bytes are inside-node arguments used if the node needs them (the left-most byte is argument 1, followed by arguments 2 and 3).
+The function in node is specified by enum `circuit::fn`. The remaining 3 bytes are inside-node arguments used if the node needs them (the left-most byte is argument 1, followed by arguments 2 and 3).
 
 ### Functions in the circuits
 
-The following set of functions is used in circuits. Only a subset may be allowed for particular run, settings are located in [configuration file](State-file-(XML\)). External routines can be used via the **EXT** functions.
+The following set of functions is used in circuits. Only a subset may be allowed for particular run, settings are located in [configuration file](Configuration-file-(JSON\)).
 
 * **NOP**
   * passes input from first connection uncganged, other connections are ignored
@@ -69,6 +50,3 @@ The following set of functions is used in circuits. Only a subset may be allowed
 * **READ**
   * return byte from input layer with index [inside-node argument % sizeInputLayer]
   * all input connections ae ignored
-* **EXT**
-  * calls external function based on inside-node argument
-  * inputs used and default value are based on external functions
