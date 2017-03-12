@@ -21,7 +21,7 @@ The function in node is specified by enum `circuit::fn`. The remaining 3 bytes a
 
 ### Functions in the circuits
 
-The following set of functions is used in circuits. Only a subset may be allowed for particular run, settings are located in [configuration file](Configuration-file-(JSON\)).
+The following set of functions is used in circuits. Only a subset may be allowed for particular run, settings are located in the https://github.com/crocs-muni/eacirc/wiki/Configuration-file-(JSON).
 
 * **NOP**
   * passes input from first connection uncganged, other connections are ignored
