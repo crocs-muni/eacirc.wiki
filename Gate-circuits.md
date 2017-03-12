@@ -5,6 +5,8 @@ Each circuit is internally represented as an array of nodes with Boolean functio
 Circuit dimensions are hardcoded, but they can be modified as template instantiation.
 Each layer is internally as long as the longest one.
 
+TODO: describe the code.
+
 [[img/circuit-dimensions.png|alt=circuit dimensions]]
 
 *Memory nodes are not supported in EACirc 4.*
