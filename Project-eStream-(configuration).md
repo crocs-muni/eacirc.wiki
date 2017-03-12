@@ -1,4 +1,4 @@
-An examplary configuration for eStream project in EACirc:
+An exemplary configuration for eSTREAM stream in EACirc:
 
 ```JSON
 "stream-a" : {
