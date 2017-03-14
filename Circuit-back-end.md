@@ -49,12 +49,10 @@ The following set of functions is used in circuits. Only a subset may be allowed
   * compare first input to the second input
   * other inputs are ignored
   * false output (default) is 0, true output is 255
-* **BSLC**
+* **MASK**
   * bitselector based on the mask saved in inside-node argument
   * processes first connection input only, others are ignored
   * default value is 0
 * **READ**
   * return byte from input layer with index [inside-node argument % sizeInputLayer]
   * all input connections ae ignored
-* **MASK**
-  * TODO
