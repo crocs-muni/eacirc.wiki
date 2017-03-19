@@ -27,3 +27,4 @@ Specific streams are dedicated to cryptographical contests eStream, SHA3 and CAE
 ## Streams for postprocessing of the output
 
 * `column-stream`
+* `column-fixed-position`
