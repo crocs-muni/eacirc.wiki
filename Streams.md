@@ -13,3 +13,17 @@ Specific streams are dedicated to cryptographical contests eStream, SHA3 and CAE
 * [SHA-3](SHA3) with config keyword `sha3`
 * [CAESAR](CAESAR) is currently not supported
 
+
+## Streams for generation of the input (keys, plaintexts...)
+
+* `file-stream`
+* `true-stream` and `false-stream`
+* `mt19937-stream` and `pcg32-stream`
+* `counter`
+* `sac`
+* `sac-fixed-position`
+* `sac-2d-all-positions`
+
+## Streams for postprocessing of the output
+
+* `column-stream`
