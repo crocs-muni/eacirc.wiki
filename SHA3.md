@@ -17,6 +17,6 @@ The project functionality is separated into several files:
   * `sha3_factory`  
     This file contains links all the SHA-3 ciphers and contains factory that initializes the selected cipher for the computation.
   * `sha3_interface`  
-    Provides unified access to all eSTREAM ciphers.
+    This interface provides unified access to all eSTREAM ciphers.
   * `hash_functions`  
-    Contains files with general macros used in unified cipher interface and subfolders for cipher source codes.
+    This folder contains files with general macros used in unified cipher interface and subfolders for cipher source codes.
