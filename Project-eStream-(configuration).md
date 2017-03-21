@@ -15,11 +15,11 @@ An exemplary configuration for eSTREAM stream in EACirc:
 }
 ```
 
-* `type` : `estream` for selection of eSTREAM project
-* `generator` select the source of randomness for the computation. Currently is unused, but setting it to `pcg32` is a safe approach.
+* `type` : `estream` selects eSTREAM project.
+* `generator` selects the source of randomness for the computation. Currently is unused, but setting it to `pcg32` is a safe approach.
 * `init-frequency` will allow reinitialization of the function (new IV and key). Currently is allowed only `only-once` value, which use the setup from beginning for the whole run.
-* `algorithm` specifies the eSTREAM cipher to use; see [table of ciphers](eStream-ciphers)
-* `rounds` limits the number of rounds for the selected algorithm
+* `algorithm` specifies the eSTREAM cipher to use; see [table of ciphers](eStream-ciphers).
+* `rounds` limits the number of rounds for the selected algorithm.
 * `plaintext_type` contains JSON subtree with plaintext source [Stream](https://github.com/crocs-muni/eacirc/wiki/Streams). Recommended are `zeros`, `counter` or strict avalanche criterion `sac-pcg32`.
-* `key-type` key content for ciphers, TODO: change this to streams
-* `iv-type` initialization vector content for ciphers, TODO: change this to streams
+* `key-type` selects key content for ciphers, TODO: change this to streams.
+* `iv-type` selects initialization vector content for ciphers, TODO: change this to streams.
