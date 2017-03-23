@@ -7,15 +7,13 @@ An exemplary configuration for Tangle function with heatmaps:
 
 ```JSON
 "stream-a" : {
-        "type" : "sha3-stream",
-        "init-frequency" : "only-once",
+        "type" : "sha3",
+        "source" : {
+        	"type" : "counter"
+    	},
         "algorithm" : "Tangle",
         "round" : 24,
-	     "generator" : "counter",
-        "plaintext-type" : "random",
-        "key-type" : "random",
-        "iv-type" : "random",
-	"hash-bitsize" : 256, 
+	"hash-bitsize" : 256,
         "heatmap" : 64511
     }
 ```
