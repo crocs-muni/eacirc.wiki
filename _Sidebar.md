@@ -31,5 +31,6 @@
 
 --
 
-[Automation tools](https://github.com/crocs-muni/eacirc-utils)  
+[Automation tools](https://github.com/crocs-muni/eacirc-utils)
+[Heatmaps](Heatmaps)  
 [Related work](http://crcs.cz/wiki/doku.php?id=public:research:main#crypto_primitives_eacirc)
