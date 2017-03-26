@@ -66,10 +66,10 @@ The EACirc framework consists of main application and several supporting tools a
 The framework is developed at the [Centre for Research on Cryptography and Security (formerly Laboratory of Security and Applied Cryptography)](https://www.fi.muni.cz/research/crocs/), [Masaryk University](http://www.muni.cz/), Brno, Czech Republic.
 
 * **Petr Švenda** 2008-now (project lead, initial implementation)
-* **Jiří Novotný** 2014-now (build system, CUDA, main developer)
-* **Michal Hajas** 2015-now (Java bytecode emulator)
+* **Michal Hajas** 2015-now (Java bytecode emulator, Generator tool)
 * **Dušan Klinec** 2012-now (polynomial distinguisher)
 * **Karel Kubíček** 2014-now (TEA, metaheuristics, supporting tools)
+* **Jiří Novotný** 2014-now (build system, CUDA, main developer)
 * **Ľubomír Obrátil** 2014-now (Oneclick, RTT)
 * **Marek Sýs** 2013-now (statistics evaluation, polynomials)
 * **Martin Ukrop** 2012-now (framework model, refactoring, SHA-3 & CAESAR candidates testing, supporting tools)
