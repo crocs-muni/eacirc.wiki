@@ -28,7 +28,7 @@ Cipher | State | NumRounds | Note | Licence | Webpage
 `Rabbit` | ok | n/a | | Free for any use | [portfolio](http://www.ecrypt.eu.org/stream/rabbitpf.html)
 `Salsa20` | ok | 1-20 (20/12) | | Free for any use | [portfolio](http://www.ecrypt.eu.org/stream/salsa20pf.html)
 `SFINKS` | ok | n/a | | ? | [phase 1](http://www.ecrypt.eu.org/stream/sfinks.html)
-`SOSEMANUK` | ok | n/a | | Free for any use | [portfolio](http://www.ecrypt.eu.org/stream/sosemanukpf.html)
+`SOSEMANUK` | ok | 1-25 (25) | | Free for any use | [portfolio](http://www.ecrypt.eu.org/stream/sosemanukpf.html)
 `SSS` | no-code | - | | ? | [phase 1](http://www.ecrypt.eu.org/stream/sss.html)
 `TRBDK3 YAEA` | no-code | - | | ? | [phase 1](http://www.ecrypt.eu.org/stream/trbdk3.html)
 `Trivium` | no-compile (minGW), no-run (MSVS) | - | Should be working! | Free for any use | [portfolio](http://www.ecrypt.eu.org/stream/triviumpf.html)
