@@ -1,8 +1,10 @@
 EACirc can be comfortably build using CMake ([cmake.org](http://www.cmake.org)) on Linux and Windows. The minimal supported version of CMake is 3.4.
 
-The EACirc framework consists of core files, [projects](Projects), and [3rd party libs](Third-party-libraries).
+The EACirc framework consists of core files, [stream projects](Streams), and [3rd party libs](Third-party-libraries).
 
-EACirc is self-version aware: to ease experiment replication, hash of the current git commit is build in the binary. The commit information is saved in file _Version.h_ and updated during generation of CMake files. To successfully configure, generate and build the EACirc project the git tools are required and git must be found by CMake (on Windows, this means having git in the system PATH!).
+EACirc is self-version aware: to ease experiment replication, hash of the current git commit is build in the binary. The commit information is saved in file `Version.h` and updated during generation of CMake files. To successfully configure, generate and build the EACirc project the git tools are required and git must be found by CMake (on Windows, this means having git in the system PATH!).
+
+_Note: version tag is not [updated automatically correctly](https://github.com/crocs-muni/eacirc/issues/204), you need to reconfigure the project to update the tag._
 
 _Note: EACirc is mixing plain C and C++ source files (C files included by typical extern "C" method). Beware if you are using some other building system, since problems in linking may occur because of this._
 
@@ -14,9 +16,13 @@ To set debug or release mode for build please use standard CMake macro for it, i
 
 By default all targets builds (3rd party libs, EACirc, and all projects). If you don't want or don't need to build any project there is a CMake option for it called `BUILD_<TARGET>`, ie. `BUILD_CAESAR`, `BUILD_SHA3`, `BUILD_ESTREAM`. You can turn on/off this option in cmake-gui or ccmake during configuration.
 
+_Note: [CAESAR project is not supported now](https://github.com/crocs-muni/eacirc/issues/207)._
+
 The EACirc output files are build to the `run directory` along with their configuration files, ie `<build_dir>/run`.
 
 The `test` target runs EACirc binary in the run directory as `./eacirc -test` but does not preserve output. To view and preserve output from tests run `check` target instead.
+
+_Note: [Testing is not supported now](https://github.com/crocs-muni/eacirc/issues/215)._
 
 ## Building example
 
@@ -32,14 +38,14 @@ For development in some IDE (e.g. MS Visual Studio, Qt Creator, ...), use Cmake 
 
 Some useful notes:
 * Qt Creator on CMake uses CodeBlocks project files (.cbp). You can generate it when loading the CMake to Qt Creator and reconfigure it by ccmake later, as desired.
-* MS Visual Studio supports multiple build types (e.g. Debug+Release), while in other IDEs (e.g. Qt Creator) you need to have a separate build folder for each type.
+* MS Visual Studio supports multiple build types (e.g. Debug+Release), while in other IDEs (e.g. Qt Creator) you need to have a separate build folder for each type. _MS VS is not supported/tested now._
 * As a back-end low-level build system, you can use [ninja-build](https://martine.github.io/ninja/) instead of GNU Make. It automatically runs in parallel and builds the project faster. Just use a different generator for cmake/ccmake (in linux, provide the arguments `-G Ninja`).
 
 ## Supported compilers
 * gcc-4.9+
 * clang-3.4+ (clang-3.5+ for building Oneclick)
 * Apple LLVM version 7.3.0 (clang-703.0.31)
-* msvc12 (Microsoft Visual Studio 2013)
+* msvc12 (Microsoft Visual Studio 2013) _MS VS is not supported/tested now._
 * almost any with good c++11 support
 
 ## Building CUDA
