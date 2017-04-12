@@ -25,7 +25,7 @@ Cipher | State | NumRounds | Note | Licence | Webpage
 `Polar Bear` | no-compile | - | | ? | [phase 2](http://www.ecrypt.eu.org/stream/polarbearp2.html)
 `Pomaranch` | ok | n/a | | Free for noncommercial use | [phase 3](http://www.ecrypt.eu.org/stream/pomaranchp3.html)
 `Py` | ok | n/a | | ? | [phase 2](http://www.ecrypt.eu.org/stream/pyp2.html)
-`Rabbit` | ok | n/a | | Free for any use | [portfolio](http://www.ecrypt.eu.org/stream/rabbitpf.html)
+`Rabbit` | ok | 1-4 (4) | | Free for any use | [portfolio](http://www.ecrypt.eu.org/stream/rabbitpf.html)
 `Salsa20` | ok | 1-20 (20/12) | | Free for any use | [portfolio](http://www.ecrypt.eu.org/stream/salsa20pf.html)
 `SFINKS` | ok | n/a | | ? | [phase 1](http://www.ecrypt.eu.org/stream/sfinks.html)
 `SOSEMANUK` | ok | 1-25 (25) | | Free for any use | [portfolio](http://www.ecrypt.eu.org/stream/sosemanukpf.html)
