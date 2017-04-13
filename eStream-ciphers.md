@@ -1,5 +1,32 @@
 Table containing some useful information about the eStream candidate functions along with links to detailed information on [eStream project](http://www.ecrypt.eu.org/stream/project.html)'s website. All ciphers considered were taken from their last successful phase in the competition.
 
+There were 2 profiles of eSTREAM competition - hardware aimed functions and general software aimed functions.
+
+## Profile software finalists
+
+Cipher | State | NumRounds | Note | Licence | Webpage
+----|----|----|----|----|----
+`HC-128` | ok | 1-2 (2) | | Free for any use | [portfolio](http://www.ecrypt.eu.org/stream/hcpf.html)
+`Rabbit` | ok | 1-4 (4) iterations of keystream preparation | | Free for any use | [portfolio](http://www.ecrypt.eu.org/stream/rabbitpf.html)
+`Salsa20` | ok | 1-20 (20/12) | | Free for any use | [portfolio](http://www.ecrypt.eu.org/stream/salsa20pf.html)
+`SOSEMANUK` | ok | 1-25 (25) | | Free for any use | [portfolio](http://www.ecrypt.eu.org/stream/sosemanukpf.html)
+
+
+## Profile software finalists
+
+Cipher | State | NumRounds | Note | Licence | Webpage
+----|----|----|----|----|----
+`Grain` | ok | 1-13 (13) | | Free for any use | [portfolio](http://www.ecrypt.eu.org/stream/grainpf.html)
+`MICKEY` | no-cycles | n/a | | Free for any use | [portfolio](http://www.ecrypt.eu.org/stream/mickeypf.html)
+`Trivium` | no-compile (minGW), no-run (MSVS) | - | Should be working! | Free for any use | [portfolio](http://www.ecrypt.eu.org/stream/triviumpf.html)
+|||||
+`F-FCSR` | ok | n/a | | Free for any use | [phase 3+](http://www.ecrypt.eu.org/stream/ffcsrpf.html)
+
+
+## Complete table of eSTREAM candidates
+
+*Please note that maintaining all the candidates is difficult, so we guarantee working state only for the finalists. We did our best to ensure correct implementation and round reductions for them.*
+
 Cipher | State | NumRounds | Note | Licence | Webpage
 ----|----|----|----|----|----
 `ABC` | no-run | - | passing same streams for output every time, not used | ? | [phase 2](http://www.ecrypt.eu.org/stream/abcp2.html) 
