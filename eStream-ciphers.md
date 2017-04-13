@@ -7,7 +7,7 @@ There were 2 profiles of eSTREAM competition - hardware aimed functions and gene
 Cipher | State | NumRounds | Note | Licence | Webpage
 ----|----|----|----|----|----
 `HC-128` | ok | 1-2 (2) | | Free for any use | [portfolio](http://www.ecrypt.eu.org/stream/hcpf.html)
-`Rabbit` | ok | 1-4 (4) iterations of keystream preparation | | Free for any use | [portfolio](http://www.ecrypt.eu.org/stream/rabbitpf.html)
+`Rabbit` | ok | 0-4 (4) iterations of keystream preparation | | Free for any use | [portfolio](http://www.ecrypt.eu.org/stream/rabbitpf.html)
 `Salsa20` | ok | 1-20 (20/12) | | Free for any use | [portfolio](http://www.ecrypt.eu.org/stream/salsa20pf.html)
 `SOSEMANUK` | ok | 1-25 (25) | | Free for any use | [portfolio](http://www.ecrypt.eu.org/stream/sosemanukpf.html)
 
@@ -16,7 +16,7 @@ Cipher | State | NumRounds | Note | Licence | Webpage
 
 Cipher | State | NumRounds | Note | Licence | Webpage
 ----|----|----|----|----|----
-`Grain` | ok | 1-13 (13) | | Free for any use | [portfolio](http://www.ecrypt.eu.org/stream/grainpf.html)
+`Grain` | ok | 1-13 (13) (addition of the state to the keystream) | | Free for any use | [portfolio](http://www.ecrypt.eu.org/stream/grainpf.html)
 `MICKEY` | no-cycles | n/a | | Free for any use | [portfolio](http://www.ecrypt.eu.org/stream/mickeypf.html)
 `Trivium` | no-compile (minGW), no-run (MSVS) | - | Should be working! | Free for any use | [portfolio](http://www.ecrypt.eu.org/stream/triviumpf.html)
 |||||
