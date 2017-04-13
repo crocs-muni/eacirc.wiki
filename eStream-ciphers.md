@@ -6,11 +6,15 @@ There were 2 profiles of eSTREAM competition - hardware aimed functions and gene
 
 Cipher | State | NumRounds | Note | Licence | Webpage
 ----|----|----|----|----|----
-`HC-128` | ok | 1-2 (2) | | Free for any use | [portfolio](http://www.ecrypt.eu.org/stream/hcpf.html)
-`Rabbit` | ok | 0-4 (4) iterations of keystream preparation | | Free for any use | [portfolio](http://www.ecrypt.eu.org/stream/rabbitpf.html)
-`Salsa20` | ok | 1-20 (20/12) | | Free for any use | [portfolio](http://www.ecrypt.eu.org/stream/salsa20pf.html)
-`SOSEMANUK` | ok | 1-25 (25) | | Free for any use | [portfolio](http://www.ecrypt.eu.org/stream/sosemanukpf.html)
+`HC-128` | ok | no (note 1) | | Free for any use | [portfolio](http://www.ecrypt.eu.org/stream/hcpf.html)
+`Rabbit` | ok | 0-4 (4) (note 2) | | Free for any use | [portfolio](http://www.ecrypt.eu.org/stream/rabbitpf.html)
+`Salsa20` | ok | 0-20 (20) (note 3) | | Free for any use | [portfolio](http://www.ecrypt.eu.org/stream/salsa20pf.html)
+`SOSEMANUK` | ok | 1-25 (25) (note 4) | | Free for any use | [portfolio](http://www.ecrypt.eu.org/stream/sosemanukpf.html)
 
+* (note 1) HC-128 implementations remained unchanged. The `step` of HC is specific for given memory address. Note that HC has block size 512 bits (16 * 32 bits).
+* (note 2) Rabbit has no 4 rounds of key and iv setup, which is reduced by us.
+* (note 3) Uses _double rounds_. It decrease the round counter by 2 and during these _double rounds_ are all state variables updated twice. Cannot be trivially splitted. Therefore running Salsa reduced to 1 round is the same, as 2 rounds.
+* (note 4) `SOSEMANUK` internaly uses `SERPENT` function reduced to 1 round. The number of rounds of `SOSEMANUK` is number of iterations of this SERPENT1.
 
 ## Profile software finalists
 
