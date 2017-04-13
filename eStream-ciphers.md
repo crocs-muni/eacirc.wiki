@@ -24,7 +24,7 @@ Cipher | State | NumRounds | Note | Licence | Webpage
 `MICKEY` | no-cycles | n/a | | Free for any use | [portfolio](http://www.ecrypt.eu.org/stream/mickeypf.html)
 `Trivium` | no-compile (minGW), no-run (MSVS) | - | Should be working! | Free for any use | [portfolio](http://www.ecrypt.eu.org/stream/triviumpf.html)
 |||||
-`F-FCSR` | ok | n/a | | Free for any use | [phase 3+](http://www.ecrypt.eu.org/stream/ffcsrpf.html)
+`F-FCSR` | ok | **1**-5 (5) | | Free for any use | [phase 3+](http://www.ecrypt.eu.org/stream/ffcsrpf.html)
 
 * (note 1) Grain do not use rounds. But we reduced the addition of the state to the keystream. The lower rounds you set, the fewer `uint32_t` of the state will `xored` to the state. Setting 0 rounds has the same behaviour as setting 1 round.
 
