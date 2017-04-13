@@ -39,7 +39,7 @@ Cipher | State | NumRounds | Note | Licence | Webpage
 `CryptMT` | no-run | - | seems to work in Ubuntu, not in win | Free for noncommercial use | [phase 3](http://www.ecrypt.eu.org/stream/cryptmtp3.html)  
 `DECIM` | ok | 1-8 (8) | | Partly patented, but freely available | [phase 3](http://www.ecrypt.eu.org/stream/decimp3.html)
 `DICING` | ok | n/a | | ? | [phase 2](http://www.ecrypt.eu.org/stream/dicingp2.html)
-`Dragon` | ok | n/a | | Free for any use | [phase 3](http://www.ecrypt.eu.org/stream/dragonp3.html)
+`Dragon` | ok | 0-16 `DRAGON_MIXING_STAGES` | | Free for any use | [phase 3](http://www.ecrypt.eu.org/stream/dragonp3.html)
 `Edon80` | no-run | - | cannot use 128b IV (only 80b) | Free for any use | [phase 3](http://www.ecrypt.eu.org/stream/edon80p3.html)
 `F-FCSR` | ok | n/a | | Free for any use | [phase 3+](http://www.ecrypt.eu.org/stream/ffcsrpf.html)
 `Frogbit` | no-code | - | | ? | [phase 1](http://www.ecrypt.eu.org/stream/frogbit.html)
