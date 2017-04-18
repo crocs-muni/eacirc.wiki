@@ -12,7 +12,7 @@ Cipher | State | NumRounds | Note | Licence | Webpage
 `SOSEMANUK` | ok | 0-25 (25) (note 4) | | Free for any use | [portfolio](http://www.ecrypt.eu.org/stream/sosemanukpf.html)
 
 * (note 1) HC-128 implementations remained unchanged. The `step` of HC is specific for given memory address. Note that HC has block size 512 bits (16 * 32 bits).
-* (note 2) Rabbit has no 4 rounds of key and iv setup, which is reduced by us.
+* (note 2) Rabbit has no 4 rounds of key and iv setup, which is reduced by us. Therefore, this reduction is more similar to weakening the key (key with bias, or key of zeroes...), than common round reduction.
 * (note 3) Uses _double rounds_. It decrease the round counter by 2 and during these _double rounds_ are all state variables updated twice. Cannot be trivially splitted. Therefore running Salsa reduced to 1 round is the same, as 2 rounds.
 * (note 4) `SOSEMANUK` internaly uses `SERPENT` function reduced to 1 round. The number of rounds of `SOSEMANUK` is number of iterations of this SERPENT1.
 
