@@ -1,5 +1,3 @@
-# Submodules
-
 EACirc shares the implementation of round-reduced cryptographic functions with [Generator tool](https://github.com/crocs-muni/eacirc-streams). Therefore we split the code, so we do not have to maintain it in multiple paths.
 
 ## Developing EACirc
