@@ -9,6 +9,7 @@
 --  
 
 [Framework components](Framework-components)  
+[Submodules](Submodules)  
 [Circuit back-ends](Circuit-back-end)  
 [Evaluators](Evaluators)  
 [CUDA support](CUDA-support)  
