@@ -43,7 +43,7 @@ Hash function | State | OutLengths | NumRounds | Note | Webpage
 `SHAMATA` | ok | 224, 256, 384, 512 | n/a | | [webpage](http://www.uekae.tubitak.gov.tr/home.do?ot=1&sid=601&pid=547)
 `SHAvite3` | ok | 224, 256, 384, 512 | l<=256 ? 0-11 (12) : 0-14 (14) | | [webpage](http://www.cs.technion.ac.il/~orrd/SHAvite-3/)
 `SIMD` | ok | 1-512 | 0-4 (4) | | [webpage](http://www.di.ens.fr/~leurent/simd.html)
-`Skein` | ok | 1-512 | n/a | | [webpage](http://www.skein-hash.info/)
+`Skein` | ok | 1-512 | 0-72 (80 for 1024 b) | | [webpage](http://www.skein-hash.info/)
 `SpectralHash` | ok | 128-512 (divisible by 32) | n/a | | -
 `StreamHash` | ok | 224, 256, 384, 512 | n/a | | -
 `SWIFFTX` | no-compile | | | | -
