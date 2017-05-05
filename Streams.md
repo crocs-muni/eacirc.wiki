@@ -16,7 +16,7 @@ Specific streams are dedicated to cryptographical contests eStream, SHA3 and CAE
 
 ## Streams for generation of the input (keys, plaintexts...)
 
-* `file-stream`: contains path to file, which is read as an input
+* `file-stream`: contains `path` to file, which is read as an input
 * `true-stream` and `false-stream`: generate vectors of ones, zeros respectively
 * `mt19937-stream` and `pcg32-stream`: use PRNG Mersenne Twister MT19937-64, PCG generation (faster and more statisticaly ranom, preffered)
 * `counter`: generates incresing numbers. The first generated number vector is 1 (zero is omitted)
