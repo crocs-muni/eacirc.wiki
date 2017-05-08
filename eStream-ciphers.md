@@ -45,7 +45,7 @@ Cipher | State | NumRounds | Note | Licence | Webpage
 `Frogbit` | no-code | - | | ? | [phase 1](http://www.ecrypt.eu.org/stream/frogbit.html)
 `Fubuki` | ok | 1-32 (4) | | ? | [phase 1](http://www.ecrypt.eu.org/stream/cryptmtfubuki.html)
 `Grain` | ok | 1-13 (13) | | Free for any use | [portfolio](http://www.ecrypt.eu.org/stream/grainpf.html)
-`HC-128` | ok | no | | Free for any use | [portfolio](http://www.ecrypt.eu.org/stream/hcpf.html)
+`HC-128` | ok | - | | Free for any use | [portfolio](http://www.ecrypt.eu.org/stream/hcpf.html)
 `Hermes` | ok | 1-13 (10) | | ? | [phase 2](http://www.ecrypt.eu.org/stream/hermes8p2.html)
 `LEX` | ok | 1-10 (10) | rounds up to 14 when altering internal constant, rounds only limit number of output bytes (4 per round), not their strength! | Free for any use | [phase 3](http://www.ecrypt.eu.org/stream/lexp3.html)
 `MAG` | ok | n/a | | ? | [phase 1](http://www.ecrypt.eu.org/stream/mag.html)
