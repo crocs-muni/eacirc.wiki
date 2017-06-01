@@ -35,10 +35,7 @@ Exemplary config file:
 
     "backend" : {
         "type" : "circuit",
-        "solver" : {
-            "type" : "global-search",
-            "internal" : "local-search"
-        },
+        "solver" : "global-search",
 
         "function-set" : [ "NOP", "CONS", "NOT",
                            "AND", "NAND", "OR", "XOR", "NOR",
@@ -78,9 +75,7 @@ Stream-specific settings are added separate subtrees linked to the root element.
     see [**Streams for data generation**](Streams) documentation
 * `backend` JSON subtree with backend specification
   * `type` which [backend representation](Circuit-back-end) will be used, currently supported only `circuit` backed
-  * `solver` JSON subtree for metaheuristic specification
-    * `type` name of the metaheuristic, TODO write all possible values and description (probably to alone page)
-    * `internal` metaheuristic used within each epoch
+  * `solver` name of the metaheuristic for optimisation in EACirc
   * `function-set` JSON array with list of binary functions used in circuit. See [available list of functions](Circuit-back-end#function-layers)
   * `num-of-generations` number on generations per epoch
   * `initializer` 
