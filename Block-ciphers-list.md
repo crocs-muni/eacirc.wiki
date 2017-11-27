@@ -3,5 +3,5 @@ Cipher name (used in `algorithm`) | State | NumRounds | Block-size Bytes | Key-s
 `AES` | working | 10 | 16 | 16 |  | no | [implementation](https://github.com/kokke/tiny-AES128-C)
 `SINGLE-DES` | working | 16 | 64 | 64 | old DES, the last 8 bits of key are discarded | no | [implementation](https://github.com/B-Con/crypto-algorithms)
 `TRIPLE-DES` | working | 16 | 64 | 192 | the last 8 bits of each subkey are discarded | no | [implementation](https://github.com/B-Con/crypto-algorithms)
-`RC4` | working | not round-reduced | do not operate on blocks | 5–256 | _It is not block cipher, but it is well-known, therefore it is here. Can be weakened by selection of weak positions._ | no | [implementation](https://github.com/B-Con/crypto-algorithms)
+`RC4` | working | not round-reduced | does not operate on blocks | 5–256 | _It is not block cipher, but it is well-known, therefore it is here. Can be weakened by selection of weak positions._ | no | [implementation](https://github.com/B-Con/crypto-algorithms)
 `TEA` | working | 32 | 8 | 16 |  | no | [implementation](https://en.wikipedia.org/wiki/Tiny_Encryption_Algorithm)
