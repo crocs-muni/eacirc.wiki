@@ -18,7 +18,8 @@ Specific streams are dedicated to cryptographical contests eStream, SHA3 and CAE
 
 * `file-stream`: contains `path` to file, which is read as an input
 * `true-stream` and `false-stream`: generate vectors of ones, zeros respectively
-* `mt19937-stream` and `pcg32-stream`: use PRNG Mersenne Twister MT19937-64, PCG generation (faster and more statisticaly ranom, preffered)
+* `mt19937-stream` and `pcg32-stream`: use PRNG Mersenne Twister MT19937-64, PCG generation (faster and more statisticaly random, preferred)
+* `single-value-stream`: passes repeatedly same value. Initialized by internal stream. Useful for repeating passing single value of other random streams.
 * `counter`: generates incresing numbers. The first generated number vector is 1 (zero is omitted)
 * `sac` (Strict avalanche criterion): generates 2 times bigger vector than is the block size, first part is random (source is PCG32), second part is copy of the first part with exactly one bit flipped. The position of the flipped bit is random.
 * `sac-fixed-position`: similar to SAC, but the position of bit flip is given by argument `position` (requires number).
