@@ -7,6 +7,7 @@ An exemplary configuration for eSTREAM stream in EACirc:
     "init-frequency" : "only-once",
     "algorithm" : "Salsa20",
     "round" : 3,
+    "block-size" : 16,
     "plaintext-type" : {
         "type" : "counter"
     },
