@@ -32,3 +32,4 @@ These stream modifiers contains always inner JSON subtree with usually some ciph
 * `column-stream`: the ciphertext is transposed and vectors are created from the `i`th bit of the ciphertext for `i` in range `size` (neber argument of block size of the inner stream).
 * `column-fixed-position`: every vector is created from the `position`th bit of the ciphertext. The `position` is a number argument in interval (0, `size`-1).
 * `xor-stream`: splits input into two halves and XOR these 2 parts. Fits for checking SAC.
+* `rnd-plt-ctx-stream`: generates random plaintext and outputs pair plaintext and corresponding ciphertext.
