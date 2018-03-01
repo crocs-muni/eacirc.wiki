@@ -21,7 +21,7 @@ Cipher | State | NumRounds | Note | Licence | Webpage
 Cipher | State | NumRounds | Note | Licence | Webpage
 ----|----|----|----|----|----
 `Grain` | ok | **1**-13 (13) (note 1) | | Free for any use | [portfolio](http://www.ecrypt.eu.org/stream/grainpf.html)
-`MICKEY` | no-cycles | n/a | | Free for any use | [portfolio](http://www.ecrypt.eu.org/stream/mickeypf.html)
+`MICKEY` | ok? | 0-8 | | Free for any use | [portfolio](http://www.ecrypt.eu.org/stream/mickeypf.html)
 `Trivium` | ok? | 0-9 (9) | | Free for any use | [portfolio](http://www.ecrypt.eu.org/stream/triviumpf.html)
 |||||
 `F-FCSR` | ok | **1**-5 (5) | | Free for any use | [phase 3+](http://www.ecrypt.eu.org/stream/ffcsrpf.html)
