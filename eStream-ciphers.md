@@ -16,7 +16,7 @@ Cipher | State | NumRounds | Note | Licence | Webpage
 * (note 3) Uses _double rounds_. It decrease the round counter by 2 and during these _double rounds_ are all state variables updated twice. Cannot be trivially splitted. Therefore running Salsa reduced to 1 round is the same, as 2 rounds.
 * (note 4) `SOSEMANUK` internaly uses `SERPENT` function reduced to 1 round. The number of rounds of `SOSEMANUK` is number of iterations of this SERPENT1.
 
-## Profile software finalists
+## Profile hardware finalists
 
 Cipher | State | NumRounds | Note | Licence | Webpage
 ----|----|----|----|----|----
