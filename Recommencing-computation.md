@@ -1,5 +1,3 @@
-EACirc is able to save complete computation state to disk and recommence computation from such state later.
-
 ## Computation determinism
 
 The entire run can be repeated bit-to-bit, providing these criteria are met:
@@ -9,5 +7,7 @@ The entire run can be repeated bit-to-bit, providing these criteria are met:
   The code uses PRNG in various parts and the computation is derived from generated data, therefore small changes of config file (like used metaheuristic) changes thePRNG state and also the computation determinism.
 * **quantum random data**  
   If pre-generated random number data is used (e.g., obtained from Quantum Random Number Generator Service), the same data is provided now as was provided in the previous run. Note that most experiments are not using QRNG anymore.
+* **same compiler was used for the binaries**  
+  We encountered computation differences among different compilers (gcc, clang). This behavior is not inspected and well-known.
 
 An alternative bit-to-bit computation is recommencing the initial state of previous computation (that is, loading state and initial population and providing same configuration file and random number data files).

@@ -1,4 +1,4 @@
-To run EACirc, place the configuration file in the same directory as the linked binary and run the binary. Name of the configuration file is specified in the EACirc constants for files (currently `config.json`). For available command line arguments, see below. 
+To run EACirc, place the configuration file in the same directory as the linked binary and run the binary. Default name of the configuration file is `config.json`. For available command line arguments, see below. 
 
 ## Command-line arguments
 Supported command line parameters for EACirc.

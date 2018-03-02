@@ -3,7 +3,7 @@ Exemplary config file:
 ```json
 {
     "notes" : "./block/AES_r03",
-    "seed" : null,
+    "seed" : "1fe40505e131963c",
 
     "num-of-epochs" : 300,
     "significance-level" : 1,

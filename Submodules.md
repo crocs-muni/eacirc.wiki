@@ -8,10 +8,6 @@ Most usually, do not care about submodule and development your staff in `eacirc`
 
 If you need to serialize with submodule, change the directory to `eacirc-streams`, pull it and then commit the changes to `eacirc` as well.
 
-## Developing streams or core
-
-Checkout directly `eacirc-streams` with `--recursive` argument or `eacirc-core`. Work in `dev` or other non-`master` branch. Do not care about other repositories at all.
-
 ## Development in multiple repositories
 
 Clone with `--recursive` argument. Commit the changes to the repository they belong. If you need changes from child repository in the parent, commit the changes of submodule to the parent as well (2 commits for single a change). 

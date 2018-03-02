@@ -20,9 +20,7 @@ _Note: [CAESAR project is not supported now](https://github.com/crocs-muni/eacir
 
 The EACirc output files are build to the `run directory` along with their configuration files, ie `<build_dir>/run`.
 
-The `test` target runs EACirc binary in the run directory as `./eacirc -test` but does not preserve output. To view and preserve output from tests run `check` target instead.
-
-_Note: [Testing is not supported now](https://github.com/crocs-muni/eacirc/issues/215)._
+There are `test` targets that are described at [testing](Testing-EACirc) wiki page.
 
 ## Building example
 
@@ -42,14 +40,10 @@ Some useful notes:
 * As a back-end low-level build system, you can use [ninja-build](https://martine.github.io/ninja/) instead of GNU Make. It automatically runs in parallel and builds the project faster. Just use a different generator for cmake/ccmake (in linux, provide the arguments `-G Ninja`).
 
 ## Supported compilers
-* gcc-4.9+
-* clang-3.4+ (clang-3.5+ for building Oneclick)
+* gcc-5+
+* clang-3.4+
 * Apple LLVM version 7.3.0 (clang-703.0.31)
-* msvc12 (Microsoft Visual Studio 2013) _MS VS is not supported/tested now._
-* almost any with good c++11 support
-
-## Building CUDA
-See [[CUDA-support]].
+* almost any with good c++14 support
 
 ## Microsoft Visual Studio notes
 We do not support build for MS VS. If you want help with MS VS build, write us or create an issue ;).

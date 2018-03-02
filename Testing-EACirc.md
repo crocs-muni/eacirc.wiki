@@ -1,1 +1,1 @@
-_Currently, EACirc framework is not using unit testing. Future plans are implementation of tests for streams, which will proceed test vectors from the function developers as well as main computation loop tests._
+Cryptoprimitives used in EACirc are tested within [generator tool subproject](https://github.com/crocs-muni/eacirc-streams). Evaluators and heuristics of EACirc are not tested and we do not plan to extend the tests for them.
